@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+artifacts/
+checkpoints/
+logs/
+config/*.local.json
+upstream/
+work/
+*.SLDPRT.bak
+~$*

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "solidworks": {
+      "command": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\.venv\\Scripts\\python.exe",
+      "args": [
+        "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\scripts\\control_server.py"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1810 @@
+{
+  "passed": true,
+  "stage": "handoff",
+  "started_epoch": 1791028866.5221477,
+  "ui_before": {
+    "modal": false,
+    "dialogs": [],
+    "window_details": [],
+    "main_window": "SOLIDWORKS Design Premium 2026 SP0.0",
+    "main_window_hwnd": 655980,
+    "main_window_enabled": true,
+    "state": "UI_READY",
+    "checked_at": 1791028866.5221477,
+    "inspection_level": "full",
+    "detected_at": 1791028866.523213,
+    "scan_elapsed_ms": 0.792,
+    "nonblocking_windows": [
+      {
+        "hwnd": 199496,
+        "title": "<untitled dialog>",
+        "class": "swWelcomeScreen",
+        "pid": 20748,
+        "owner_chain": [
+          655980
+        ],
+        "enabled": true,
+        "visible": true,
+        "bounds": [
+          283,
+          102,
+          1083,
+          752
+        ],
+        "controls": [
+          {
+            "hwnd": 920718,
+            "class": "Button",
+            "text": "首頁",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              303,
+              142,
+              355,
+              185
+            ],
+            "control_id": 285
+          },
+          {
+            "hwnd": 265022,
+            "class": "Button",
+            "text": "最近",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              355,
+              142,
+              407,
+              185
+            ],
+            "control_id": 288
+          },
+          {
+            "hwnd": 199494,
+            "class": "Button",
+            "text": "瞭解",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              407,
+              142,
+              459,
+              185
+            ],
+            "control_id": 298
+          },
+          {
+            "hwnd": 199506,
+            "class": "Button",
+            "text": "警示",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              459,
+              142,
+              511,
+              185
+            ],
+            "control_id": 290
+          },
+          {
+            "hwnd": 199508,
+            "class": "Static",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              283,
+              103,
+              1082,
+              142
+            ],
+            "control_id": 284
+          },
+          {
+            "hwnd": 135508,
+            "class": "Button",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              1049,
+              108,
+              1077,
+              136
+            ],
+            "control_id": 2998
+          },
+          {
+            "hwnd": 135510,
+            "class": "Button",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              1015,
+              108,
+              1043,
+              136
+            ],
+            "control_id": 8567
+          },
+          {
+            "hwnd": 135486,
+            "class": "Static",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              283,
+              717,
+              1082,
+              752
+            ],
+            "control_id": 1158
+          },
+          {
+            "hwnd": 135506,
+            "class": "Button",
+            "text": "不要在啟動時顯示",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              289,
+              727,
+              405,
+              742
+            ],
+            "control_id": 2343
+          },
+          {
+            "hwnd": 135488,
+            "class": "Button",
+            "text": "登入",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              992,
+              145,
+              1072,
+              180
+            ],
+            "control_id": 47819
+          },
+          {
+            "hwnd": 266584,
+            "class": "#32770",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              283,
+              185,
+              1082,
+              716
+            ],
+            "control_id": 0
+          },
+          {
+            "hwnd": 135612,
+            "class": "swTODPanel",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              283,
+              679,
+              1082,
+              716
+            ],
+            "control_id": 583034544
+          },
+          {
+            "hwnd": 266586,
+            "class": "Static",
+            "text": "新增",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              303,
+              193,
+              1062,
+              216
+            ],
+            "control_id": 14
+          },
+          {
+            "hwnd": 594268,
+            "class": "Button",
+            "text": "零件",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              303,
+              236,
+              416,
+              271
+            ],
+            "control_id": 4620
+          },
+          {
+            "hwnd": 397662,
+            "class": "Button",
+            "text": "組合件",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              416,
+              236,
+              529,
+              271
+            ],
+            "control_id": 4621
+          },
+          {
+            "hwnd": 266592,
+            "class": "Button",
+            "text": "工程圖",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              529,
+              236,
+              642,
+              271
+            ],
+            "control_id": 4622
+          },
+          {
+            "hwnd": 659810,
+            "class": "Button",
+            "text": "進階...",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              661,
+              236,
+              774,
+              271
+            ],
+            "control_id": 6870
+          },
+          {
+            "hwnd": 266596,
+            "class": "Button",
+            "text": "開啟",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              854,
+              236,
+              967,
+              271
+            ],
+            "control_id": 12
+          },
+          {
+            "hwnd": 659814,
+            "class": "Button",
+            "text": "開啟",
+            "enabled": false,
+            "visible": false,
+            "bounds": [
+              1009,
+              211,
+              1122,
+              246
+            ],
+            "control_id": 47895
+          },
+          {
+            "hwnd": 266600,
+            "class": "Static",
+            "text": "最近的文件",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              303,
+              292,
+              1062,
+              320
+            ],
+            "control_id": 23
+          },
+          {
+            "hwnd": 659818,
+            "class": "Static",
+            "text": "",
+            "enabled": true,
+            "visible": false,
+            "bounds": [
+              289,
+              320,
+              994,
+              507
+            ],
+            "control_id": 22
+          },
+          {
+            "hwnd": 266604,
+            "class": "Static",
+            "text": "最近的資料夾",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              303,
+              518,
+              662,
+              541
+            ],
+            "control_id": 11
+          },
+          {
+            "hwnd": 659822,
+            "class": "ListBox",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              303,
+              543,
+              677,
+              679
+            ],
+            "control_id": 26
+          },
+          {
+            "hwnd": 266608,
+            "class": "Static",
+            "text": "資源",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              703,
+              518,
+              1062,
+              541
+            ],
+            "control_id": 15
+          },
+          {
+            "hwnd": 659826,
+            "class": "Button",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              703,
+              551,
+              872,
+              584
+            ],
+            "control_id": 3000
+          },
+          {
+            "hwnd": 266612,
+            "class": "Button",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              703,
+              593,
+              872,
+              626
+            ],
+            "control_id": 3005
+          },
+          {
+            "hwnd": 659830,
+            "class": "Button",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              703,
+              635,
+              872,
+              668
+            ],
+            "control_id": 3012
+          },
+          {
+            "hwnd": 266616,
+            "class": "Button",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              892,
+              551,
+              1061,
+              584
+            ],
+            "control_id": 3002
+          },
+          {
+            "hwnd": 659834,
+            "class": "Button",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              892,
+              593,
+              1061,
+              626
+            ],
+            "control_id": 3004
+          },
+          {
+            "hwnd": 266620,
+            "class": "Button",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              892,
+              635,
+              1061,
+              668
+            ],
+            "control_id": 3003
+          },
+          {
+            "hwnd": 659838,
+            "class": "#32770",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              303,
+              320,
+              1062,
+              507
+            ],
+            "control_id": 0
+          },
+          {
+            "hwnd": 266624,
+            "class": "Button",
+            "text": "文件",
+            "enabled": true,
+            "visible": false,
+            "bounds": [
+              303,
+              320,
+              303,
+              320
+            ],
+            "control_id": 4615
+          },
+          {
+            "hwnd": 659842,
+            "class": "Button",
+            "text": "資料夾",
+            "enabled": true,
+            "visible": false,
+            "bounds": [
+              303,
+              320,
+              303,
+              320
+            ],
+            "control_id": 4616
+          },
+          {
+            "hwnd": 266628,
+            "class": "Button",
+            "text": "文件群組",
+            "enabled": true,
+            "visible": false,
+            "bounds": [
+              303,
+              320,
+              303,
+              320
+            ],
+            "control_id": 4617
+          },
+          {
+            "hwnd": 659846,
+            "class": "Button",
+            "text": "瀏覽...",
+            "enabled": true,
+            "visible": false,
+            "bounds": [
+              303,
+              320,
+              303,
+              320
+            ],
+            "control_id": 43921
+          },
+          {
+            "hwnd": 135560,
+            "class": "MFCMenuButton",
+            "text": "移除",
+            "enabled": true,
+            "visible": false,
+            "bounds": [
+              303,
+              320,
+              303,
+              320
+            ],
+            "control_id": 1036
+          },
+          {
+            "hwnd": 135562,
+            "class": "Static",
+            "text": "快速濾器：",
+            "enabled": true,
+            "visible": false,
+            "bounds": [
+              303,
+              320,
+              303,
+              320
+            ],
+            "control_id": 15220
+          },
+          {
+            "hwnd": 659854,
+            "class": "swPreviewPanel",
+            "text": "",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              303,
+              320,
+              1062,
+              507
+            ],
+            "control_id": 747443376
+          },
+          {
+            "hwnd": 659858,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              315,
+              328,
+              455,
+              468
+            ],
+            "control_id": 789435552
+          },
+          {
+            "hwnd": 135572,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              467,
+              328,
+              607,
+              468
+            ],
+            "control_id": 789437456
+          },
+          {
+            "hwnd": 135574,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              619,
+              328,
+              759,
+              468
+            ],
+            "control_id": 789577696
+          },
+          {
+            "hwnd": 135576,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              771,
+              328,
+              911,
+              468
+            ],
+            "control_id": 789579600
+          },
+          {
+            "hwnd": 135578,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              923,
+              328,
+              1063,
+              468
+            ],
+            "control_id": 789581504
+          },
+          {
+            "hwnd": 135580,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              1075,
+              328,
+              1215,
+              468
+            ],
+            "control_id": 789583408
+          },
+          {
+            "hwnd": 135582,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              1227,
+              328,
+              1367,
+              468
+            ],
+            "control_id": 789585312
+          },
+          {
+            "hwnd": 135584,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              1379,
+              328,
+              1519,
+              468
+            ],
+            "control_id": 789587216
+          },
+          {
+            "hwnd": 330562,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              1531,
+              328,
+              1671,
+              468
+            ],
+            "control_id": 789589120
+          },
+          {
+            "hwnd": 135586,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              1683,
+              328,
+              1823,
+              468
+            ],
+            "control_id": 789591024
+          },
+          {
+            "hwnd": 135588,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              1835,
+              328,
+              1975,
+              468
+            ],
+            "control_id": 789592928
+          },
+          {
+            "hwnd": 135590,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              1987,
+              328,
+              2127,
+              468
+            ],
+            "control_id": 789594832
+          },
+          {
+            "hwnd": 1051284,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              2139,
+              328,
+              2279,
+              468
+            ],
+            "control_id": 789407360
+          },
+          {
+            "hwnd": 135594,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              2291,
+              328,
+              2431,
+              468
+            ],
+            "control_id": 789418976
+          },
+          {
+            "hwnd": 135596,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              2443,
+              328,
+              2583,
+              468
+            ],
+            "control_id": 789409296
+          },
+          {
+            "hwnd": 135598,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              2595,
+              328,
+              2735,
+              468
+            ],
+            "control_id": 789417040
+          },
+          {
+            "hwnd": 135600,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              2747,
+              328,
+              2887,
+              468
+            ],
+            "control_id": 789405424
+          },
+          {
+            "hwnd": 135602,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              2899,
+              328,
+              3039,
+              468
+            ],
+            "control_id": 789411232
+          },
+          {
+            "hwnd": 135604,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              3051,
+              328,
+              3191,
+              468
+            ],
+            "control_id": 789413168
+          },
+          {
+            "hwnd": 135606,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              3203,
+              328,
+              3343,
+              468
+            ],
+            "control_id": 789415104
+          },
+          {
+            "hwnd": 266664,
+            "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+            "text": "SWDocPreviewTile",
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              3355,
+              328,
+              3495,
+              468
+            ],
+            "control_id": 789600688
+          }
+        ],
+        "context_text": "SOLIDWORKS Design Premium 2026 SP0.0",
+        "classification": "unknown",
+        "confidence": 0.25,
+        "text": "首頁\n最近\n瞭解\n警示\n不要在啟動時顯示\n登入\n新增\n零件\n組合件\n工程圖\n進階...\n開啟\n開啟\n最近的文件\n最近的資料夾\n資源\n文件\n資料夾\n文件群組\n瀏覽...\n移除\n快速濾器：\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile"
+      }
+    ]
+  },
+  "connect": {
+    "success": true,
+    "message": "Connected to SolidWorks 34.0.0",
+    "error_code": 0,
+    "error_name": "swSuccess",
+    "timestamp": "2026-10-03T20:01:06.576427",
+    "data": {
+      "version": "34.0.0",
+      "launched": false,
+      "freeze_bar": {
+        "option_disabled": true,
+        "bar_moved_to_top": false
+      },
+      "modal_dialog": {
+        "modal": false,
+        "dialogs": [],
+        "window_details": [],
+        "main_window": "SOLIDWORKS Design Premium 2026 SP0.0",
+        "main_window_hwnd": 655980,
+        "main_window_enabled": true,
+        "state": "UI_READY",
+        "checked_at": 1791028866.575126,
+        "inspection_level": "full",
+        "detected_at": 1791028866.5764277,
+        "scan_elapsed_ms": 0.858,
+        "nonblocking_windows": [
+          {
+            "hwnd": 199496,
+            "title": "<untitled dialog>",
+            "class": "swWelcomeScreen",
+            "pid": 20748,
+            "owner_chain": [
+              655980
+            ],
+            "enabled": true,
+            "visible": true,
+            "bounds": [
+              283,
+              102,
+              1083,
+              752
+            ],
+            "controls": [
+              {
+                "hwnd": 920718,
+                "class": "Button",
+                "text": "首頁",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  303,
+                  142,
+                  355,
+                  185
+                ],
+                "control_id": 285
+              },
+              {
+                "hwnd": 265022,
+                "class": "Button",
+                "text": "最近",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  355,
+                  142,
+                  407,
+                  185
+                ],
+                "control_id": 288
+              },
+              {
+                "hwnd": 199494,
+                "class": "Button",
+                "text": "瞭解",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  407,
+                  142,
+                  459,
+                  185
+                ],
+                "control_id": 298
+              },
+              {
+                "hwnd": 199506,
+                "class": "Button",
+                "text": "警示",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  459,
+                  142,
+                  511,
+                  185
+                ],
+                "control_id": 290
+              },
+              {
+                "hwnd": 199508,
+                "class": "Static",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  283,
+                  103,
+                  1082,
+                  142
+                ],
+                "control_id": 284
+              },
+              {
+                "hwnd": 135508,
+                "class": "Button",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  1049,
+                  108,
+                  1077,
+                  136
+                ],
+                "control_id": 2998
+              },
+              {
+                "hwnd": 135510,
+                "class": "Button",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  1015,
+                  108,
+                  1043,
+                  136
+                ],
+                "control_id": 8567
+              },
+              {
+                "hwnd": 135486,
+                "class": "Static",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  283,
+                  717,
+                  1082,
+                  752
+                ],
+                "control_id": 1158
+              },
+              {
+                "hwnd": 135506,
+                "class": "Button",
+                "text": "不要在啟動時顯示",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  289,
+                  727,
+                  405,
+                  742
+                ],
+                "control_id": 2343
+              },
+              {
+                "hwnd": 135488,
+                "class": "Button",
+                "text": "登入",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  992,
+                  145,
+                  1072,
+                  180
+                ],
+                "control_id": 47819
+              },
+              {
+                "hwnd": 266584,
+                "class": "#32770",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  283,
+                  185,
+                  1082,
+                  716
+                ],
+                "control_id": 0
+              },
+              {
+                "hwnd": 135612,
+                "class": "swTODPanel",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  283,
+                  679,
+                  1082,
+                  716
+                ],
+                "control_id": 583034544
+              },
+              {
+                "hwnd": 266586,
+                "class": "Static",
+                "text": "新增",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  303,
+                  193,
+                  1062,
+                  216
+                ],
+                "control_id": 14
+              },
+              {
+                "hwnd": 594268,
+                "class": "Button",
+                "text": "零件",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  303,
+                  236,
+                  416,
+                  271
+                ],
+                "control_id": 4620
+              },
+              {
+                "hwnd": 397662,
+                "class": "Button",
+                "text": "組合件",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  416,
+                  236,
+                  529,
+                  271
+                ],
+                "control_id": 4621
+              },
+              {
+                "hwnd": 266592,
+                "class": "Button",
+                "text": "工程圖",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  529,
+                  236,
+                  642,
+                  271
+                ],
+                "control_id": 4622
+              },
+              {
+                "hwnd": 659810,
+                "class": "Button",
+                "text": "進階...",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  661,
+                  236,
+                  774,
+                  271
+                ],
+                "control_id": 6870
+              },
+              {
+                "hwnd": 266596,
+                "class": "Button",
+                "text": "開啟",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  854,
+                  236,
+                  967,
+                  271
+                ],
+                "control_id": 12
+              },
+              {
+                "hwnd": 659814,
+                "class": "Button",
+                "text": "開啟",
+                "enabled": false,
+                "visible": false,
+                "bounds": [
+                  1009,
+                  211,
+                  1122,
+                  246
+                ],
+                "control_id": 47895
+              },
+              {
+                "hwnd": 266600,
+                "class": "Static",
+                "text": "最近的文件",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  303,
+                  292,
+                  1062,
+                  320
+                ],
+                "control_id": 23
+              },
+              {
+                "hwnd": 659818,
+                "class": "Static",
+                "text": "",
+                "enabled": true,
+                "visible": false,
+                "bounds": [
+                  289,
+                  320,
+                  994,
+                  507
+                ],
+                "control_id": 22
+              },
+              {
+                "hwnd": 266604,
+                "class": "Static",
+                "text": "最近的資料夾",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  303,
+                  518,
+                  662,
+                  541
+                ],
+                "control_id": 11
+              },
+              {
+                "hwnd": 659822,
+                "class": "ListBox",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  303,
+                  543,
+                  677,
+                  679
+                ],
+                "control_id": 26
+              },
+              {
+                "hwnd": 266608,
+                "class": "Static",
+                "text": "資源",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  703,
+                  518,
+                  1062,
+                  541
+                ],
+                "control_id": 15
+              },
+              {
+                "hwnd": 659826,
+                "class": "Button",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  703,
+                  551,
+                  872,
+                  584
+                ],
+                "control_id": 3000
+              },
+              {
+                "hwnd": 266612,
+                "class": "Button",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  703,
+                  593,
+                  872,
+                  626
+                ],
+                "control_id": 3005
+              },
+              {
+                "hwnd": 659830,
+                "class": "Button",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  703,
+                  635,
+                  872,
+                  668
+                ],
+                "control_id": 3012
+              },
+              {
+                "hwnd": 266616,
+                "class": "Button",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  892,
+                  551,
+                  1061,
+                  584
+                ],
+                "control_id": 3002
+              },
+              {
+                "hwnd": 659834,
+                "class": "Button",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  892,
+                  593,
+                  1061,
+                  626
+                ],
+                "control_id": 3004
+              },
+              {
+                "hwnd": 266620,
+                "class": "Button",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  892,
+                  635,
+                  1061,
+                  668
+                ],
+                "control_id": 3003
+              },
+              {
+                "hwnd": 659838,
+                "class": "#32770",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  303,
+                  320,
+                  1062,
+                  507
+                ],
+                "control_id": 0
+              },
+              {
+                "hwnd": 266624,
+                "class": "Button",
+                "text": "文件",
+                "enabled": true,
+                "visible": false,
+                "bounds": [
+                  303,
+                  320,
+                  303,
+                  320
+                ],
+                "control_id": 4615
+              },
+              {
+                "hwnd": 659842,
+                "class": "Button",
+                "text": "資料夾",
+                "enabled": true,
+                "visible": false,
+                "bounds": [
+                  303,
+                  320,
+                  303,
+                  320
+                ],
+                "control_id": 4616
+              },
+              {
+                "hwnd": 266628,
+                "class": "Button",
+                "text": "文件群組",
+                "enabled": true,
+                "visible": false,
+                "bounds": [
+                  303,
+                  320,
+                  303,
+                  320
+                ],
+                "control_id": 4617
+              },
+              {
+                "hwnd": 659846,
+                "class": "Button",
+                "text": "瀏覽...",
+                "enabled": true,
+                "visible": false,
+                "bounds": [
+                  303,
+                  320,
+                  303,
+                  320
+                ],
+                "control_id": 43921
+              },
+              {
+                "hwnd": 135560,
+                "class": "MFCMenuButton",
+                "text": "移除",
+                "enabled": true,
+                "visible": false,
+                "bounds": [
+                  303,
+                  320,
+                  303,
+                  320
+                ],
+                "control_id": 1036
+              },
+              {
+                "hwnd": 135562,
+                "class": "Static",
+                "text": "快速濾器：",
+                "enabled": true,
+                "visible": false,
+                "bounds": [
+                  303,
+                  320,
+                  303,
+                  320
+                ],
+                "control_id": 15220
+              },
+              {
+                "hwnd": 659854,
+                "class": "swPreviewPanel",
+                "text": "",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  303,
+                  320,
+                  1062,
+                  507
+                ],
+                "control_id": 747443376
+              },
+              {
+                "hwnd": 659858,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  315,
+                  328,
+                  455,
+                  468
+                ],
+                "control_id": 789435552
+              },
+              {
+                "hwnd": 135572,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  467,
+                  328,
+                  607,
+                  468
+                ],
+                "control_id": 789437456
+              },
+              {
+                "hwnd": 135574,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  619,
+                  328,
+                  759,
+                  468
+                ],
+                "control_id": 789577696
+              },
+              {
+                "hwnd": 135576,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  771,
+                  328,
+                  911,
+                  468
+                ],
+                "control_id": 789579600
+              },
+              {
+                "hwnd": 135578,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  923,
+                  328,
+                  1063,
+                  468
+                ],
+                "control_id": 789581504
+              },
+              {
+                "hwnd": 135580,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  1075,
+                  328,
+                  1215,
+                  468
+                ],
+                "control_id": 789583408
+              },
+              {
+                "hwnd": 135582,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  1227,
+                  328,
+                  1367,
+                  468
+                ],
+                "control_id": 789585312
+              },
+              {
+                "hwnd": 135584,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  1379,
+                  328,
+                  1519,
+                  468
+                ],
+                "control_id": 789587216
+              },
+              {
+                "hwnd": 330562,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  1531,
+                  328,
+                  1671,
+                  468
+                ],
+                "control_id": 789589120
+              },
+              {
+                "hwnd": 135586,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  1683,
+                  328,
+                  1823,
+                  468
+                ],
+                "control_id": 789591024
+              },
+              {
+                "hwnd": 135588,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  1835,
+                  328,
+                  1975,
+                  468
+                ],
+                "control_id": 789592928
+              },
+              {
+                "hwnd": 135590,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  1987,
+                  328,
+                  2127,
+                  468
+                ],
+                "control_id": 789594832
+              },
+              {
+                "hwnd": 1051284,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  2139,
+                  328,
+                  2279,
+                  468
+                ],
+                "control_id": 789407360
+              },
+              {
+                "hwnd": 135594,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  2291,
+                  328,
+                  2431,
+                  468
+                ],
+                "control_id": 789418976
+              },
+              {
+                "hwnd": 135596,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  2443,
+                  328,
+                  2583,
+                  468
+                ],
+                "control_id": 789409296
+              },
+              {
+                "hwnd": 135598,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  2595,
+                  328,
+                  2735,
+                  468
+                ],
+                "control_id": 789417040
+              },
+              {
+                "hwnd": 135600,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  2747,
+                  328,
+                  2887,
+                  468
+                ],
+                "control_id": 789405424
+              },
+              {
+                "hwnd": 135602,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  2899,
+                  328,
+                  3039,
+                  468
+                ],
+                "control_id": 789411232
+              },
+              {
+                "hwnd": 135604,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  3051,
+                  328,
+                  3191,
+                  468
+                ],
+                "control_id": 789413168
+              },
+              {
+                "hwnd": 135606,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  3203,
+                  328,
+                  3343,
+                  468
+                ],
+                "control_id": 789415104
+              },
+              {
+                "hwnd": 266664,
+                "class": "Afx:0000000140000000:0:0000000000010003:0000000000000000:0000000000000000",
+                "text": "SWDocPreviewTile",
+                "enabled": true,
+                "visible": true,
+                "bounds": [
+                  3355,
+                  328,
+                  3495,
+                  468
+                ],
+                "control_id": 789600688
+              }
+            ],
+            "context_text": "SOLIDWORKS Design Premium 2026 SP0.0",
+            "classification": "unknown",
+            "confidence": 0.25,
+            "text": "首頁\n最近\n瞭解\n警示\n不要在啟動時顯示\n登入\n新增\n零件\n組合件\n工程圖\n進階...\n開啟\n開啟\n最近的文件\n最近的資料夾\n資源\n文件\n資料夾\n文件群組\n瀏覽...\n移除\n快速濾器：\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile\nSWDocPreviewTile"
+          }
+        ]
+      }
+    }
+  },
+  "open": {
+    "success": true,
+    "message": "Opened: GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+    "error_code": 0,
+    "error_name": "swSuccess",
+    "timestamp": "2026-10-03T20:01:10.727838",
+    "data": {
+      "name": "GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+      "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT"
+    }
+  },
+  "state": {
+    "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+    "document_type": 1,
+    "configuration": "默认",
+    "body_count": 1,
+    "bbox_min_mm": [
+      -60.000000000000014,
+      -29.999999999999996,
+      -1.2e-05
+    ],
+    "bbox_max_mm": [
+      59.99999999999999,
+      30.000000000000004,
+      8.0
+    ],
+    "bbox_mm": [
+      120.0,
+      60.0,
+      8.000012
+    ],
+    "volume_mm3": 56633.4646,
+    "features": [
+      "收藏",
+      "历史记录",
+      "选择集",
+      "传感器",
+      "Design Binder",
+      "注解",
+      "标注",
+      "光源、相机与布景",
+      "实体",
+      "曲面实体",
+      "备注",
+      "方程式",
+      "材質 <未指定>",
+      "前视基准面",
+      "上视基准面",
+      "右视基准面",
+      "原点",
+      "Tables",
+      "BaseProfile",
+      "BaseThickness",
+      "MountHoles",
+      "MountHoleCut",
+      "OuterFillet"
+    ],
+    "rebuild_errors": [],
+    "rebuild_warnings": [],
+    "unit": "mm",
+    "bbox_source": "IBody2.GetExtremePoint"
+  }
+}

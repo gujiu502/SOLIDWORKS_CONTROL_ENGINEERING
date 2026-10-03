@@ -1,0 +1,7 @@
+{
+  "exe_path": "auto",
+  "launch_shortcut": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\SOLIDWORKS 2026\\SOLIDWORKS Design 2026.lnk",
+  "default_unit": "mm",
+  "dimension_guard_policy": "operation_scoped",
+  "max_retries": 2
+}

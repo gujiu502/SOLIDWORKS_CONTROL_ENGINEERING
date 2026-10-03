@@ -1,0 +1,274 @@
+{
+  "initialize": {
+    "meta": null,
+    "protocolVersion": "2025-11-25",
+    "capabilities": {
+      "experimental": {},
+      "logging": null,
+      "prompts": null,
+      "resources": null,
+      "tools": {
+        "listChanged": false
+      },
+      "completions": null,
+      "tasks": null
+    },
+    "serverInfo": {
+      "name": "SolidworksMCP",
+      "title": null,
+      "version": "1.30.0",
+      "websiteUrl": null,
+      "icons": null
+    },
+    "instructions": null
+  },
+  "tools": [
+    "add_dimensions_batch",
+    "advanced_cut",
+    "advanced_extrude",
+    "analyze_sketch_dof",
+    "body_volume",
+    "chamfer_edges",
+    "check_clearance",
+    "circular_pattern",
+    "close_document",
+    "close_sketch",
+    "compare_body_silhouette_to_image",
+    "compare_sketch_to_image",
+    "compare_sketch_to_reference",
+    "compare_sketches",
+    "connect_solidworks",
+    "create_multibody_insert",
+    "create_new_assembly",
+    "create_new_part",
+    "create_parametric_sketch",
+    "create_revolved_body",
+    "create_semantic_primitive",
+    "create_sketch",
+    "create_sketch_on_face",
+    "create_swept_member",
+    "cut_extrude",
+    "delete_feature",
+    "draw_arc",
+    "draw_circle",
+    "draw_line",
+    "draw_polygon",
+    "draw_rectangle",
+    "execute_cad_plan",
+    "export_bundle",
+    "export_file",
+    "export_sketch_geometry",
+    "extrude_sketch",
+    "fillet_edges",
+    "fix_freeze_bar",
+    "get_capabilities",
+    "get_document_info",
+    "get_environment_status",
+    "get_feature_status",
+    "get_session_metrics",
+    "get_sketch_status",
+    "get_solidworks_info",
+    "hide_body",
+    "image_to_sketch",
+    "linear_pattern",
+    "list_bodies",
+    "list_features",
+    "list_open_documents",
+    "mirror_feature",
+    "normal_to_sketch",
+    "open_document",
+    "probe_ray",
+    "probe_rays",
+    "probe_section",
+    "recover_environment",
+    "reference_axis",
+    "reference_plane",
+    "rename_body",
+    "rename_feature",
+    "render_sketch_svg",
+    "revolve_boss",
+    "run_transaction",
+    "save_document",
+    "section_screenshot",
+    "select_face_by_ray",
+    "set_body_color",
+    "set_body_transparency",
+    "set_dimension",
+    "set_units",
+    "set_view_orientation",
+    "shell",
+    "show_body",
+    "sketch_contour",
+    "sync_model_graph",
+    "take_screenshot",
+    "zoom_to"
+  ],
+  "dimension_noop": {
+    "success": true,
+    "changed": false,
+    "tool": "set_dimension",
+    "target": "D1@BaseProfile@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+    "result": {
+      "before": {
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "document_type": 1,
+        "configuration": "默认",
+        "body_count": 1,
+        "bbox_min_mm": [
+          -60.000000000000014,
+          -29.999999999999996,
+          -1.2e-05
+        ],
+        "bbox_max_mm": [
+          59.99999999999999,
+          30.000000000000004,
+          8.0
+        ],
+        "bbox_mm": [
+          120.0,
+          60.0,
+          8.000012
+        ],
+        "volume_mm3": 56633.4646,
+        "features": [
+          "收藏",
+          "历史记录",
+          "选择集",
+          "传感器",
+          "Design Binder",
+          "注解",
+          "标注",
+          "光源、相机与布景",
+          "实体",
+          "曲面实体",
+          "备注",
+          "方程式",
+          "材質 <未指定>",
+          "前视基准面",
+          "上视基准面",
+          "右视基准面",
+          "原点",
+          "Tables",
+          "BaseProfile",
+          "BaseThickness",
+          "MountHoles",
+          "MountHoleCut",
+          "OuterFillet"
+        ],
+        "rebuild_errors": [],
+        "rebuild_warnings": [],
+        "unit": "mm",
+        "bbox_source": "IBody2.GetExtremePoint",
+        "dimension_mm": 120.0
+      },
+      "after": {
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "document_type": 1,
+        "configuration": "默认",
+        "body_count": 1,
+        "bbox_min_mm": [
+          -60.000000000000014,
+          -29.999999999999996,
+          -1.2e-05
+        ],
+        "bbox_max_mm": [
+          59.99999999999999,
+          30.000000000000004,
+          8.0
+        ],
+        "bbox_mm": [
+          120.0,
+          60.0,
+          8.000012
+        ],
+        "volume_mm3": 56633.4646,
+        "features": [
+          "收藏",
+          "历史记录",
+          "选择集",
+          "传感器",
+          "Design Binder",
+          "注解",
+          "标注",
+          "光源、相机与布景",
+          "实体",
+          "曲面实体",
+          "备注",
+          "方程式",
+          "材質 <未指定>",
+          "前视基准面",
+          "上视基准面",
+          "右视基准面",
+          "原点",
+          "Tables",
+          "BaseProfile",
+          "BaseThickness",
+          "MountHoles",
+          "MountHoleCut",
+          "OuterFillet"
+        ],
+        "rebuild_errors": [],
+        "rebuild_warnings": [],
+        "unit": "mm",
+        "bbox_source": "IBody2.GetExtremePoint",
+        "dimension_mm": 120.0
+      }
+    },
+    "execution": null,
+    "rebuild": {
+      "passed": true,
+      "errors": []
+    },
+    "verification": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "dimension_readback",
+          "passed": true
+        },
+        {
+          "name": "rebuild",
+          "passed": true
+        },
+        {
+          "name": "body_count",
+          "passed": true
+        },
+        {
+          "name": "feature_tree",
+          "passed": true
+        },
+        {
+          "name": "document_and_configuration",
+          "passed": true
+        },
+        {
+          "name": "expected_bbox_mm",
+          "passed": true
+        }
+      ]
+    },
+    "warnings": [],
+    "artifacts": [],
+    "recovery": null
+  },
+  "unauthorized_delete": {
+    "success": false,
+    "changed": false,
+    "tool": "delete_feature",
+    "error": {
+      "type": "ValueError",
+      "message": "Feature deletion requires confirm_destructive=true"
+    },
+    "verification": {
+      "passed": false
+    },
+    "warnings": [],
+    "artifacts": [],
+    "recovery": {
+      "human_action_required": false,
+      "state_known": true
+    }
+  },
+  "passed": true
+}

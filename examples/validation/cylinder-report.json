@@ -1,0 +1,1151 @@
+{
+  "passed": true,
+  "output_directory": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e",
+  "steps": [
+    {
+      "tool": "connect",
+      "arguments": {},
+      "result": {
+        "success": true,
+        "message": "Connected to SolidWorks 34.0.0",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:09.814810",
+        "data": {
+          "version": "34.0.0",
+          "launched": false,
+          "freeze_bar": {
+            "option_disabled": true,
+            "bar_moved_to_top": false
+          },
+          "modal_dialog": {
+            "modal": false,
+            "dialogs": [],
+            "window_details": [],
+            "main_window": "SOLIDWORKS Design Premium 2026 SP0.0 - [Cylinder_85da8e29f8a94661a2f58ab8c6bd7a89.SLDPRT]",
+            "main_window_hwnd": 332448,
+            "main_window_enabled": true,
+            "state": "UI_READY",
+            "checked_at": 1791009549.8138094,
+            "inspection_level": "full",
+            "scan_elapsed_ms": 0.549
+          }
+        }
+      }
+    },
+    {
+      "tool": "create_new_part",
+      "arguments": {},
+      "result": {
+        "success": true,
+        "message": "Created part: 零件5",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:10.418892",
+        "data": {
+          "name": "零件5",
+          "type": "Part",
+          "template": "C:\\ProgramData\\SolidWorks\\SOLIDWORKS 2026\\templates\\gb_part.prtdot",
+          "template_source": "solidworks_user_preference"
+        }
+      }
+    },
+    {
+      "tool": "save_document",
+      "arguments": {
+        "filepath": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT"
+      },
+      "result": {
+        "success": true,
+        "message": "Saved: D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT [SaveAs]",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:10.758627",
+        "data": {
+          "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT",
+          "method": "SaveAs"
+        }
+      }
+    },
+    {
+      "tool": "get_document_info",
+      "arguments": {},
+      "result": {
+        "success": true,
+        "message": "Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT (Part)",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:10.790809",
+        "data": {
+          "title": "Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT",
+          "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT",
+          "type": "Part",
+          "type_code": 1,
+          "feature_count": 18,
+          "has_active_sketch": false,
+          "solid_body_count": 0
+        }
+      }
+    },
+    {
+      "tool": "create_sketch",
+      "arguments": {
+        "plane": "Front"
+      },
+      "result": {
+        "success": true,
+        "message": "Sketch created on 前视基准面",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:12.412847",
+        "data": {
+          "plane": "前视基准面",
+          "orientation": {
+            "verified": true,
+            "normal_to_verified": true,
+            "changed": true,
+            "sketch": "草图1",
+            "angular_tolerance_deg": 0.1,
+            "initial_axes": {
+              "right": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "up": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "toward_viewer": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "sketch_axes": {
+              "x": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "y": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "target_axes": {
+              "right": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "up": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "toward_viewer": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "side": "sketch_front",
+              "up_axis": "+sketch_y"
+            },
+            "actual_axes": {
+              "right": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "up": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "toward_viewer": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "angular_error_deg": {
+              "normal_deg": 0.0,
+              "up_deg": 0.0,
+              "right_deg": 0.0
+            },
+            "methods": [],
+            "attempts": [],
+            "native_command": {
+              "id": 169,
+              "enabled": false,
+              "return_value": null
+            },
+            "fit_to_screen": {
+              "verified": true,
+              "verification_applicable": false,
+              "reason": "empty_geometry",
+              "scope": "empty_geometry",
+              "changed": true,
+              "methods": [
+                "ViewZoomtofit2"
+              ],
+              "attempts": []
+            }
+          },
+          "plane_resolution": {
+            "logical": "front",
+            "actual": "前视基准面",
+            "method": "standard_refplane_tree_order"
+          }
+        }
+      }
+    },
+    {
+      "tool": "draw_circle",
+      "arguments": {
+        "x": 0,
+        "y": 0,
+        "radius": 25,
+        "unit": "mm"
+      },
+      "result": {
+        "success": true,
+        "message": "Circle: r=25mm",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:13.899913",
+        "data": {
+          "radius": 25,
+          "unit": "mm",
+          "center_x": 0,
+          "center_y": 0,
+          "orientation": {
+            "before_geometry": {
+              "verified": true,
+              "normal_to_verified": true,
+              "changed": false,
+              "sketch": "草图1",
+              "angular_tolerance_deg": 0.1,
+              "initial_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "sketch_axes": {
+                "x": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "y": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "target_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "side": "sketch_front",
+                "up_axis": "+sketch_y"
+              },
+              "actual_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "angular_error_deg": {
+                "normal_deg": 0.0,
+                "up_deg": 0.0,
+                "right_deg": 0.0
+              },
+              "methods": [],
+              "attempts": [],
+              "native_command": {
+                "id": 169,
+                "enabled": false,
+                "return_value": null
+              },
+              "fit_to_screen": {
+                "verified": true,
+                "verification_applicable": false,
+                "reason": "disabled",
+                "scope": null,
+                "changed": false,
+                "methods": [],
+                "attempts": []
+              }
+            },
+            "after_geometry": {
+              "verified": true,
+              "normal_to_verified": true,
+              "changed": true,
+              "sketch": "草图1",
+              "angular_tolerance_deg": 0.1,
+              "initial_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "sketch_axes": {
+                "x": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "y": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "target_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "side": "sketch_front",
+                "up_axis": "+sketch_y"
+              },
+              "actual_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "angular_error_deg": {
+                "normal_deg": 0.0,
+                "up_deg": 0.0,
+                "right_deg": 0.0
+              },
+              "methods": [],
+              "attempts": [],
+              "native_command": {
+                "id": 169,
+                "enabled": false,
+                "return_value": null
+              },
+              "fit_to_screen": {
+                "verified": true,
+                "verification_applicable": true,
+                "scope": "active_sketch",
+                "changed": true,
+                "methods": [
+                  "ViewZoomTo2(active_geometry)"
+                ],
+                "attempts": [
+                  {
+                    "method": "ViewZoomTo2(active_geometry)",
+                    "return_value": null,
+                    "measurement": {
+                      "verified": true,
+                      "screen_bbox_px": [
+                        854.048,
+                        133.548,
+                        1966.952,
+                        1246.452
+                      ],
+                      "frame_px": [
+                        2460,
+                        1501
+                      ],
+                      "width_ratio": 0.4524,
+                      "height_ratio": 0.741441,
+                      "dominant_fill_ratio": 0.741441,
+                      "center_offset_ratio": 0.083716,
+                      "clipped": false,
+                      "scale2": 3.482258064516129,
+                      "limits": {
+                        "min_fill": 0.35,
+                        "max_fill": 0.9,
+                        "max_center_offset": 0.18
+                      }
+                    }
+                  }
+                ],
+                "initial": {
+                  "verified": false,
+                  "screen_bbox_px": [
+                    1259.718,
+                    539.218,
+                    1561.282,
+                    840.782
+                  ],
+                  "frame_px": [
+                    2460,
+                    1501
+                  ],
+                  "width_ratio": 0.122587,
+                  "height_ratio": 0.200909,
+                  "dominant_fill_ratio": 0.200909,
+                  "center_offset_ratio": 0.083716,
+                  "clipped": false,
+                  "scale2": 0.9435897435897436,
+                  "limits": {
+                    "min_fill": 0.35,
+                    "max_fill": 0.9,
+                    "max_center_offset": 0.18
+                  }
+                },
+                "actual": {
+                  "verified": true,
+                  "screen_bbox_px": [
+                    854.048,
+                    133.548,
+                    1966.952,
+                    1246.452
+                  ],
+                  "frame_px": [
+                    2460,
+                    1501
+                  ],
+                  "width_ratio": 0.4524,
+                  "height_ratio": 0.741441,
+                  "dominant_fill_ratio": 0.741441,
+                  "center_offset_ratio": 0.083716,
+                  "clipped": false,
+                  "scale2": 3.482258064516129,
+                  "limits": {
+                    "min_fill": 0.35,
+                    "max_fill": 0.9,
+                    "max_center_offset": 0.18
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "tool": "extrude_sketch",
+      "arguments": {
+        "depth": 10,
+        "unit": "mm"
+      },
+      "result": {
+        "success": true,
+        "message": "Extruded 10mm (one direction) [FeatureExtrusion2_23p]",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:15.890393",
+        "data": {
+          "depth": 10,
+          "unit": "mm",
+          "both_directions": false,
+          "sketch_name": "草图1",
+          "api_method": "FeatureExtrusion2_23p"
+        }
+      }
+    },
+    {
+      "tool": "list_bodies",
+      "arguments": {
+        "unit": "mm"
+      },
+      "result": {
+        "success": true,
+        "message": "1 solid body(ies)",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:17.251123",
+        "data": {
+          "bodies": [
+            {
+              "name": "凸台-拉伸1",
+              "visible": true,
+              "face_count": 3,
+              "bbox": {
+                "min": [
+                  -25.0,
+                  -25.0,
+                  0.0
+                ],
+                "max": [
+                  25.0,
+                  25.0,
+                  10.0
+                ]
+              }
+            }
+          ],
+          "count": 1,
+          "bbox_unit": "mm"
+        }
+      }
+    },
+    {
+      "tool": "body_volume",
+      "arguments": {
+        "unit": "mm"
+      },
+      "result": {
+        "success": true,
+        "message": "1 body(ies), volumes: [19634.9541] mm^3",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:17.331855",
+        "data": {
+          "bodies": [
+            {
+              "name": "凸台-拉伸1",
+              "volume": 19634.9541,
+              "volume_exact": 19634.954084936206,
+              "surface_area": 5497.7871,
+              "center_of_mass": [
+                -0.0,
+                0.0,
+                5.0
+              ]
+            }
+          ],
+          "unit": "mm",
+          "volume_unit": "mm^3"
+        }
+      }
+    },
+    {
+      "tool": "get_feature_status",
+      "arguments": {
+        "name": "凸台-拉伸1"
+      },
+      "result": {
+        "success": true,
+        "message": "Feature '凸台-拉伸1': OK, 3 face(s), type=Extrusion",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:18.024768",
+        "data": {
+          "name": "凸台-拉伸1",
+          "type": "Extrusion",
+          "type_note": "GetTypeName2 unreliable for health checks (may report ICE for healthy features)",
+          "suppressed": false,
+          "face_count": 3,
+          "alive": true
+        }
+      }
+    },
+    {
+      "tool": "save_document",
+      "arguments": {},
+      "result": {
+        "success": true,
+        "message": "Saved: D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:18.248951",
+        "data": {
+          "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT",
+          "method": "IModelDoc2.Save3(typed)",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    {
+      "tool": "close_document",
+      "arguments": {
+        "save": false
+      },
+      "result": {
+        "success": true,
+        "message": "Closed: Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:18.594822",
+        "data": {
+          "document": "Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT"
+        }
+      }
+    },
+    {
+      "tool": "open_document",
+      "arguments": {
+        "filepath": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT"
+      },
+      "result": {
+        "success": true,
+        "message": "Opened: Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:19.805898",
+        "data": {
+          "name": "Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT",
+          "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT"
+        }
+      }
+    },
+    {
+      "tool": "list_bodies",
+      "arguments": {
+        "unit": "mm"
+      },
+      "result": {
+        "success": true,
+        "message": "1 solid body(ies)",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:19.918108",
+        "data": {
+          "bodies": [
+            {
+              "name": "凸台-拉伸1",
+              "visible": true,
+              "face_count": 3,
+              "bbox": {
+                "min": [
+                  -25.0,
+                  -25.0,
+                  0.0
+                ],
+                "max": [
+                  25.0,
+                  25.0,
+                  10.0
+                ]
+              }
+            }
+          ],
+          "count": 1,
+          "bbox_unit": "mm"
+        }
+      }
+    },
+    {
+      "tool": "export_bundle",
+      "arguments": {
+        "sldprt_path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder.SLDPRT",
+        "step_path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder.step",
+        "stl_directory": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\stl",
+        "overwrite": false,
+        "unit": "mm"
+      },
+      "result": {
+        "success": true,
+        "message": "Export bundle committed",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:30.130710",
+        "data": {
+          "schema": "solidworks-mcp/export-bundle/v1",
+          "source_document": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT",
+          "solidworks_version": "34.0.0",
+          "mcp_version": "6.5.31",
+          "unit": "mm",
+          "created_at": 1791009570.1172607,
+          "files": [
+            {
+              "kind": "sldprt",
+              "target": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder.SLDPRT",
+              "verified": true,
+              "inspection": {
+                "container": "SOLIDWORKS_NATIVE",
+                "signature_hex": "DA7A83D900000004",
+                "native_record_offset": 14,
+                "size_bytes": 74639
+              },
+              "size_bytes": 74639,
+              "sha256": "436677ce912f66e600fd728324d5a55448ac43d232d7d546354751ff608e3139"
+            },
+            {
+              "kind": "step",
+              "target": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder.step",
+              "verified": true,
+              "inspection": {
+                "format": "ISO-10303-21",
+                "entity_records": 175,
+                "solid_body_count": 1,
+                "closed_shell_count": 1,
+                "size_bytes": 11850,
+                "expected_solid_body_count": 1
+              },
+              "size_bytes": 11850,
+              "sha256": "97f9ae5e04ccaf8c2a94d61602101996e3af44154f00cfa109148b50082d464d"
+            },
+            {
+              "kind": "stl",
+              "body": "凸台-拉伸1",
+              "target": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\stl\\凸台-拉伸1.stl",
+              "verified": true,
+              "inspection": {
+                "triangles": 320,
+                "bbox": {
+                  "min": [
+                    -25.0,
+                    -24.995058059692383,
+                    0.0
+                  ],
+                  "max": [
+                    25.0,
+                    24.995058059692383,
+                    10.0
+                  ]
+                },
+                "native_export": {
+                  "ok": true,
+                  "errors": 0,
+                  "warnings": 0,
+                  "backend": "solidworks_itessellation",
+                  "triangles": 320,
+                  "tessellation": {
+                    "facet_count": 320,
+                    "translation": [
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "deviation_m": 2e-05,
+                    "angle_tolerance_rad": 0.17453292519943295
+                  }
+                },
+                "bbox_verification": {
+                  "cad_bbox": {
+                    "min": [
+                      -25.0,
+                      -25.0,
+                      0.0
+                    ],
+                    "max": [
+                      25.0,
+                      25.0,
+                      10.0
+                    ]
+                  },
+                  "extent_delta": [
+                    0.0,
+                    -0.009883880615234375,
+                    0.0
+                  ],
+                  "coordinate_translation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "tolerance": 0.125,
+                  "preserve_origin": true,
+                  "passed": true
+                }
+              },
+              "size_bytes": 16084,
+              "sha256": "c3f18c2c0d885dffc6bed072e85d219662f29add3a6bcc5f158ad2f826553376"
+            }
+          ],
+          "bodies": [
+            {
+              "name": "凸台-拉伸1",
+              "visible": true,
+              "face_count": 3,
+              "bbox": {
+                "min": [
+                  -25.0,
+                  -25.0,
+                  0.0
+                ],
+                "max": [
+                  25.0,
+                  25.0,
+                  10.0
+                ]
+              }
+            }
+          ],
+          "stl_settings": {
+            "backend": "solidworks_itessellation",
+            "unit": "mm",
+            "meters_to_unit": 1000.0,
+            "quality": "fine",
+            "binary": true,
+            "preserve_origin": true,
+            "deviation_mm": 0.02,
+            "angle_tolerance_deg": 10.0,
+            "max_triangles": 5000000,
+            "improved_quality": true,
+            "preferences_mutated": false,
+            "modal_preview_disabled": true
+          },
+          "rebuild_verified": true,
+          "committed": true,
+          "manifest": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\manifest.json"
+        }
+      }
+    },
+    {
+      "tool": "take_screenshot",
+      "arguments": {
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\isometric.png",
+        "orientation": "isometric"
+      },
+      "result": {
+        "success": true,
+        "message": "Screenshot saved: D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\isometric.png",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:39:31.575051",
+        "data": {
+          "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\isometric.png",
+          "size_bytes": 343569,
+          "capture_method": "save_as3",
+          "compressed": true,
+          "dominant_tone_share": 0.3544,
+          "central_edge_share": 0.048674,
+          "readability_reason": null,
+          "frame_unreadable": false
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "document_identity",
+      "passed": true,
+      "actual": {
+        "title": "Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT",
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT",
+        "type": "Part",
+        "type_code": 1,
+        "feature_count": 18,
+        "has_active_sketch": false,
+        "solid_body_count": 0
+      }
+    },
+    {
+      "name": "checkpoint_saved",
+      "passed": true,
+      "actual": {
+        "success": true,
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\checkpoints\\before-extrude.SLDPRT",
+        "size_bytes": 58204,
+        "errors": 0,
+        "warnings": 0,
+        "manifest": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\checkpoints\\before-extrude.SLDPRT.manifest.json",
+        "retention_removed": []
+      }
+    },
+    {
+      "name": "rebuild",
+      "passed": true,
+      "actual": "EditRebuild3"
+    },
+    {
+      "name": "feature_tree_growth",
+      "passed": true,
+      "actual": {
+        "document": "Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT",
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder_315bec5de206448d9636fa695aecc35e.SLDPRT",
+        "saved_mtime": 1791009550.6006932,
+        "features": [
+          {
+            "index": 0,
+            "name": "收藏",
+            "type": "FavoriteFolder",
+            "persistent_id": null
+          },
+          {
+            "index": 1,
+            "name": "历史记录",
+            "type": "HistoryFolder",
+            "persistent_id": null
+          },
+          {
+            "index": 2,
+            "name": "选择集",
+            "type": "SelectionSetFolder",
+            "persistent_id": null
+          },
+          {
+            "index": 3,
+            "name": "传感器",
+            "type": "SensorFolder",
+            "persistent_id": null
+          },
+          {
+            "index": 4,
+            "name": "Design Binder",
+            "type": "DocsFolder",
+            "persistent_id": null
+          },
+          {
+            "index": 5,
+            "name": "注解",
+            "type": "DetailCabinet",
+            "persistent_id": null
+          },
+          {
+            "index": 6,
+            "name": "标注",
+            "type": "InkMarkupFolder",
+            "persistent_id": null
+          },
+          {
+            "index": 7,
+            "name": "光源、相机与布景",
+            "type": "EnvFolder",
+            "persistent_id": null
+          },
+          {
+            "index": 8,
+            "name": "实体",
+            "type": "SolidBodyFolder",
+            "persistent_id": null
+          },
+          {
+            "index": 9,
+            "name": "曲面实体",
+            "type": "SurfaceBodyFolder",
+            "persistent_id": null
+          },
+          {
+            "index": 10,
+            "name": "备注",
+            "type": "CommentsFolder",
+            "persistent_id": null
+          },
+          {
+            "index": 11,
+            "name": "方程式",
+            "type": "EqnFolder",
+            "persistent_id": null
+          },
+          {
+            "index": 12,
+            "name": "材質 <未指定>",
+            "type": "MaterialFolder",
+            "persistent_id": null
+          },
+          {
+            "index": 13,
+            "name": "前视基准面",
+            "type": "RefPlane",
+            "persistent_id": null
+          },
+          {
+            "index": 14,
+            "name": "上视基准面",
+            "type": "RefPlane",
+            "persistent_id": null
+          },
+          {
+            "index": 15,
+            "name": "右视基准面",
+            "type": "RefPlane",
+            "persistent_id": null
+          },
+          {
+            "index": 16,
+            "name": "原点",
+            "type": "OriginProfileFeature",
+            "persistent_id": null
+          },
+          {
+            "index": 17,
+            "name": "Tables",
+            "type": "ConfigTableFolder",
+            "persistent_id": null
+          },
+          {
+            "index": 18,
+            "name": "草图1",
+            "type": "ProfileFeature",
+            "persistent_id": null
+          },
+          {
+            "index": 19,
+            "name": "凸台-拉伸1",
+            "type": "Extrusion",
+            "persistent_id": null
+          }
+        ],
+        "bodies": [
+          {
+            "name": "凸台-拉伸1",
+            "bbox_m": [
+              -0.025,
+              -0.025,
+              0.0,
+              0.025,
+              0.025,
+              0.01
+            ],
+            "faces": 3,
+            "persistent_id": null
+          }
+        ],
+        "feature_count": 20,
+        "solid_body_count": 1,
+        "active_sketch": null,
+        "captured_at": 1791009557.1342468
+      }
+    },
+    {
+      "name": "body_count",
+      "passed": true,
+      "actual": 1
+    },
+    {
+      "name": "bbox_mm",
+      "passed": true,
+      "actual": [
+        50.0,
+        50.0,
+        10.0
+      ]
+    },
+    {
+      "name": "volume_mm3",
+      "passed": true,
+      "actual": 19634.9541
+    },
+    {
+      "name": "feature_alive",
+      "passed": true,
+      "actual": {
+        "name": "凸台-拉伸1",
+        "type": "Extrusion",
+        "type_note": "GetTypeName2 unreliable for health checks (may report ICE for healthy features)",
+        "suppressed": false,
+        "face_count": 3,
+        "alive": true
+      }
+    },
+    {
+      "name": "reopened_body_count",
+      "passed": true,
+      "actual": {
+        "bodies": [
+          {
+            "name": "凸台-拉伸1",
+            "visible": true,
+            "face_count": 3,
+            "bbox": {
+              "min": [
+                -25.0,
+                -25.0,
+                0.0
+              ],
+              "max": [
+                25.0,
+                25.0,
+                10.0
+              ]
+            }
+          }
+        ],
+        "count": 1,
+        "bbox_unit": "mm"
+      }
+    },
+    {
+      "name": "artifact_Cylinder.SLDPRT",
+      "passed": true,
+      "actual": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder.SLDPRT"
+    },
+    {
+      "name": "artifact_Cylinder.step",
+      "passed": true,
+      "actual": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\Cylinder.step"
+    },
+    {
+      "name": "artifact_isometric.png",
+      "passed": true,
+      "actual": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\isometric.png"
+    }
+  ],
+  "checkpoint": {
+    "success": true,
+    "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\checkpoints\\before-extrude.SLDPRT",
+    "size_bytes": 58204,
+    "errors": 0,
+    "warnings": 0,
+    "manifest": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\live-example\\315bec5de206448d9636fa695aecc35e\\checkpoints\\before-extrude.SLDPRT.manifest.json",
+    "retention_removed": []
+  }
+}

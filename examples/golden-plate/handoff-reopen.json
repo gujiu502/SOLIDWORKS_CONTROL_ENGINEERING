@@ -1,0 +1,19 @@
+{
+  "passed": false,
+  "stage": "independent_shortcut_restart",
+  "started_at": "2026-10-03T19:44:23+08:00",
+  "observed_at": "2026-10-03T19:47:38+08:00",
+  "shortcut": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\SOLIDWORKS 2026\\SOLIDWORKS Design 2026.lnk",
+  "com_connected": true,
+  "main_window_responding": false,
+  "startup_splash_visible": true,
+  "model_reopen_verified": false,
+  "helper_processes": [
+    13172,
+    12672
+  ],
+  "cad_process": 44116,
+  "processes_exited": true,
+  "result": "Startup check stopped; no successful new model readback. Earlier saved-model acceptance is preserved.",
+  "followup": "Added responsive-window/no-splash gate and bounded 120-second readiness timeout. Unit-tested; subsequent real successful startup not verified."
+}

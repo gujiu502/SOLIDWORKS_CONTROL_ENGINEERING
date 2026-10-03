@@ -1,0 +1,315 @@
+{
+  "passed": true,
+  "reference": "reference.jpg",
+  "dimensions_mm": {
+    "width": 77,
+    "depth": 50,
+    "base_thickness": 8,
+    "outer_radius": 22,
+    "bore_radius": 14,
+    "mount_hole_diameter": 8,
+    "mount_x": 30,
+    "mount_z": [
+      12.5,
+      37.5
+    ],
+    "lug_radius": 8,
+    "lug_center_height": 30,
+    "lug_root_height": 18,
+    "lug_thickness": 8,
+    "lug_hole_diameter": 8,
+    "corner_radius": 4,
+    "pocket_width": 18,
+    "pocket_z": [
+      10,
+      22
+    ],
+    "pocket_floor_height": 16
+  },
+  "dimension_status": "Estimated from low-resolution drawing; not production dimensions",
+  "native_geometry": {
+    "document_type": 1,
+    "configuration": "默认",
+    "body_count": 1,
+    "bbox_min_mm": [
+      -38.5,
+      0.0,
+      -1.2000000000622624e-05
+    ],
+    "bbox_max_mm": [
+      38.5,
+      38.00000000000001,
+      50.000025
+    ],
+    "bbox_mm": [
+      77.0,
+      38.00000000000001,
+      50.000037
+    ],
+    "volume_mm3": 34827.2767,
+    "features": [
+      "收藏",
+      "历史记录",
+      "选择集",
+      "传感器",
+      "Design Binder",
+      "注解",
+      "标注",
+      "光源、相机与布景",
+      "实体",
+      "曲面实体",
+      "备注",
+      "方程式",
+      "材質 <未指定>",
+      "前视基准面",
+      "上视基准面",
+      "右视基准面",
+      "原点",
+      "Tables",
+      "SaddleProfile",
+      "SaddleBlank",
+      "PipeClearance",
+      "SemiCylindricalSeat",
+      "LugPlane",
+      "LugProfile",
+      "MountingLug",
+      "LugHoleProfile",
+      "LugThroughHole",
+      "FourMountingHoles",
+      "BaseThroughHoles",
+      "FlangeCornerRounds",
+      "PocketPlane",
+      "RecessProfile",
+      "TopRectangularRecess"
+    ],
+    "rebuild_errors": [],
+    "rebuild_warnings": [],
+    "unit": "mm",
+    "bbox_source": "IBody2.GetExtremePoint"
+  },
+  "checks": [
+    {
+      "name": "delivered_geometry",
+      "passed": true
+    },
+    {
+      "name": "pocket_floor_plane_and_area",
+      "passed": true
+    },
+    {
+      "name": "saved_clean_native_reopened",
+      "passed": true
+    },
+    {
+      "name": "native_four_mount_holes_lug_hole_and_seat",
+      "passed": true,
+      "actual": [
+        {
+          "center_mm": [
+            -3.469446951953614e-15,
+            -8.673617379884035e-15,
+            50.0
+          ],
+          "axis": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "radius_mm": 22.000000000000007
+        },
+        {
+          "center_mm": [
+            -8.673617379884035e-16,
+            8.673617379884035e-16,
+            50.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "radius_mm": 14.0
+        },
+        {
+          "center_mm": [
+            -8.673617379884035e-16,
+            30.000000000000004,
+            50.0
+          ],
+          "axis": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "radius_mm": 8.0
+        },
+        {
+          "center_mm": [
+            0.0,
+            30.0,
+            -0.050036000000000934
+          ],
+          "axis": [
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "radius_mm": 4.0
+        },
+        {
+          "center_mm": [
+            -30.0,
+            -0.05003000000000078,
+            12.5
+          ],
+          "axis": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "radius_mm": 4.0
+        },
+        {
+          "center_mm": [
+            -30.0,
+            -0.05003000000000078,
+            37.5
+          ],
+          "axis": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "radius_mm": 4.0
+        },
+        {
+          "center_mm": [
+            30.0,
+            -0.05003000000000078,
+            37.5
+          ],
+          "axis": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "radius_mm": 4.0000000000000036
+        },
+        {
+          "center_mm": [
+            30.0,
+            -0.05003000000000078,
+            12.5
+          ],
+          "axis": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "radius_mm": 4.0000000000000036
+        },
+        {
+          "center_mm": [
+            34.5,
+            -8.673617379884035e-15,
+            46.0
+          ],
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "radius_mm": 4.0
+        },
+        {
+          "center_mm": [
+            34.5,
+            0.0,
+            4.0000000000000036
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "radius_mm": 4.0
+        },
+        {
+          "center_mm": [
+            -34.5,
+            -8.673617379884035e-15,
+            46.0
+          ],
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "radius_mm": 4.0
+        },
+        {
+          "center_mm": [
+            -34.5,
+            8.0,
+            4.0000000000000036
+          ],
+          "axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "radius_mm": 4.0
+        }
+      ]
+    }
+  ],
+  "project_tests": {
+    "run": 31,
+    "passed": 31
+  },
+  "upstream_tests": {
+    "run": 155,
+    "passed": 155
+  },
+  "cleanup": {
+    "remaining_documents": 0,
+    "process_exit_verified": true
+  },
+  "files": [
+    {
+      "path": "BracketBody.stl",
+      "size_bytes": 65284,
+      "sha256": "2505511c8bad4cc5bee14090052a70912393f5e25950e869e9d724eecb7f5228"
+    },
+    {
+      "path": "model-front.png",
+      "size_bytes": 297716,
+      "sha256": "f3564631f66387a05ea061a7c4b8f81ca63c011a1e32adcafc78c4c5b7323b7c"
+    },
+    {
+      "path": "model-isometric.png",
+      "size_bytes": 420115,
+      "sha256": "11cd6a4223d82237b4fad8389b7619d8055cd6a05036a1b3cb6e953ef732ac5c"
+    },
+    {
+      "path": "reference.jpg",
+      "size_bytes": 17041,
+      "sha256": "d196fcec73b495d07681ee91e2ac28814d8d8dc768d7b96e228262380d9cfe39"
+    },
+    {
+      "path": "SaddleBracket.SLDPRT",
+      "size_bytes": 170289,
+      "sha256": "0994064649463c45861666daf8bd816e86391865a6c793a441ad0e673326e410"
+    },
+    {
+      "path": "SaddleBracket.step",
+      "size_bytes": 88457,
+      "sha256": "b25895532bf1ced60aa84c31c1d1da75bac7b92830c5a67e7f323c7521671675"
+    },
+    {
+      "path": "upstream-tests.txt",
+      "size_bytes": 21488,
+      "sha256": "0738f3ba5c97b3d713d0e73e6787db7a97d0896a1dd202a4825264149d77b39c"
+    }
+  ]
+}

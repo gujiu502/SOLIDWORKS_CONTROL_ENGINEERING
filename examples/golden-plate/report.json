@@ -1,0 +1,4122 @@
+{
+  "passed": true,
+  "steps": [
+    {
+      "tool": "connect",
+      "arguments": {},
+      "result": {
+        "success": true,
+        "message": "Connected to SolidWorks 34.0.0",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:50:25.211414",
+        "data": {
+          "version": "34.0.0",
+          "launched": false,
+          "freeze_bar": {
+            "option_disabled": true,
+            "bar_moved_to_top": false
+          },
+          "modal_dialog": {
+            "modal": false,
+            "dialogs": [],
+            "window_details": [],
+            "main_window": "SOLIDWORKS Design Premium 2026 SP0.0 - [GoldenPlate_77fbb89655d442e4ba23a040bb17c254.SLDPRT]",
+            "main_window_hwnd": 332448,
+            "main_window_enabled": true,
+            "state": "UI_READY",
+            "checked_at": 1791010225.211414,
+            "inspection_level": "full",
+            "scan_elapsed_ms": 0.751
+          }
+        }
+      }
+    },
+    {
+      "tool": "create_new_part",
+      "arguments": {},
+      "result": {
+        "success": true,
+        "message": "Created part: 零件10",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:50:25.806376",
+        "data": {
+          "name": "零件10",
+          "type": "Part",
+          "template": "C:\\ProgramData\\SolidWorks\\SOLIDWORKS 2026\\templates\\gb_part.prtdot",
+          "template_source": "solidworks_user_preference"
+        }
+      }
+    },
+    {
+      "tool": "save_document",
+      "arguments": {
+        "filepath": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT"
+      },
+      "result": {
+        "success": true,
+        "message": "Saved: D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT [SaveAs]",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:50:26.125163",
+        "data": {
+          "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+          "method": "SaveAs"
+        }
+      }
+    },
+    {
+      "tool": "create_parametric_sketch",
+      "arguments": {
+        "name": "BaseProfile",
+        "plane": "Front",
+        "unit": "mm",
+        "entities": [
+          {
+            "id": "e0",
+            "type": "line",
+            "start": [
+              -50,
+              -30
+            ],
+            "end": [
+              50,
+              -30
+            ]
+          },
+          {
+            "id": "e1",
+            "type": "line",
+            "start": [
+              50,
+              -30
+            ],
+            "end": [
+              50,
+              30
+            ]
+          },
+          {
+            "id": "e2",
+            "type": "line",
+            "start": [
+              50,
+              30
+            ],
+            "end": [
+              -50,
+              30
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "line",
+            "start": [
+              -50,
+              30
+            ],
+            "end": [
+              -50,
+              -30
+            ]
+          },
+          {
+            "id": "diagonal",
+            "type": "centerline",
+            "start": [
+              -50,
+              -30
+            ],
+            "end": [
+              50,
+              30
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "type": "horizontal",
+            "entities": [
+              "e0"
+            ]
+          },
+          {
+            "type": "vertical",
+            "entities": [
+              "e1"
+            ]
+          },
+          {
+            "type": "horizontal",
+            "entities": [
+              "e2"
+            ]
+          },
+          {
+            "type": "vertical",
+            "entities": [
+              "e3"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "entities": [
+              "diagonal",
+              "origin"
+            ]
+          }
+        ],
+        "dimensions": [
+          {
+            "id": "WIDTH",
+            "type": "length",
+            "entity": "e0",
+            "value": 100,
+            "text_position": [
+              0,
+              -40
+            ]
+          },
+          {
+            "id": "HEIGHT",
+            "type": "length",
+            "entity": "e1",
+            "value": 60,
+            "text_position": [
+              60,
+              0
+            ]
+          }
+        ],
+        "solve": {
+          "target": "fully_defined"
+        },
+        "validation": {
+          "require_closed": true,
+          "closed_contours": 1
+        }
+      },
+      "result": {
+        "success": true,
+        "message": "Parametric sketch 'BaseProfile' created",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:50:36.256398",
+        "data": {
+          "sketch": "BaseProfile",
+          "sketch_name": "BaseProfile",
+          "status": "fully_defined",
+          "status_code": 3,
+          "constraint_status_evaluation_skipped": false,
+          "entities_created": 5,
+          "relations_created": 5,
+          "locked_trace_relations_skipped": 0,
+          "dimensions_created": 2,
+          "equations_created": 0,
+          "dimensions": [
+            {
+              "id": "WIDTH",
+              "name": "D1@BaseProfile@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+              "type": "length",
+              "value": 100,
+              "unit": "mm",
+              "driving": true,
+              "driven_state": 2,
+              "driven_state_name": "driving"
+            },
+            {
+              "id": "HEIGHT",
+              "name": "D2@BaseProfile@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+              "type": "length",
+              "value": 60,
+              "unit": "mm",
+              "driving": true,
+              "driven_state": 2,
+              "driven_state_name": "driving"
+            }
+          ],
+          "equations": [],
+          "dimension_input_guard": {
+            "preference_original": true,
+            "disabled_verified": true,
+            "preference_restored": true
+          },
+          "rebuild_count": 1,
+          "solver_time_sec": 0.094215,
+          "phase_timings_sec": {
+            "sketch_setup": 3.105189,
+            "geometry_creation": 0.554311,
+            "relations": 1.508595,
+            "dimensions_and_equations": 0.404922,
+            "verification": 0.065094
+          },
+          "slowest_entities": [
+            {
+              "id": "e0",
+              "type": "line",
+              "fit_points": 0,
+              "control_points": 0,
+              "created_segments": 1,
+              "elapsed_sec": 0.11418
+            },
+            {
+              "id": "e2",
+              "type": "line",
+              "fit_points": 0,
+              "control_points": 0,
+              "created_segments": 1,
+              "elapsed_sec": 0.111793
+            },
+            {
+              "id": "e1",
+              "type": "line",
+              "fit_points": 0,
+              "control_points": 0,
+              "created_segments": 1,
+              "elapsed_sec": 0.110225
+            },
+            {
+              "id": "e3",
+              "type": "line",
+              "fit_points": 0,
+              "control_points": 0,
+              "created_segments": 1,
+              "elapsed_sec": 0.109288
+            },
+            {
+              "id": "diagonal",
+              "type": "centerline",
+              "fit_points": 0,
+              "control_points": 0,
+              "created_segments": 1,
+              "elapsed_sec": 0.103051
+            }
+          ],
+          "closed_contours": 1,
+          "contour_enumeration_skipped": false,
+          "open_endpoints": [],
+          "self_intersections": [],
+          "bbox": {
+            "min": [
+              -50,
+              -30
+            ],
+            "max": [
+              50,
+              30
+            ],
+            "unit": "mm"
+          },
+          "entity_ids": {
+            "e0": {
+              "type": "line",
+              "construction": false,
+              "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUAAP////8AAAAA",
+              "source": {
+                "id": "e0",
+                "type": "line",
+                "start": [
+                  -50,
+                  -30
+                ],
+                "end": [
+                  50,
+                  -30
+                ]
+              },
+              "orientation_reversed": false,
+              "endpoint_error_mm": 0.0
+            },
+            "e1": {
+              "type": "line",
+              "construction": false,
+              "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUBAP////8AAAAA",
+              "source": {
+                "id": "e1",
+                "type": "line",
+                "start": [
+                  50,
+                  -30
+                ],
+                "end": [
+                  50,
+                  30
+                ]
+              },
+              "orientation_reversed": false,
+              "endpoint_error_mm": 0.0
+            },
+            "e2": {
+              "type": "line",
+              "construction": false,
+              "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUCAP////8AAAAA",
+              "source": {
+                "id": "e2",
+                "type": "line",
+                "start": [
+                  50,
+                  30
+                ],
+                "end": [
+                  -50,
+                  30
+                ]
+              },
+              "orientation_reversed": false,
+              "endpoint_error_mm": 0.0
+            },
+            "e3": {
+              "type": "line",
+              "construction": false,
+              "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUDAP////8AAAAA",
+              "source": {
+                "id": "e3",
+                "type": "line",
+                "start": [
+                  -50,
+                  30
+                ],
+                "end": [
+                  -50,
+                  -30
+                ]
+              },
+              "orientation_reversed": false,
+              "endpoint_error_mm": 0.0
+            },
+            "diagonal": {
+              "type": "centerline",
+              "construction": true,
+              "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUEAP////8AAAAA",
+              "source": {
+                "id": "diagonal",
+                "type": "centerline",
+                "start": [
+                  -50,
+                  -30
+                ],
+                "end": [
+                  50,
+                  30
+                ]
+              },
+              "orientation_reversed": false,
+              "endpoint_error_mm": 0.0
+            }
+          },
+          "rename_warning": null,
+          "orientation": {
+            "sketch_setup": {
+              "verified": true,
+              "normal_to_verified": true,
+              "changed": true,
+              "sketch": "草图1",
+              "angular_tolerance_deg": 0.1,
+              "initial_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "sketch_axes": {
+                "x": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "y": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "target_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "side": "sketch_front",
+                "up_axis": "+sketch_y"
+              },
+              "actual_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "angular_error_deg": {
+                "normal_deg": 0.0,
+                "up_deg": 0.0,
+                "right_deg": 0.0
+              },
+              "methods": [],
+              "attempts": [],
+              "native_command": {
+                "id": 169,
+                "enabled": false,
+                "return_value": null
+              },
+              "fit_to_screen": {
+                "verified": true,
+                "verification_applicable": false,
+                "reason": "empty_geometry",
+                "scope": "empty_geometry",
+                "changed": true,
+                "methods": [
+                  "ViewZoomtofit2"
+                ],
+                "attempts": []
+              }
+            },
+            "after_geometry": {
+              "verified": true,
+              "normal_to_verified": true,
+              "changed": true,
+              "sketch": "BaseProfile",
+              "angular_tolerance_deg": 0.1,
+              "initial_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "sketch_axes": {
+                "x": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "y": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "target_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "side": "sketch_front",
+                "up_axis": "+sketch_y"
+              },
+              "actual_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "angular_error_deg": {
+                "normal_deg": 0.0,
+                "up_deg": 0.0,
+                "right_deg": 0.0
+              },
+              "methods": [],
+              "attempts": [],
+              "native_command": {
+                "id": 169,
+                "enabled": false,
+                "return_value": null
+              },
+              "fit_to_screen": {
+                "verified": true,
+                "verification_applicable": true,
+                "scope": "active_sketch",
+                "changed": true,
+                "methods": [
+                  "ViewZoomTo2(active_geometry)"
+                ],
+                "attempts": [
+                  {
+                    "method": "ViewZoomTo2(active_geometry)",
+                    "return_value": null,
+                    "measurement": {
+                      "verified": true,
+                      "screen_bbox_px": [
+                        589.071,
+                        197.143,
+                        2231.929,
+                        1182.857
+                      ],
+                      "frame_px": [
+                        2460,
+                        1501
+                      ],
+                      "width_ratio": 0.667828,
+                      "height_ratio": 0.656705,
+                      "dominant_fill_ratio": 0.667828,
+                      "center_offset_ratio": 0.083716,
+                      "clipped": false,
+                      "scale2": 2.570238095238096,
+                      "limits": {
+                        "min_fill": 0.35,
+                        "max_fill": 0.9,
+                        "max_center_offset": 0.18
+                      }
+                    }
+                  }
+                ],
+                "initial": {
+                  "verified": true,
+                  "screen_bbox_px": [
+                    589.071,
+                    197.143,
+                    2231.929,
+                    1182.857
+                  ],
+                  "frame_px": [
+                    2460,
+                    1501
+                  ],
+                  "width_ratio": 0.667828,
+                  "height_ratio": 0.656705,
+                  "dominant_fill_ratio": 0.667828,
+                  "center_offset_ratio": 0.083716,
+                  "clipped": false,
+                  "scale2": 2.5702380952380954,
+                  "limits": {
+                    "min_fill": 0.35,
+                    "max_fill": 0.9,
+                    "max_center_offset": 0.18
+                  }
+                },
+                "actual": {
+                  "verified": true,
+                  "screen_bbox_px": [
+                    589.071,
+                    197.143,
+                    2231.929,
+                    1182.857
+                  ],
+                  "frame_px": [
+                    2460,
+                    1501
+                  ],
+                  "width_ratio": 0.667828,
+                  "height_ratio": 0.656705,
+                  "dominant_fill_ratio": 0.667828,
+                  "center_offset_ratio": 0.083716,
+                  "clipped": false,
+                  "scale2": 2.570238095238096,
+                  "limits": {
+                    "min_fill": 0.35,
+                    "max_fill": 0.9,
+                    "max_center_offset": 0.18
+                  }
+                }
+              }
+            }
+          },
+          "elapsed_ms": 8686.11,
+          "reactivated_after_rebuild": true
+        }
+      }
+    },
+    {
+      "tool": "analyze_sketch_dof",
+      "arguments": {
+        "sketch_name": "BaseProfile"
+      },
+      "result": {
+        "success": true,
+        "message": "DOF analysis: fully_defined",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:50:38.179620",
+        "data": {
+          "sketch": "BaseProfile",
+          "status": "fully_defined",
+          "status_code": 3,
+          "remaining_dof": 0,
+          "items": [
+            {
+              "entity": "e0",
+              "type": "line",
+              "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUAAP////8AAAAA",
+              "coordinates": {
+                "start": [
+                  -50.0,
+                  -30.0
+                ],
+                "end": [
+                  50.0,
+                  -30.0
+                ]
+              },
+              "status": "fully_defined",
+              "free": [],
+              "relations": [],
+              "dimensions": [],
+              "component": 1,
+              "recommendation": null
+            },
+            {
+              "entity": "e1",
+              "type": "line",
+              "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUBAP////8AAAAA",
+              "coordinates": {
+                "start": [
+                  50.0,
+                  -30.0
+                ],
+                "end": [
+                  50.0,
+                  30.0
+                ]
+              },
+              "status": "fully_defined",
+              "free": [],
+              "relations": [],
+              "dimensions": [],
+              "component": 1,
+              "recommendation": null
+            },
+            {
+              "entity": "e2",
+              "type": "line",
+              "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUCAP////8AAAAA",
+              "coordinates": {
+                "start": [
+                  50.0,
+                  30.0
+                ],
+                "end": [
+                  -50.0,
+                  30.0
+                ]
+              },
+              "status": "fully_defined",
+              "free": [],
+              "relations": [],
+              "dimensions": [],
+              "component": 1,
+              "recommendation": null
+            },
+            {
+              "entity": "e3",
+              "type": "line",
+              "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUDAP////8AAAAA",
+              "coordinates": {
+                "start": [
+                  -50.0,
+                  30.0
+                ],
+                "end": [
+                  -50.0,
+                  -30.0
+                ]
+              },
+              "status": "fully_defined",
+              "free": [],
+              "relations": [],
+              "dimensions": [],
+              "component": 1,
+              "recommendation": null
+            },
+            {
+              "entity": "diagonal",
+              "type": "line",
+              "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUEAP////8AAAAA",
+              "coordinates": {
+                "start": [
+                  -50.0,
+                  -30.0
+                ],
+                "end": [
+                  50.0,
+                  30.0
+                ]
+              },
+              "status": "fully_defined",
+              "free": [],
+              "relations": [],
+              "dimensions": [],
+              "component": 1,
+              "recommendation": null
+            }
+          ],
+          "connectivity_components": 1,
+          "conflict_candidates": [],
+          "false_parameterization": {
+            "fixed_relations": 0,
+            "parametric_quality": 1.0
+          }
+        }
+      }
+    },
+    {
+      "tool": "advanced_extrude",
+      "arguments": {
+        "sketch_name": "BaseProfile",
+        "depth": 8,
+        "feature_name": "BaseThickness",
+        "unit": "mm"
+      },
+      "result": {
+        "success": true,
+        "message": "Extrude 'BaseThickness': 6 face(s), bodies 0 -> 1, bbox [-50.0, -30.0, 0.0]..[50.0, 30.0, 8.0] mm [blind, typed=True]",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:50:40.254729",
+        "data": {
+          "feature_name": "BaseThickness",
+          "requested_name": "BaseThickness",
+          "rename_warning": null,
+          "face_count": 6,
+          "feature_bbox": {
+            "min": [
+              -50.0,
+              -30.0,
+              0.0
+            ],
+            "max": [
+              50.0,
+              30.0,
+              8.0
+            ]
+          },
+          "bbox_unit": "mm",
+          "bodies_before": 0,
+          "bodies_after": 1,
+          "body_names_before": [],
+          "body_names_after": [
+            "BaseThickness"
+          ],
+          "merged_bodies": [],
+          "new_bodies": [
+            "BaseThickness"
+          ],
+          "sketch_name": "BaseProfile",
+          "end_condition": "blind",
+          "start_condition": "sketch_plane",
+          "depth": 8,
+          "unit": "mm",
+          "scope_bodies": [],
+          "scope_name_restorations": [],
+          "scope_feature_renames": [],
+          "double_ended": false,
+          "typed_feature_manager": true
+        }
+      }
+    },
+    {
+      "tool": "list_bodies",
+      "arguments": {
+        "unit": "mm"
+      },
+      "result": {
+        "success": true,
+        "message": "1 solid body(ies)",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:50:40.380830",
+        "data": {
+          "bodies": [
+            {
+              "name": "BaseThickness",
+              "visible": true,
+              "face_count": 6,
+              "bbox": {
+                "min": [
+                  -50.0,
+                  -30.0,
+                  0.0
+                ],
+                "max": [
+                  50.0,
+                  30.0,
+                  8.0
+                ]
+              }
+            }
+          ],
+          "count": 1,
+          "bbox_unit": "mm"
+        }
+      }
+    },
+    {
+      "tool": "rename_body",
+      "arguments": {
+        "old_name": "BaseThickness",
+        "new_name": "PlateBody"
+      },
+      "result": {
+        "success": true,
+        "message": "Body renamed: 'BaseThickness' -> 'PlateBody'",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:50:40.479489",
+        "data": {
+          "old_name": "BaseThickness",
+          "new_name": "PlateBody"
+        }
+      }
+    },
+    {
+      "tool": "create_parametric_sketch",
+      "arguments": {
+        "name": "MountHoles",
+        "plane": "Front",
+        "unit": "mm",
+        "entities": [
+          {
+            "id": "h0",
+            "type": "circle",
+            "center": [
+              -40,
+              -20
+            ],
+            "radius": 3
+          },
+          {
+            "id": "h1",
+            "type": "circle",
+            "center": [
+              40,
+              -20
+            ],
+            "radius": 3
+          },
+          {
+            "id": "h2",
+            "type": "circle",
+            "center": [
+              40,
+              20
+            ],
+            "radius": 3
+          },
+          {
+            "id": "h3",
+            "type": "circle",
+            "center": [
+              -40,
+              20
+            ],
+            "radius": 3
+          }
+        ],
+        "dimensions": [
+          {
+            "id": "HOLE_D_0",
+            "type": "diameter",
+            "entities": [
+              "h0"
+            ],
+            "value": 6,
+            "text_position": [
+              -34,
+              -14
+            ]
+          },
+          {
+            "id": "HOLE_X_0",
+            "type": "horizontal",
+            "entities": [
+              "origin",
+              "h0.center"
+            ],
+            "value": 40,
+            "text_position": [
+              -20.0,
+              -28
+            ]
+          },
+          {
+            "id": "HOLE_Y_0",
+            "type": "vertical",
+            "entities": [
+              "origin",
+              "h0.center"
+            ],
+            "value": 20,
+            "text_position": [
+              -32,
+              -10.0
+            ]
+          },
+          {
+            "id": "HOLE_D_1",
+            "type": "diameter",
+            "entities": [
+              "h1"
+            ],
+            "value": 6,
+            "text_position": [
+              46,
+              -14
+            ]
+          },
+          {
+            "id": "HOLE_X_1",
+            "type": "horizontal",
+            "entities": [
+              "origin",
+              "h1.center"
+            ],
+            "value": 40,
+            "text_position": [
+              20.0,
+              -28
+            ]
+          },
+          {
+            "id": "HOLE_Y_1",
+            "type": "vertical",
+            "entities": [
+              "origin",
+              "h1.center"
+            ],
+            "value": 20,
+            "text_position": [
+              48,
+              -10.0
+            ]
+          },
+          {
+            "id": "HOLE_D_2",
+            "type": "diameter",
+            "entities": [
+              "h2"
+            ],
+            "value": 6,
+            "text_position": [
+              46,
+              26
+            ]
+          },
+          {
+            "id": "HOLE_X_2",
+            "type": "horizontal",
+            "entities": [
+              "origin",
+              "h2.center"
+            ],
+            "value": 40,
+            "text_position": [
+              20.0,
+              12
+            ]
+          },
+          {
+            "id": "HOLE_Y_2",
+            "type": "vertical",
+            "entities": [
+              "origin",
+              "h2.center"
+            ],
+            "value": 20,
+            "text_position": [
+              48,
+              10.0
+            ]
+          },
+          {
+            "id": "HOLE_D_3",
+            "type": "diameter",
+            "entities": [
+              "h3"
+            ],
+            "value": 6,
+            "text_position": [
+              -34,
+              26
+            ]
+          },
+          {
+            "id": "HOLE_X_3",
+            "type": "horizontal",
+            "entities": [
+              "origin",
+              "h3.center"
+            ],
+            "value": 40,
+            "text_position": [
+              -20.0,
+              12
+            ]
+          },
+          {
+            "id": "HOLE_Y_3",
+            "type": "vertical",
+            "entities": [
+              "origin",
+              "h3.center"
+            ],
+            "value": 20,
+            "text_position": [
+              -32,
+              10.0
+            ]
+          }
+        ],
+        "solve": {
+          "target": "fully_defined"
+        },
+        "validation": {
+          "closed_contours": 4
+        }
+      },
+      "result": {
+        "success": true,
+        "message": "Parametric sketch 'MountHoles' created",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:50:52.061065",
+        "data": {
+          "sketch": "MountHoles",
+          "sketch_name": "MountHoles",
+          "status": "fully_defined",
+          "status_code": 3,
+          "constraint_status_evaluation_skipped": false,
+          "entities_created": 4,
+          "relations_created": 0,
+          "locked_trace_relations_skipped": 0,
+          "dimensions_created": 12,
+          "equations_created": 0,
+          "dimensions": [
+            {
+              "id": "HOLE_D_0",
+              "name": "D1@MountHoles@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+              "type": "diameter",
+              "value": 6,
+              "unit": "mm",
+              "driving": true,
+              "driven_state": 2,
+              "driven_state_name": "driving"
+            },
+            {
+              "id": "HOLE_X_0",
+              "name": "D2@MountHoles@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+              "type": "horizontal",
+              "value": 40,
+              "unit": "mm",
+              "driving": true,
+              "driven_state": 2,
+              "driven_state_name": "driving"
+            },
+            {
+              "id": "HOLE_Y_0",
+              "name": "D3@MountHoles@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+              "type": "vertical",
+              "value": 20,
+              "unit": "mm",
+              "driving": true,
+              "driven_state": 2,
+              "driven_state_name": "driving"
+            },
+            {
+              "id": "HOLE_D_1",
+              "name": "D4@MountHoles@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+              "type": "diameter",
+              "value": 6,
+              "unit": "mm",
+              "driving": true,
+              "driven_state": 2,
+              "driven_state_name": "driving"
+            },
+            {
+              "id": "HOLE_X_1",
+              "name": "D5@MountHoles@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+              "type": "horizontal",
+              "value": 40,
+              "unit": "mm",
+              "driving": true,
+              "driven_state": 2,
+              "driven_state_name": "driving"
+            },
+            {
+              "id": "HOLE_Y_1",
+              "name": "D6@MountHoles@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+              "type": "vertical",
+              "value": 20,
+              "unit": "mm",
+              "driving": true,
+              "driven_state": 2,
+              "driven_state_name": "driving"
+            },
+            {
+              "id": "HOLE_D_2",
+              "name": "D7@MountHoles@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+              "type": "diameter",
+              "value": 6,
+              "unit": "mm",
+              "driving": true,
+              "driven_state": 2,
+              "driven_state_name": "driving"
+            },
+            {
+              "id": "HOLE_X_2",
+              "name": "D8@MountHoles@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+              "type": "horizontal",
+              "value": 40,
+              "unit": "mm",
+              "driving": true,
+              "driven_state": 2,
+              "driven_state_name": "driving"
+            },
+            {
+              "id": "HOLE_Y_2",
+              "name": "D9@MountHoles@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+              "type": "vertical",
+              "value": 20,
+              "unit": "mm",
+              "driving": true,
+              "driven_state": 2,
+              "driven_state_name": "driving"
+            },
+            {
+              "id": "HOLE_D_3",
+              "name": "D10@MountHoles@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+              "type": "diameter",
+              "value": 6,
+              "unit": "mm",
+              "driving": true,
+              "driven_state": 2,
+              "driven_state_name": "driving"
+            },
+            {
+              "id": "HOLE_X_3",
+              "name": "D11@MountHoles@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+              "type": "horizontal",
+              "value": 40,
+              "unit": "mm",
+              "driving": true,
+              "driven_state": 2,
+              "driven_state_name": "driving"
+            },
+            {
+              "id": "HOLE_Y_3",
+              "name": "D12@MountHoles@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+              "type": "vertical",
+              "value": 20,
+              "unit": "mm",
+              "driving": true,
+              "driven_state": 2,
+              "driven_state_name": "driving"
+            }
+          ],
+          "equations": [],
+          "dimension_input_guard": {
+            "preference_original": true,
+            "disabled_verified": true,
+            "preference_restored": true
+          },
+          "rebuild_count": 1,
+          "solver_time_sec": 0.103766,
+          "phase_timings_sec": {
+            "sketch_setup": 3.873626,
+            "geometry_creation": 0.446336,
+            "relations": 3e-06,
+            "dimensions_and_equations": 2.882792,
+            "verification": 0.063402
+          },
+          "slowest_entities": [
+            {
+              "id": "h0",
+              "type": "circle",
+              "fit_points": 0,
+              "control_points": 0,
+              "created_segments": 1,
+              "elapsed_sec": 0.131114
+            },
+            {
+              "id": "h3",
+              "type": "circle",
+              "fit_points": 0,
+              "control_points": 0,
+              "created_segments": 1,
+              "elapsed_sec": 0.105711
+            },
+            {
+              "id": "h2",
+              "type": "circle",
+              "fit_points": 0,
+              "control_points": 0,
+              "created_segments": 1,
+              "elapsed_sec": 0.103525
+            },
+            {
+              "id": "h1",
+              "type": "circle",
+              "fit_points": 0,
+              "control_points": 0,
+              "created_segments": 1,
+              "elapsed_sec": 0.100625
+            }
+          ],
+          "closed_contours": 4,
+          "contour_enumeration_skipped": false,
+          "open_endpoints": [],
+          "self_intersections": [],
+          "bbox": {
+            "min": [
+              -43.0,
+              -23.0
+            ],
+            "max": [
+              43.0,
+              23.0
+            ],
+            "unit": "mm"
+          },
+          "entity_ids": {
+            "h0": {
+              "type": "circle",
+              "construction": false,
+              "persistent_id": "OEoAAAYAAAD//v8AAAAAAFIAAAD//wEACwBzZ0FyY0hhbmRsZQAA/////wAAAAA=",
+              "source": {
+                "id": "h0",
+                "type": "circle",
+                "center": [
+                  -40,
+                  -20
+                ],
+                "radius": 3
+              },
+              "orientation_reversed": false,
+              "endpoint_error_mm": 0.0
+            },
+            "h1": {
+              "type": "circle",
+              "construction": false,
+              "persistent_id": "OEoAAAYAAAD//v8AAAAAAFIAAAD//wEACwBzZ0FyY0hhbmRsZQEA/////wAAAAA=",
+              "source": {
+                "id": "h1",
+                "type": "circle",
+                "center": [
+                  40,
+                  -20
+                ],
+                "radius": 3
+              },
+              "orientation_reversed": false,
+              "endpoint_error_mm": 0.0
+            },
+            "h2": {
+              "type": "circle",
+              "construction": false,
+              "persistent_id": "OEoAAAYAAAD//v8AAAAAAFIAAAD//wEACwBzZ0FyY0hhbmRsZQIA/////wAAAAA=",
+              "source": {
+                "id": "h2",
+                "type": "circle",
+                "center": [
+                  40,
+                  20
+                ],
+                "radius": 3
+              },
+              "orientation_reversed": false,
+              "endpoint_error_mm": 0.0
+            },
+            "h3": {
+              "type": "circle",
+              "construction": false,
+              "persistent_id": "OEoAAAYAAAD//v8AAAAAAFIAAAD//wEACwBzZ0FyY0hhbmRsZQMA/////wAAAAA=",
+              "source": {
+                "id": "h3",
+                "type": "circle",
+                "center": [
+                  -40,
+                  20
+                ],
+                "radius": 3
+              },
+              "orientation_reversed": false,
+              "endpoint_error_mm": 0.0
+            }
+          },
+          "rename_warning": null,
+          "orientation": {
+            "sketch_setup": {
+              "verified": true,
+              "normal_to_verified": true,
+              "changed": true,
+              "sketch": "草图2",
+              "angular_tolerance_deg": 0.1,
+              "initial_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "sketch_axes": {
+                "x": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "y": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "target_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "side": "sketch_front",
+                "up_axis": "+sketch_y"
+              },
+              "actual_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "angular_error_deg": {
+                "normal_deg": 0.0,
+                "up_deg": 0.0,
+                "right_deg": 0.0
+              },
+              "methods": [],
+              "attempts": [],
+              "native_command": {
+                "id": 169,
+                "enabled": false,
+                "return_value": null
+              },
+              "fit_to_screen": {
+                "verified": true,
+                "verification_applicable": true,
+                "scope": "visible_bodies",
+                "changed": true,
+                "methods": [
+                  "ViewZoomTo2(active_geometry)"
+                ],
+                "attempts": [
+                  {
+                    "method": "ViewZoomTo2(active_geometry)",
+                    "return_value": null,
+                    "measurement": {
+                      "verified": true,
+                      "screen_bbox_px": [
+                        589.071,
+                        197.143,
+                        2231.929,
+                        1182.857
+                      ],
+                      "frame_px": [
+                        2460,
+                        1501
+                      ],
+                      "width_ratio": 0.667828,
+                      "height_ratio": 0.656705,
+                      "dominant_fill_ratio": 0.667828,
+                      "center_offset_ratio": 0.083716,
+                      "clipped": false,
+                      "scale2": 2.5702380952380954,
+                      "limits": {
+                        "min_fill": 0.35,
+                        "max_fill": 0.9,
+                        "max_center_offset": 0.18
+                      }
+                    }
+                  }
+                ],
+                "initial": {
+                  "verified": true,
+                  "screen_bbox_px": [
+                    652.187,
+                    235.012,
+                    2168.813,
+                    1144.988
+                  ],
+                  "frame_px": [
+                    2460,
+                    1501
+                  ],
+                  "width_ratio": 0.616515,
+                  "height_ratio": 0.606246,
+                  "dominant_fill_ratio": 0.616515,
+                  "center_offset_ratio": 0.083716,
+                  "clipped": false,
+                  "scale2": 2.3727507692307688,
+                  "limits": {
+                    "min_fill": 0.35,
+                    "max_fill": 0.9,
+                    "max_center_offset": 0.18
+                  }
+                },
+                "actual": {
+                  "verified": true,
+                  "screen_bbox_px": [
+                    589.071,
+                    197.143,
+                    2231.929,
+                    1182.857
+                  ],
+                  "frame_px": [
+                    2460,
+                    1501
+                  ],
+                  "width_ratio": 0.667828,
+                  "height_ratio": 0.656705,
+                  "dominant_fill_ratio": 0.667828,
+                  "center_offset_ratio": 0.083716,
+                  "clipped": false,
+                  "scale2": 2.5702380952380954,
+                  "limits": {
+                    "min_fill": 0.35,
+                    "max_fill": 0.9,
+                    "max_center_offset": 0.18
+                  }
+                }
+              }
+            },
+            "after_geometry": {
+              "verified": true,
+              "normal_to_verified": true,
+              "changed": true,
+              "sketch": "MountHoles",
+              "angular_tolerance_deg": 0.1,
+              "initial_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "sketch_axes": {
+                "x": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "y": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "target_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "side": "sketch_front",
+                "up_axis": "+sketch_y"
+              },
+              "actual_axes": {
+                "right": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "up": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "toward_viewer": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "angular_error_deg": {
+                "normal_deg": 0.0,
+                "up_deg": 0.0,
+                "right_deg": 0.0
+              },
+              "methods": [],
+              "attempts": [],
+              "native_command": {
+                "id": 169,
+                "enabled": false,
+                "return_value": null
+              },
+              "fit_to_screen": {
+                "verified": true,
+                "verification_applicable": true,
+                "scope": "active_sketch",
+                "changed": true,
+                "methods": [
+                  "ViewZoomTo2(active_geometry)"
+                ],
+                "attempts": [
+                  {
+                    "method": "ViewZoomTo2(active_geometry)",
+                    "return_value": null,
+                    "measurement": {
+                      "verified": true,
+                      "screen_bbox_px": [
+                        520.044,
+                        213.709,
+                        2300.956,
+                        1166.291
+                      ],
+                      "frame_px": [
+                        2460,
+                        1501
+                      ],
+                      "width_ratio": 0.723948,
+                      "height_ratio": 0.634631,
+                      "dominant_fill_ratio": 0.723948,
+                      "center_offset_ratio": 0.083716,
+                      "clipped": false,
+                      "scale2": 3.239795918367347,
+                      "limits": {
+                        "min_fill": 0.35,
+                        "max_fill": 0.9,
+                        "max_center_offset": 0.18
+                      }
+                    }
+                  }
+                ],
+                "initial": {
+                  "verified": true,
+                  "screen_bbox_px": [
+                    520.044,
+                    213.709,
+                    2300.956,
+                    1166.291
+                  ],
+                  "frame_px": [
+                    2460,
+                    1501
+                  ],
+                  "width_ratio": 0.723948,
+                  "height_ratio": 0.634631,
+                  "dominant_fill_ratio": 0.723948,
+                  "center_offset_ratio": 0.083716,
+                  "clipped": false,
+                  "scale2": 3.239795918367347,
+                  "limits": {
+                    "min_fill": 0.35,
+                    "max_fill": 0.9,
+                    "max_center_offset": 0.18
+                  }
+                },
+                "actual": {
+                  "verified": true,
+                  "screen_bbox_px": [
+                    520.044,
+                    213.709,
+                    2300.956,
+                    1166.291
+                  ],
+                  "frame_px": [
+                    2460,
+                    1501
+                  ],
+                  "width_ratio": 0.723948,
+                  "height_ratio": 0.634631,
+                  "dominant_fill_ratio": 0.723948,
+                  "center_offset_ratio": 0.083716,
+                  "clipped": false,
+                  "scale2": 3.239795918367347,
+                  "limits": {
+                    "min_fill": 0.35,
+                    "max_fill": 0.9,
+                    "max_center_offset": 0.18
+                  }
+                }
+              }
+            }
+          },
+          "elapsed_ms": 10500.428,
+          "reactivated_after_rebuild": true
+        }
+      }
+    },
+    {
+      "tool": "advanced_cut",
+      "arguments": {
+        "sketch_name": "MountHoles",
+        "end_condition": "through_all_both",
+        "scope_bodies": [
+          "PlateBody"
+        ],
+        "feature_name": "MountHoleCut",
+        "unit": "mm"
+      },
+      "result": {
+        "success": true,
+        "message": "Cut 'MountHoleCut': 4 face(s), bodies 1 -> 1, bbox [-43.1076, -23.1076, -0.1077]..[43.1076, 23.1076, 8.0] mm [through_all_both, typed=True]",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:50:53.838687",
+        "data": {
+          "feature_name": "MountHoleCut",
+          "requested_name": "MountHoleCut",
+          "rename_warning": null,
+          "face_count": 4,
+          "feature_bbox": {
+            "min": [
+              -43.1076,
+              -23.1076,
+              -0.1077
+            ],
+            "max": [
+              43.1076,
+              23.1076,
+              8.0
+            ]
+          },
+          "bbox_unit": "mm",
+          "bodies_before": 1,
+          "bodies_after": 1,
+          "body_names_before": [
+            "PlateBody"
+          ],
+          "body_names_after": [
+            "PlateBody"
+          ],
+          "merged_bodies": [],
+          "new_bodies": [],
+          "sketch_name": "MountHoles",
+          "end_condition": "through_all_both",
+          "start_condition": "sketch_plane",
+          "depth": 10.0,
+          "unit": "mm",
+          "scope_bodies": [
+            "PlateBody"
+          ],
+          "scope_name_restorations": [],
+          "scope_feature_renames": [],
+          "double_ended": true,
+          "typed_feature_manager": true
+        }
+      }
+    },
+    {
+      "tool": "fillet_edges",
+      "arguments": {
+        "radius": 3,
+        "edge_rays": [
+          {
+            "origin": [
+              -70.0,
+              -50.0,
+              4
+            ],
+            "direction": [
+              1.0,
+              1.0,
+              0
+            ],
+            "radius": 0.2
+          },
+          {
+            "origin": [
+              70.0,
+              -50.0,
+              4
+            ],
+            "direction": [
+              -1.0,
+              1.0,
+              0
+            ],
+            "radius": 0.2
+          },
+          {
+            "origin": [
+              70.0,
+              50.0,
+              4
+            ],
+            "direction": [
+              -1.0,
+              -1.0,
+              0
+            ],
+            "radius": 0.2
+          },
+          {
+            "origin": [
+              -70.0,
+              50.0,
+              4
+            ],
+            "direction": [
+              1.0,
+              -1.0,
+              0
+            ],
+            "radius": 0.2
+          }
+        ],
+        "feature_name": "OuterFillet",
+        "unit": "mm"
+      },
+      "result": {
+        "success": true,
+        "message": "Fillet 'OuterFillet': 4 face(s), bodies 1 -> 1",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:50:55.278634",
+        "data": {
+          "feature_name": "OuterFillet",
+          "requested_name": "OuterFillet",
+          "rename_warning": null,
+          "face_count": 4,
+          "total_faces_before": 10,
+          "total_faces_after": 14,
+          "bodies_before": 1,
+          "bodies_after": 1,
+          "radius": 3,
+          "api_error": null
+        }
+      }
+    },
+    {
+      "tool": "save_document",
+      "arguments": {},
+      "result": {
+        "success": true,
+        "message": "Saved: D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:50:55.564479",
+        "data": {
+          "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+          "method": "IModelDoc2.Save3(typed)",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    {
+      "tool": "close_document",
+      "arguments": {
+        "save": false
+      },
+      "result": {
+        "success": true,
+        "message": "Closed: GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:50:55.869657",
+        "data": {
+          "document": "GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT"
+        }
+      }
+    },
+    {
+      "tool": "open_document",
+      "arguments": {
+        "filepath": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT"
+      },
+      "result": {
+        "success": true,
+        "message": "Opened: GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:50:56.846177",
+        "data": {
+          "name": "GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+          "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT"
+        }
+      }
+    },
+    {
+      "tool": "export_bundle",
+      "arguments": {
+        "sldprt_path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\Plate100.SLDPRT",
+        "step_path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\Plate100.step",
+        "stl_directory": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\stl100",
+        "unit": "mm"
+      },
+      "result": {
+        "success": true,
+        "message": "Export bundle committed",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:51:20.943525",
+        "data": {
+          "schema": "solidworks-mcp/export-bundle/v1",
+          "source_document": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+          "solidworks_version": "34.0.0",
+          "mcp_version": "6.5.31",
+          "unit": "mm",
+          "created_at": 1791010280.93111,
+          "files": [
+            {
+              "kind": "sldprt",
+              "target": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\Plate100.SLDPRT",
+              "verified": true,
+              "inspection": {
+                "container": "SOLIDWORKS_NATIVE",
+                "signature_hex": "CBDEB33E00000004",
+                "native_record_offset": 17,
+                "size_bytes": 91961
+              },
+              "size_bytes": 91961,
+              "sha256": "71d63d318e7923eab905daf623bec89899ea83bfa63baaa0bd05d694c5606929"
+            },
+            {
+              "kind": "step",
+              "target": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\Plate100.step",
+              "verified": true,
+              "inspection": {
+                "format": "ISO-10303-21",
+                "entity_records": 785,
+                "solid_body_count": 1,
+                "closed_shell_count": 1,
+                "size_bytes": 63415,
+                "expected_solid_body_count": 1
+              },
+              "size_bytes": 63415,
+              "sha256": "f1194113021daa26a18bd33a4b002a7c4bd63ca663f0309e8ad9b3df1da4d333"
+            },
+            {
+              "kind": "stl",
+              "body": "PlateBody",
+              "target": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\stl100\\PlateBody.stl",
+              "verified": true,
+              "inspection": {
+                "triangles": 756,
+                "bbox": {
+                  "min": [
+                    -50.0,
+                    -30.0,
+                    -1.2000000424450263e-05
+                  ],
+                  "max": [
+                    50.0,
+                    30.0,
+                    8.0
+                  ]
+                },
+                "native_export": {
+                  "ok": true,
+                  "errors": 0,
+                  "warnings": 0,
+                  "backend": "solidworks_itessellation",
+                  "triangles": 756,
+                  "tessellation": {
+                    "facet_count": 756,
+                    "translation": [
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "deviation_m": 2e-05,
+                    "angle_tolerance_rad": 0.17453292519943295
+                  }
+                },
+                "bbox_verification": {
+                  "cad_bbox": {
+                    "min": [
+                      -50.0,
+                      -30.0,
+                      -0.1077
+                    ],
+                    "max": [
+                      50.0,
+                      30.0,
+                      8.0
+                    ]
+                  },
+                  "extent_delta": [
+                    0.0,
+                    0.0,
+                    -0.10768799999957501
+                  ],
+                  "coordinate_translation": [
+                    0.0,
+                    0.0,
+                    0.05384399999978778
+                  ],
+                  "tolerance": 0.25,
+                  "preserve_origin": true,
+                  "passed": true
+                }
+              },
+              "size_bytes": 37884,
+              "sha256": "fc4ed6c814f667a5c4548fe8be035125f57825d984ede8be613ddaf43cbd862e"
+            }
+          ],
+          "bodies": [
+            {
+              "name": "PlateBody",
+              "visible": true,
+              "face_count": 14,
+              "bbox": {
+                "min": [
+                  -50.0,
+                  -30.0,
+                  -0.1077
+                ],
+                "max": [
+                  50.0,
+                  30.0,
+                  8.0
+                ]
+              }
+            }
+          ],
+          "stl_settings": {
+            "backend": "solidworks_itessellation",
+            "unit": "mm",
+            "meters_to_unit": 1000.0,
+            "quality": "fine",
+            "binary": true,
+            "preserve_origin": true,
+            "deviation_mm": 0.02,
+            "angle_tolerance_deg": 10.0,
+            "max_triangles": 5000000,
+            "improved_quality": true,
+            "preferences_mutated": false,
+            "modal_preview_disabled": true
+          },
+          "rebuild_verified": true,
+          "committed": true,
+          "manifest": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\manifest.json"
+        }
+      }
+    },
+    {
+      "tool": "save_document",
+      "arguments": {},
+      "result": {
+        "success": true,
+        "message": "Saved: D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:51:33.512761",
+        "data": {
+          "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+          "method": "IModelDoc2.Save3(typed)",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    {
+      "tool": "close_document",
+      "arguments": {
+        "save": false
+      },
+      "result": {
+        "success": true,
+        "message": "Closed: GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:51:33.805177",
+        "data": {
+          "document": "GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT"
+        }
+      }
+    },
+    {
+      "tool": "open_document",
+      "arguments": {
+        "filepath": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT"
+      },
+      "result": {
+        "success": true,
+        "message": "Opened: GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:51:34.707044",
+        "data": {
+          "name": "GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+          "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT"
+        }
+      }
+    },
+    {
+      "tool": "export_bundle",
+      "arguments": {
+        "sldprt_path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\Plate120.SLDPRT",
+        "step_path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\Plate120.step",
+        "stl_directory": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\stl120",
+        "unit": "mm"
+      },
+      "result": {
+        "success": true,
+        "message": "Export bundle committed",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:51:59.160709",
+        "data": {
+          "schema": "solidworks-mcp/export-bundle/v1",
+          "source_document": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+          "solidworks_version": "34.0.0",
+          "mcp_version": "6.5.31",
+          "unit": "mm",
+          "created_at": 1791010319.1474085,
+          "files": [
+            {
+              "kind": "sldprt",
+              "target": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\Plate120.SLDPRT",
+              "verified": true,
+              "inspection": {
+                "container": "SOLIDWORKS_NATIVE",
+                "signature_hex": "5ABE652700000004",
+                "native_record_offset": 13,
+                "size_bytes": 92527
+              },
+              "size_bytes": 92527,
+              "sha256": "df40076c37ea689021ff40fdf334de35b4e87e71d9efb84c5f3d76437f00058f"
+            },
+            {
+              "kind": "step",
+              "target": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\Plate120.step",
+              "verified": true,
+              "inspection": {
+                "format": "ISO-10303-21",
+                "entity_records": 785,
+                "solid_body_count": 1,
+                "closed_shell_count": 1,
+                "size_bytes": 63455,
+                "expected_solid_body_count": 1
+              },
+              "size_bytes": 63455,
+              "sha256": "49382e905b3b7c40fc3b505940814dea492dd535379917cdf5013b0eb4c1b6e2"
+            },
+            {
+              "kind": "stl",
+              "body": "PlateBody",
+              "target": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\stl120\\PlateBody.stl",
+              "verified": true,
+              "inspection": {
+                "triangles": 760,
+                "bbox": {
+                  "min": [
+                    -60.0,
+                    -30.0,
+                    -1.2000000424450263e-05
+                  ],
+                  "max": [
+                    60.0,
+                    30.0,
+                    8.0
+                  ]
+                },
+                "native_export": {
+                  "ok": true,
+                  "errors": 0,
+                  "warnings": 0,
+                  "backend": "solidworks_itessellation",
+                  "triangles": 760,
+                  "tessellation": {
+                    "facet_count": 760,
+                    "translation": [
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "deviation_m": 2e-05,
+                    "angle_tolerance_rad": 0.17453292519943295
+                  }
+                },
+                "bbox_verification": {
+                  "cad_bbox": {
+                    "min": [
+                      -60.0,
+                      -30.0,
+                      -0.1077
+                    ],
+                    "max": [
+                      60.0,
+                      30.0,
+                      8.0
+                    ]
+                  },
+                  "extent_delta": [
+                    0.0,
+                    0.0,
+                    -0.10768799999957501
+                  ],
+                  "coordinate_translation": [
+                    0.0,
+                    0.0,
+                    0.05384399999978778
+                  ],
+                  "tolerance": 0.3,
+                  "preserve_origin": true,
+                  "passed": true
+                }
+              },
+              "size_bytes": 38084,
+              "sha256": "461c4ae52a878950114fd5290aa1c24b3040cf14fdb9a84a40bdb309dab3d1f9"
+            }
+          ],
+          "bodies": [
+            {
+              "name": "PlateBody",
+              "visible": true,
+              "face_count": 14,
+              "bbox": {
+                "min": [
+                  -60.0,
+                  -30.0,
+                  -0.1077
+                ],
+                "max": [
+                  60.0,
+                  30.0,
+                  8.0
+                ]
+              }
+            }
+          ],
+          "stl_settings": {
+            "backend": "solidworks_itessellation",
+            "unit": "mm",
+            "meters_to_unit": 1000.0,
+            "quality": "fine",
+            "binary": true,
+            "preserve_origin": true,
+            "deviation_mm": 0.02,
+            "angle_tolerance_deg": 10.0,
+            "max_triangles": 5000000,
+            "improved_quality": true,
+            "preferences_mutated": false,
+            "modal_preview_disabled": true
+          },
+          "rebuild_verified": true,
+          "committed": true,
+          "manifest": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\manifest-1791010319.json"
+        }
+      }
+    },
+    {
+      "tool": "take_screenshot",
+      "arguments": {
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\isometric.png",
+        "orientation": "isometric"
+      },
+      "result": {
+        "success": true,
+        "message": "Screenshot saved: D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\isometric.png",
+        "error_code": 0,
+        "error_name": "swSuccess",
+        "timestamp": "2026-10-03T14:52:00.344871",
+        "data": {
+          "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\isometric.png",
+          "size_bytes": 326102,
+          "capture_method": "save_as3",
+          "compressed": true,
+          "dominant_tone_share": 0.4099,
+          "central_edge_share": 0.053624,
+          "readability_reason": null,
+          "frame_unreadable": false
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "initial_checkpoint",
+      "passed": true,
+      "actual": {
+        "success": true,
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\checkpoints\\start.SLDPRT",
+        "size_bytes": 41607,
+        "errors": 0,
+        "warnings": 0,
+        "manifest": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\checkpoints\\start.SLDPRT.manifest.json",
+        "retention_removed": []
+      }
+    },
+    {
+      "name": "base_fully_defined",
+      "passed": true,
+      "actual": "fully_defined"
+    },
+    {
+      "name": "base_dof",
+      "passed": true,
+      "actual": {
+        "sketch": "BaseProfile",
+        "status": "fully_defined",
+        "status_code": 3,
+        "remaining_dof": 0,
+        "items": [
+          {
+            "entity": "e0",
+            "type": "line",
+            "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUAAP////8AAAAA",
+            "coordinates": {
+              "start": [
+                -50.0,
+                -30.0
+              ],
+              "end": [
+                50.0,
+                -30.0
+              ]
+            },
+            "status": "fully_defined",
+            "free": [],
+            "relations": [],
+            "dimensions": [],
+            "component": 1,
+            "recommendation": null
+          },
+          {
+            "entity": "e1",
+            "type": "line",
+            "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUBAP////8AAAAA",
+            "coordinates": {
+              "start": [
+                50.0,
+                -30.0
+              ],
+              "end": [
+                50.0,
+                30.0
+              ]
+            },
+            "status": "fully_defined",
+            "free": [],
+            "relations": [],
+            "dimensions": [],
+            "component": 1,
+            "recommendation": null
+          },
+          {
+            "entity": "e2",
+            "type": "line",
+            "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUCAP////8AAAAA",
+            "coordinates": {
+              "start": [
+                50.0,
+                30.0
+              ],
+              "end": [
+                -50.0,
+                30.0
+              ]
+            },
+            "status": "fully_defined",
+            "free": [],
+            "relations": [],
+            "dimensions": [],
+            "component": 1,
+            "recommendation": null
+          },
+          {
+            "entity": "e3",
+            "type": "line",
+            "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUDAP////8AAAAA",
+            "coordinates": {
+              "start": [
+                -50.0,
+                30.0
+              ],
+              "end": [
+                -50.0,
+                -30.0
+              ]
+            },
+            "status": "fully_defined",
+            "free": [],
+            "relations": [],
+            "dimensions": [],
+            "component": 1,
+            "recommendation": null
+          },
+          {
+            "entity": "diagonal",
+            "type": "line",
+            "persistent_id": "OEoAAAYAAAD//v8AAAAAAEkAAAD//wEADABzZ0xpbmVIYW5kbGUEAP////8AAAAA",
+            "coordinates": {
+              "start": [
+                -50.0,
+                -30.0
+              ],
+              "end": [
+                50.0,
+                30.0
+              ]
+            },
+            "status": "fully_defined",
+            "free": [],
+            "relations": [],
+            "dimensions": [],
+            "component": 1,
+            "recommendation": null
+          }
+        ],
+        "connectivity_components": 1,
+        "conflict_candidates": [],
+        "false_parameterization": {
+          "fixed_relations": 0,
+          "parametric_quality": 1.0
+        }
+      }
+    },
+    {
+      "name": "holes_fully_defined",
+      "passed": true,
+      "actual": "fully_defined"
+    },
+    {
+      "name": "geometry_100",
+      "passed": true,
+      "actual": {
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "document_type": 1,
+        "configuration": "默认",
+        "body_count": 1,
+        "bbox_min_mm": [
+          -50.0,
+          -30.0,
+          -1.2e-05
+        ],
+        "bbox_max_mm": [
+          50.0,
+          30.0,
+          8.0
+        ],
+        "bbox_mm": [
+          100.0,
+          60.0,
+          8.000012
+        ],
+        "volume_mm3": 47033.4646,
+        "features": [
+          "收藏",
+          "历史记录",
+          "选择集",
+          "传感器",
+          "Design Binder",
+          "注解",
+          "标注",
+          "光源、相机与布景",
+          "实体",
+          "曲面实体",
+          "备注",
+          "方程式",
+          "材質 <未指定>",
+          "前视基准面",
+          "上视基准面",
+          "右视基准面",
+          "原点",
+          "Tables",
+          "BaseProfile",
+          "BaseThickness",
+          "MountHoles",
+          "MountHoleCut",
+          "OuterFillet"
+        ],
+        "rebuild_errors": [],
+        "rebuild_warnings": [],
+        "unit": "mm",
+        "bbox_source": "IBody2.GetExtremePoint"
+      }
+    },
+    {
+      "name": "holes_and_fillets_100",
+      "passed": true,
+      "actual": [
+        {
+          "centre_mm": [
+            -40.0,
+            -20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            40.0,
+            -20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            40.0,
+            20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            -40.0,
+            20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            -47.0,
+            27.0,
+            8.0
+          ],
+          "radius_mm": 3.0
+        },
+        {
+          "centre_mm": [
+            47.0,
+            27.0,
+            8.0
+          ],
+          "radius_mm": 3.0
+        },
+        {
+          "centre_mm": [
+            47.0,
+            -27.0,
+            8.0
+          ],
+          "radius_mm": 3.0
+        },
+        {
+          "centre_mm": [
+            -47.0,
+            -27.0,
+            8.0
+          ],
+          "radius_mm": 3.0
+        }
+      ]
+    },
+    {
+      "name": "volume_100",
+      "passed": true,
+      "actual": 47033.4646
+    },
+    {
+      "name": "width_edit",
+      "passed": true,
+      "actual": {
+        "success": true,
+        "changed": true,
+        "tool": "set_dimension",
+        "target": "D1@BaseProfile@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+        "result": {
+          "before": {
+            "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+            "document_type": 1,
+            "configuration": "默认",
+            "body_count": 1,
+            "bbox_min_mm": [
+              -50.0,
+              -30.0,
+              -1.2e-05
+            ],
+            "bbox_max_mm": [
+              50.0,
+              30.0,
+              8.0
+            ],
+            "bbox_mm": [
+              100.0,
+              60.0,
+              8.000012
+            ],
+            "volume_mm3": 47033.4646,
+            "features": [
+              "收藏",
+              "历史记录",
+              "选择集",
+              "传感器",
+              "Design Binder",
+              "注解",
+              "标注",
+              "光源、相机与布景",
+              "实体",
+              "曲面实体",
+              "备注",
+              "方程式",
+              "材質 <未指定>",
+              "前视基准面",
+              "上视基准面",
+              "右视基准面",
+              "原点",
+              "Tables",
+              "BaseProfile",
+              "BaseThickness",
+              "MountHoles",
+              "MountHoleCut",
+              "OuterFillet"
+            ],
+            "rebuild_errors": [],
+            "rebuild_warnings": [],
+            "unit": "mm",
+            "bbox_source": "IBody2.GetExtremePoint",
+            "dimension_mm": 100.0
+          },
+          "after": {
+            "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+            "document_type": 1,
+            "configuration": "默认",
+            "body_count": 1,
+            "bbox_min_mm": [
+              -60.0,
+              -30.000000000000004,
+              -1.2e-05
+            ],
+            "bbox_max_mm": [
+              60.00000000000001,
+              29.999999999999996,
+              8.0
+            ],
+            "bbox_mm": [
+              120.0,
+              60.0,
+              8.000012
+            ],
+            "volume_mm3": 56633.4646,
+            "features": [
+              "收藏",
+              "历史记录",
+              "选择集",
+              "传感器",
+              "Design Binder",
+              "注解",
+              "标注",
+              "光源、相机与布景",
+              "实体",
+              "曲面实体",
+              "备注",
+              "方程式",
+              "材質 <未指定>",
+              "前视基准面",
+              "上视基准面",
+              "右视基准面",
+              "原点",
+              "Tables",
+              "BaseProfile",
+              "BaseThickness",
+              "MountHoles",
+              "MountHoleCut",
+              "OuterFillet"
+            ],
+            "rebuild_errors": [],
+            "rebuild_warnings": [],
+            "unit": "mm",
+            "bbox_source": "IBody2.GetExtremePoint",
+            "dimension_mm": 120.0
+          }
+        },
+        "execution": {
+          "setter_status": 0
+        },
+        "rebuild": {
+          "passed": true,
+          "errors": []
+        },
+        "verification": {
+          "passed": true,
+          "checks": [
+            {
+              "name": "dimension_readback",
+              "passed": true
+            },
+            {
+              "name": "rebuild",
+              "passed": true
+            },
+            {
+              "name": "body_count",
+              "passed": true
+            },
+            {
+              "name": "feature_tree",
+              "passed": true
+            },
+            {
+              "name": "document_and_configuration",
+              "passed": true
+            },
+            {
+              "name": "expected_bbox_mm",
+              "passed": true
+            }
+          ]
+        },
+        "warnings": [],
+        "artifacts": [
+          "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\checkpoints\\fd1d3a4ffed64a5896ab0276b2753b64\\before.SLDPRT",
+          "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\checkpoints\\fd1d3a4ffed64a5896ab0276b2753b64\\before.SLDPRT.manifest.json"
+        ],
+        "recovery": null
+      }
+    },
+    {
+      "name": "geometry_120",
+      "passed": true,
+      "actual": {
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "document_type": 1,
+        "configuration": "默认",
+        "body_count": 1,
+        "bbox_min_mm": [
+          -60.0,
+          -30.000000000000004,
+          -1.2e-05
+        ],
+        "bbox_max_mm": [
+          60.00000000000001,
+          29.999999999999996,
+          8.0
+        ],
+        "bbox_mm": [
+          120.0,
+          60.0,
+          8.000012
+        ],
+        "volume_mm3": 56633.4646,
+        "features": [
+          "收藏",
+          "历史记录",
+          "选择集",
+          "传感器",
+          "Design Binder",
+          "注解",
+          "标注",
+          "光源、相机与布景",
+          "实体",
+          "曲面实体",
+          "备注",
+          "方程式",
+          "材質 <未指定>",
+          "前视基准面",
+          "上视基准面",
+          "右视基准面",
+          "原点",
+          "Tables",
+          "BaseProfile",
+          "BaseThickness",
+          "MountHoles",
+          "MountHoleCut",
+          "OuterFillet"
+        ],
+        "rebuild_errors": [],
+        "rebuild_warnings": [],
+        "unit": "mm",
+        "bbox_source": "IBody2.GetExtremePoint"
+      }
+    },
+    {
+      "name": "holes_and_fillets_120",
+      "passed": true,
+      "actual": [
+        {
+          "centre_mm": [
+            -40.0,
+            -20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            40.0,
+            -20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            40.0,
+            20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            -40.0,
+            20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            -56.99999999999999,
+            26.999999999999982,
+            8.0
+          ],
+          "radius_mm": 3.0
+        },
+        {
+          "centre_mm": [
+            57.0,
+            26.999999999999996,
+            8.0
+          ],
+          "radius_mm": 3.0
+        },
+        {
+          "centre_mm": [
+            57.0,
+            -27.000000000000004,
+            8.0
+          ],
+          "radius_mm": 3.0
+        },
+        {
+          "centre_mm": [
+            -56.999999999999986,
+            -27.000000000000004,
+            8.0
+          ],
+          "radius_mm": 3.0
+        }
+      ]
+    },
+    {
+      "name": "volume_120",
+      "passed": true,
+      "actual": 56633.4646
+    },
+    {
+      "name": "idempotent_edit",
+      "passed": true,
+      "actual": {
+        "success": true,
+        "changed": false,
+        "tool": "set_dimension",
+        "target": "D1@BaseProfile@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+        "result": {
+          "before": {
+            "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+            "document_type": 1,
+            "configuration": "默认",
+            "body_count": 1,
+            "bbox_min_mm": [
+              -60.0,
+              -30.000000000000004,
+              -1.2e-05
+            ],
+            "bbox_max_mm": [
+              60.00000000000001,
+              29.999999999999996,
+              8.0
+            ],
+            "bbox_mm": [
+              120.0,
+              60.0,
+              8.000012
+            ],
+            "volume_mm3": 56633.4646,
+            "features": [
+              "收藏",
+              "历史记录",
+              "选择集",
+              "传感器",
+              "Design Binder",
+              "注解",
+              "标注",
+              "光源、相机与布景",
+              "实体",
+              "曲面实体",
+              "备注",
+              "方程式",
+              "材質 <未指定>",
+              "前视基准面",
+              "上视基准面",
+              "右视基准面",
+              "原点",
+              "Tables",
+              "BaseProfile",
+              "BaseThickness",
+              "MountHoles",
+              "MountHoleCut",
+              "OuterFillet"
+            ],
+            "rebuild_errors": [],
+            "rebuild_warnings": [],
+            "unit": "mm",
+            "bbox_source": "IBody2.GetExtremePoint",
+            "dimension_mm": 120.0
+          },
+          "after": {
+            "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+            "document_type": 1,
+            "configuration": "默认",
+            "body_count": 1,
+            "bbox_min_mm": [
+              -60.0,
+              -30.000000000000004,
+              -1.2e-05
+            ],
+            "bbox_max_mm": [
+              60.00000000000001,
+              29.999999999999996,
+              8.0
+            ],
+            "bbox_mm": [
+              120.0,
+              60.0,
+              8.000012
+            ],
+            "volume_mm3": 56633.4646,
+            "features": [
+              "收藏",
+              "历史记录",
+              "选择集",
+              "传感器",
+              "Design Binder",
+              "注解",
+              "标注",
+              "光源、相机与布景",
+              "实体",
+              "曲面实体",
+              "备注",
+              "方程式",
+              "材質 <未指定>",
+              "前视基准面",
+              "上视基准面",
+              "右视基准面",
+              "原点",
+              "Tables",
+              "BaseProfile",
+              "BaseThickness",
+              "MountHoles",
+              "MountHoleCut",
+              "OuterFillet"
+            ],
+            "rebuild_errors": [],
+            "rebuild_warnings": [],
+            "unit": "mm",
+            "bbox_source": "IBody2.GetExtremePoint",
+            "dimension_mm": 120.0
+          }
+        },
+        "execution": null,
+        "rebuild": {
+          "passed": true,
+          "errors": []
+        },
+        "verification": {
+          "passed": true,
+          "checks": [
+            {
+              "name": "dimension_readback",
+              "passed": true
+            },
+            {
+              "name": "rebuild",
+              "passed": true
+            },
+            {
+              "name": "body_count",
+              "passed": true
+            },
+            {
+              "name": "feature_tree",
+              "passed": true
+            },
+            {
+              "name": "document_and_configuration",
+              "passed": true
+            },
+            {
+              "name": "expected_bbox_mm",
+              "passed": true
+            }
+          ]
+        },
+        "warnings": [],
+        "artifacts": [],
+        "recovery": null
+      }
+    },
+    {
+      "name": "verified_rollback",
+      "passed": true,
+      "actual": {
+        "success": false,
+        "changed": false,
+        "tool": "set_dimension",
+        "target": "D1@BaseProfile@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+        "result": {
+          "before": {
+            "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+            "document_type": 1,
+            "configuration": "默认",
+            "body_count": 1,
+            "bbox_min_mm": [
+              -60.0,
+              -30.000000000000004,
+              -1.2e-05
+            ],
+            "bbox_max_mm": [
+              60.00000000000001,
+              29.999999999999996,
+              8.0
+            ],
+            "bbox_mm": [
+              120.0,
+              60.0,
+              8.000012
+            ],
+            "volume_mm3": 56633.4646,
+            "features": [
+              "收藏",
+              "历史记录",
+              "选择集",
+              "传感器",
+              "Design Binder",
+              "注解",
+              "标注",
+              "光源、相机与布景",
+              "实体",
+              "曲面实体",
+              "备注",
+              "方程式",
+              "材質 <未指定>",
+              "前视基准面",
+              "上视基准面",
+              "右视基准面",
+              "原点",
+              "Tables",
+              "BaseProfile",
+              "BaseThickness",
+              "MountHoles",
+              "MountHoleCut",
+              "OuterFillet"
+            ],
+            "rebuild_errors": [],
+            "rebuild_warnings": [],
+            "unit": "mm",
+            "bbox_source": "IBody2.GetExtremePoint",
+            "dimension_mm": 120.0
+          },
+          "after": {
+            "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+            "document_type": 1,
+            "configuration": "默认",
+            "body_count": 1,
+            "bbox_min_mm": [
+              -65.0,
+              -30.000000000000007,
+              -1.2e-05
+            ],
+            "bbox_max_mm": [
+              65.0,
+              29.999999999999993,
+              8.0
+            ],
+            "bbox_mm": [
+              130.0,
+              60.0,
+              8.000012
+            ],
+            "volume_mm3": 61433.4646,
+            "features": [
+              "收藏",
+              "历史记录",
+              "选择集",
+              "传感器",
+              "Design Binder",
+              "注解",
+              "标注",
+              "光源、相机与布景",
+              "实体",
+              "曲面实体",
+              "备注",
+              "方程式",
+              "材質 <未指定>",
+              "前视基准面",
+              "上视基准面",
+              "右视基准面",
+              "原点",
+              "Tables",
+              "BaseProfile",
+              "BaseThickness",
+              "MountHoles",
+              "MountHoleCut",
+              "OuterFillet"
+            ],
+            "rebuild_errors": [],
+            "rebuild_warnings": [],
+            "unit": "mm",
+            "bbox_source": "IBody2.GetExtremePoint",
+            "dimension_mm": 130.0
+          }
+        },
+        "execution": {
+          "setter_status": 0
+        },
+        "rebuild": {
+          "passed": true,
+          "errors": []
+        },
+        "verification": {
+          "passed": false,
+          "checks": [
+            {
+              "name": "dimension_readback",
+              "passed": true
+            },
+            {
+              "name": "rebuild",
+              "passed": true
+            },
+            {
+              "name": "body_count",
+              "passed": true
+            },
+            {
+              "name": "feature_tree",
+              "passed": true
+            },
+            {
+              "name": "document_and_configuration",
+              "passed": true
+            },
+            {
+              "name": "expected_bbox_mm",
+              "passed": false
+            }
+          ]
+        },
+        "warnings": [],
+        "artifacts": [
+          "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\checkpoints\\6abbaf016e5f478a8485f1cb9f9893d0\\before.SLDPRT",
+          "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\checkpoints\\6abbaf016e5f478a8485f1cb9f9893d0\\before.SLDPRT.manifest.json"
+        ],
+        "recovery": {
+          "checkpoint_available": true,
+          "parameter_restored": true,
+          "checkpoint_restored": false,
+          "human_action_required": false,
+          "readback": {
+            "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+            "document_type": 1,
+            "configuration": "默认",
+            "body_count": 1,
+            "bbox_min_mm": [
+              -60.000000000000014,
+              -29.999999999999996,
+              -1.2e-05
+            ],
+            "bbox_max_mm": [
+              59.99999999999999,
+              30.000000000000004,
+              8.0
+            ],
+            "bbox_mm": [
+              120.0,
+              60.0,
+              8.000012
+            ],
+            "volume_mm3": 56633.4646,
+            "features": [
+              "收藏",
+              "历史记录",
+              "选择集",
+              "传感器",
+              "Design Binder",
+              "注解",
+              "标注",
+              "光源、相机与布景",
+              "实体",
+              "曲面实体",
+              "备注",
+              "方程式",
+              "材質 <未指定>",
+              "前视基准面",
+              "上视基准面",
+              "右视基准面",
+              "原点",
+              "Tables",
+              "BaseProfile",
+              "BaseThickness",
+              "MountHoles",
+              "MountHoleCut",
+              "OuterFillet"
+            ],
+            "rebuild_errors": [],
+            "rebuild_warnings": [],
+            "unit": "mm",
+            "bbox_source": "IBody2.GetExtremePoint"
+          },
+          "dimension_mm": 120.0
+        },
+        "error": {
+          "type": "RuntimeError",
+          "message": "Dimension edit failed a postcondition",
+          "recoverable": true
+        }
+      }
+    },
+    {
+      "name": "geometry_120",
+      "passed": true,
+      "actual": {
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "document_type": 1,
+        "configuration": "默认",
+        "body_count": 1,
+        "bbox_min_mm": [
+          -60.000000000000014,
+          -29.999999999999996,
+          -1.2e-05
+        ],
+        "bbox_max_mm": [
+          59.99999999999999,
+          30.000000000000004,
+          8.0
+        ],
+        "bbox_mm": [
+          120.0,
+          60.0,
+          8.000012
+        ],
+        "volume_mm3": 56633.4646,
+        "features": [
+          "收藏",
+          "历史记录",
+          "选择集",
+          "传感器",
+          "Design Binder",
+          "注解",
+          "标注",
+          "光源、相机与布景",
+          "实体",
+          "曲面实体",
+          "备注",
+          "方程式",
+          "材質 <未指定>",
+          "前视基准面",
+          "上视基准面",
+          "右视基准面",
+          "原点",
+          "Tables",
+          "BaseProfile",
+          "BaseThickness",
+          "MountHoles",
+          "MountHoleCut",
+          "OuterFillet"
+        ],
+        "rebuild_errors": [],
+        "rebuild_warnings": [],
+        "unit": "mm",
+        "bbox_source": "IBody2.GetExtremePoint"
+      }
+    },
+    {
+      "name": "holes_and_fillets_120",
+      "passed": true,
+      "actual": [
+        {
+          "centre_mm": [
+            -40.0,
+            -20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            40.0,
+            -20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            40.0,
+            20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            -40.0,
+            20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            -57.00000000000001,
+            26.99999999999999,
+            8.0
+          ],
+          "radius_mm": 3.0
+        },
+        {
+          "centre_mm": [
+            56.999999999999986,
+            27.000000000000004,
+            8.0
+          ],
+          "radius_mm": 3.0
+        },
+        {
+          "centre_mm": [
+            56.999999999999986,
+            -26.999999999999996,
+            8.0
+          ],
+          "radius_mm": 3.0
+        },
+        {
+          "centre_mm": [
+            -57.0,
+            -26.999999999999996,
+            8.0
+          ],
+          "radius_mm": 3.0
+        }
+      ]
+    },
+    {
+      "name": "volume_120",
+      "passed": true,
+      "actual": 56633.4646
+    },
+    {
+      "name": "geometry_120",
+      "passed": true,
+      "actual": {
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "document_type": 1,
+        "configuration": "默认",
+        "body_count": 1,
+        "bbox_min_mm": [
+          -60.000000000000014,
+          -29.999999999999996,
+          -1.2e-05
+        ],
+        "bbox_max_mm": [
+          59.99999999999999,
+          30.000000000000004,
+          8.0
+        ],
+        "bbox_mm": [
+          120.0,
+          60.0,
+          8.000012
+        ],
+        "volume_mm3": 56633.4646,
+        "features": [
+          "收藏",
+          "历史记录",
+          "选择集",
+          "传感器",
+          "Design Binder",
+          "注解",
+          "标注",
+          "光源、相机与布景",
+          "实体",
+          "曲面实体",
+          "备注",
+          "方程式",
+          "材質 <未指定>",
+          "前视基准面",
+          "上视基准面",
+          "右视基准面",
+          "原点",
+          "Tables",
+          "BaseProfile",
+          "BaseThickness",
+          "MountHoles",
+          "MountHoleCut",
+          "OuterFillet"
+        ],
+        "rebuild_errors": [],
+        "rebuild_warnings": [],
+        "unit": "mm",
+        "bbox_source": "IBody2.GetExtremePoint"
+      }
+    },
+    {
+      "name": "holes_and_fillets_120",
+      "passed": true,
+      "actual": [
+        {
+          "centre_mm": [
+            -40.0,
+            -20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            40.0,
+            -20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            40.0,
+            20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            -40.0,
+            20.0,
+            -1.2e-05
+          ],
+          "radius_mm": 3.0000000000000027
+        },
+        {
+          "centre_mm": [
+            -57.00000000000001,
+            26.99999999999999,
+            8.0
+          ],
+          "radius_mm": 3.0
+        },
+        {
+          "centre_mm": [
+            56.999999999999986,
+            27.000000000000004,
+            8.0
+          ],
+          "radius_mm": 3.0
+        },
+        {
+          "centre_mm": [
+            56.999999999999986,
+            -26.999999999999996,
+            8.0
+          ],
+          "radius_mm": 3.0
+        },
+        {
+          "centre_mm": [
+            -57.0,
+            -26.999999999999996,
+            8.0
+          ],
+          "radius_mm": 3.0
+        }
+      ]
+    },
+    {
+      "name": "volume_120",
+      "passed": true,
+      "actual": 56633.4646
+    }
+  ],
+  "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+  "width_dimension": "D1@BaseProfile@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+  "state_100": {
+    "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+    "document_type": 1,
+    "configuration": "默认",
+    "body_count": 1,
+    "bbox_min_mm": [
+      -50.0,
+      -30.0,
+      -1.2e-05
+    ],
+    "bbox_max_mm": [
+      50.0,
+      30.0,
+      8.0
+    ],
+    "bbox_mm": [
+      100.0,
+      60.0,
+      8.000012
+    ],
+    "volume_mm3": 47033.4646,
+    "features": [
+      "收藏",
+      "历史记录",
+      "选择集",
+      "传感器",
+      "Design Binder",
+      "注解",
+      "标注",
+      "光源、相机与布景",
+      "实体",
+      "曲面实体",
+      "备注",
+      "方程式",
+      "材質 <未指定>",
+      "前视基准面",
+      "上视基准面",
+      "右视基准面",
+      "原点",
+      "Tables",
+      "BaseProfile",
+      "BaseThickness",
+      "MountHoles",
+      "MountHoleCut",
+      "OuterFillet"
+    ],
+    "rebuild_errors": [],
+    "rebuild_warnings": [],
+    "unit": "mm",
+    "bbox_source": "IBody2.GetExtremePoint"
+  },
+  "edit": {
+    "success": true,
+    "changed": true,
+    "tool": "set_dimension",
+    "target": "D1@BaseProfile@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+    "result": {
+      "before": {
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "document_type": 1,
+        "configuration": "默认",
+        "body_count": 1,
+        "bbox_min_mm": [
+          -50.0,
+          -30.0,
+          -1.2e-05
+        ],
+        "bbox_max_mm": [
+          50.0,
+          30.0,
+          8.0
+        ],
+        "bbox_mm": [
+          100.0,
+          60.0,
+          8.000012
+        ],
+        "volume_mm3": 47033.4646,
+        "features": [
+          "收藏",
+          "历史记录",
+          "选择集",
+          "传感器",
+          "Design Binder",
+          "注解",
+          "标注",
+          "光源、相机与布景",
+          "实体",
+          "曲面实体",
+          "备注",
+          "方程式",
+          "材質 <未指定>",
+          "前视基准面",
+          "上视基准面",
+          "右视基准面",
+          "原点",
+          "Tables",
+          "BaseProfile",
+          "BaseThickness",
+          "MountHoles",
+          "MountHoleCut",
+          "OuterFillet"
+        ],
+        "rebuild_errors": [],
+        "rebuild_warnings": [],
+        "unit": "mm",
+        "bbox_source": "IBody2.GetExtremePoint",
+        "dimension_mm": 100.0
+      },
+      "after": {
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "document_type": 1,
+        "configuration": "默认",
+        "body_count": 1,
+        "bbox_min_mm": [
+          -60.0,
+          -30.000000000000004,
+          -1.2e-05
+        ],
+        "bbox_max_mm": [
+          60.00000000000001,
+          29.999999999999996,
+          8.0
+        ],
+        "bbox_mm": [
+          120.0,
+          60.0,
+          8.000012
+        ],
+        "volume_mm3": 56633.4646,
+        "features": [
+          "收藏",
+          "历史记录",
+          "选择集",
+          "传感器",
+          "Design Binder",
+          "注解",
+          "标注",
+          "光源、相机与布景",
+          "实体",
+          "曲面实体",
+          "备注",
+          "方程式",
+          "材質 <未指定>",
+          "前视基准面",
+          "上视基准面",
+          "右视基准面",
+          "原点",
+          "Tables",
+          "BaseProfile",
+          "BaseThickness",
+          "MountHoles",
+          "MountHoleCut",
+          "OuterFillet"
+        ],
+        "rebuild_errors": [],
+        "rebuild_warnings": [],
+        "unit": "mm",
+        "bbox_source": "IBody2.GetExtremePoint",
+        "dimension_mm": 120.0
+      }
+    },
+    "execution": {
+      "setter_status": 0
+    },
+    "rebuild": {
+      "passed": true,
+      "errors": []
+    },
+    "verification": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "dimension_readback",
+          "passed": true
+        },
+        {
+          "name": "rebuild",
+          "passed": true
+        },
+        {
+          "name": "body_count",
+          "passed": true
+        },
+        {
+          "name": "feature_tree",
+          "passed": true
+        },
+        {
+          "name": "document_and_configuration",
+          "passed": true
+        },
+        {
+          "name": "expected_bbox_mm",
+          "passed": true
+        }
+      ]
+    },
+    "warnings": [],
+    "artifacts": [
+      "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\checkpoints\\fd1d3a4ffed64a5896ab0276b2753b64\\before.SLDPRT",
+      "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\checkpoints\\fd1d3a4ffed64a5896ab0276b2753b64\\before.SLDPRT.manifest.json"
+    ],
+    "recovery": null
+  },
+  "state_120": {
+    "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+    "document_type": 1,
+    "configuration": "默认",
+    "body_count": 1,
+    "bbox_min_mm": [
+      -60.0,
+      -30.000000000000004,
+      -1.2e-05
+    ],
+    "bbox_max_mm": [
+      60.00000000000001,
+      29.999999999999996,
+      8.0
+    ],
+    "bbox_mm": [
+      120.0,
+      60.0,
+      8.000012
+    ],
+    "volume_mm3": 56633.4646,
+    "features": [
+      "收藏",
+      "历史记录",
+      "选择集",
+      "传感器",
+      "Design Binder",
+      "注解",
+      "标注",
+      "光源、相机与布景",
+      "实体",
+      "曲面实体",
+      "备注",
+      "方程式",
+      "材質 <未指定>",
+      "前视基准面",
+      "上视基准面",
+      "右视基准面",
+      "原点",
+      "Tables",
+      "BaseProfile",
+      "BaseThickness",
+      "MountHoles",
+      "MountHoleCut",
+      "OuterFillet"
+    ],
+    "rebuild_errors": [],
+    "rebuild_warnings": [],
+    "unit": "mm",
+    "bbox_source": "IBody2.GetExtremePoint"
+  },
+  "injected_failure": {
+    "success": false,
+    "changed": false,
+    "tool": "set_dimension",
+    "target": "D1@BaseProfile@GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.Part",
+    "result": {
+      "before": {
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "document_type": 1,
+        "configuration": "默认",
+        "body_count": 1,
+        "bbox_min_mm": [
+          -60.0,
+          -30.000000000000004,
+          -1.2e-05
+        ],
+        "bbox_max_mm": [
+          60.00000000000001,
+          29.999999999999996,
+          8.0
+        ],
+        "bbox_mm": [
+          120.0,
+          60.0,
+          8.000012
+        ],
+        "volume_mm3": 56633.4646,
+        "features": [
+          "收藏",
+          "历史记录",
+          "选择集",
+          "传感器",
+          "Design Binder",
+          "注解",
+          "标注",
+          "光源、相机与布景",
+          "实体",
+          "曲面实体",
+          "备注",
+          "方程式",
+          "材質 <未指定>",
+          "前视基准面",
+          "上视基准面",
+          "右视基准面",
+          "原点",
+          "Tables",
+          "BaseProfile",
+          "BaseThickness",
+          "MountHoles",
+          "MountHoleCut",
+          "OuterFillet"
+        ],
+        "rebuild_errors": [],
+        "rebuild_warnings": [],
+        "unit": "mm",
+        "bbox_source": "IBody2.GetExtremePoint",
+        "dimension_mm": 120.0
+      },
+      "after": {
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "document_type": 1,
+        "configuration": "默认",
+        "body_count": 1,
+        "bbox_min_mm": [
+          -65.0,
+          -30.000000000000007,
+          -1.2e-05
+        ],
+        "bbox_max_mm": [
+          65.0,
+          29.999999999999993,
+          8.0
+        ],
+        "bbox_mm": [
+          130.0,
+          60.0,
+          8.000012
+        ],
+        "volume_mm3": 61433.4646,
+        "features": [
+          "收藏",
+          "历史记录",
+          "选择集",
+          "传感器",
+          "Design Binder",
+          "注解",
+          "标注",
+          "光源、相机与布景",
+          "实体",
+          "曲面实体",
+          "备注",
+          "方程式",
+          "材質 <未指定>",
+          "前视基准面",
+          "上视基准面",
+          "右视基准面",
+          "原点",
+          "Tables",
+          "BaseProfile",
+          "BaseThickness",
+          "MountHoles",
+          "MountHoleCut",
+          "OuterFillet"
+        ],
+        "rebuild_errors": [],
+        "rebuild_warnings": [],
+        "unit": "mm",
+        "bbox_source": "IBody2.GetExtremePoint",
+        "dimension_mm": 130.0
+      }
+    },
+    "execution": {
+      "setter_status": 0
+    },
+    "rebuild": {
+      "passed": true,
+      "errors": []
+    },
+    "verification": {
+      "passed": false,
+      "checks": [
+        {
+          "name": "dimension_readback",
+          "passed": true
+        },
+        {
+          "name": "rebuild",
+          "passed": true
+        },
+        {
+          "name": "body_count",
+          "passed": true
+        },
+        {
+          "name": "feature_tree",
+          "passed": true
+        },
+        {
+          "name": "document_and_configuration",
+          "passed": true
+        },
+        {
+          "name": "expected_bbox_mm",
+          "passed": false
+        }
+      ]
+    },
+    "warnings": [],
+    "artifacts": [
+      "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\checkpoints\\6abbaf016e5f478a8485f1cb9f9893d0\\before.SLDPRT",
+      "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\checkpoints\\6abbaf016e5f478a8485f1cb9f9893d0\\before.SLDPRT.manifest.json"
+    ],
+    "recovery": {
+      "checkpoint_available": true,
+      "parameter_restored": true,
+      "checkpoint_restored": false,
+      "human_action_required": false,
+      "readback": {
+        "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+        "document_type": 1,
+        "configuration": "默认",
+        "body_count": 1,
+        "bbox_min_mm": [
+          -60.000000000000014,
+          -29.999999999999996,
+          -1.2e-05
+        ],
+        "bbox_max_mm": [
+          59.99999999999999,
+          30.000000000000004,
+          8.0
+        ],
+        "bbox_mm": [
+          120.0,
+          60.0,
+          8.000012
+        ],
+        "volume_mm3": 56633.4646,
+        "features": [
+          "收藏",
+          "历史记录",
+          "选择集",
+          "传感器",
+          "Design Binder",
+          "注解",
+          "标注",
+          "光源、相机与布景",
+          "实体",
+          "曲面实体",
+          "备注",
+          "方程式",
+          "材質 <未指定>",
+          "前视基准面",
+          "上视基准面",
+          "右视基准面",
+          "原点",
+          "Tables",
+          "BaseProfile",
+          "BaseThickness",
+          "MountHoles",
+          "MountHoleCut",
+          "OuterFillet"
+        ],
+        "rebuild_errors": [],
+        "rebuild_warnings": [],
+        "unit": "mm",
+        "bbox_source": "IBody2.GetExtremePoint"
+      },
+      "dimension_mm": 120.0
+    },
+    "error": {
+      "type": "RuntimeError",
+      "message": "Dimension edit failed a postcondition",
+      "recoverable": true
+    }
+  },
+  "state_after_rollback": {
+    "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+    "document_type": 1,
+    "configuration": "默认",
+    "body_count": 1,
+    "bbox_min_mm": [
+      -60.000000000000014,
+      -29.999999999999996,
+      -1.2e-05
+    ],
+    "bbox_max_mm": [
+      59.99999999999999,
+      30.000000000000004,
+      8.0
+    ],
+    "bbox_mm": [
+      120.0,
+      60.0,
+      8.000012
+    ],
+    "volume_mm3": 56633.4646,
+    "features": [
+      "收藏",
+      "历史记录",
+      "选择集",
+      "传感器",
+      "Design Binder",
+      "注解",
+      "标注",
+      "光源、相机与布景",
+      "实体",
+      "曲面实体",
+      "备注",
+      "方程式",
+      "材質 <未指定>",
+      "前视基准面",
+      "上视基准面",
+      "右视基准面",
+      "原点",
+      "Tables",
+      "BaseProfile",
+      "BaseThickness",
+      "MountHoles",
+      "MountHoleCut",
+      "OuterFillet"
+    ],
+    "rebuild_errors": [],
+    "rebuild_warnings": [],
+    "unit": "mm",
+    "bbox_source": "IBody2.GetExtremePoint"
+  },
+  "state_reopened": {
+    "path": "D:\\下载\\codex项目\\SOLIDWORKS_CONTROL_ENGINEERING\\artifacts\\golden-plate\\dac57a795fb049a39cb0ff5fbca80463\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT",
+    "document_type": 1,
+    "configuration": "默认",
+    "body_count": 1,
+    "bbox_min_mm": [
+      -60.000000000000014,
+      -29.999999999999996,
+      -1.2e-05
+    ],
+    "bbox_max_mm": [
+      59.99999999999999,
+      30.000000000000004,
+      8.0
+    ],
+    "bbox_mm": [
+      120.0,
+      60.0,
+      8.000012
+    ],
+    "volume_mm3": 56633.4646,
+    "features": [
+      "收藏",
+      "历史记录",
+      "选择集",
+      "传感器",
+      "Design Binder",
+      "注解",
+      "标注",
+      "光源、相机与布景",
+      "实体",
+      "曲面实体",
+      "备注",
+      "方程式",
+      "材質 <未指定>",
+      "前视基准面",
+      "上视基准面",
+      "右视基准面",
+      "原点",
+      "Tables",
+      "BaseProfile",
+      "BaseThickness",
+      "MountHoles",
+      "MountHoleCut",
+      "OuterFillet"
+    ],
+    "rebuild_errors": [],
+    "rebuild_warnings": [],
+    "unit": "mm",
+    "bbox_source": "IBody2.GetExtremePoint"
+  }
+}

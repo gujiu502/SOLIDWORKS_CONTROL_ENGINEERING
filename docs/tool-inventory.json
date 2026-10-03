@@ -1,0 +1,5039 @@
+[
+  {
+    "name": "connect_solidworks",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "connect",
+        "file": "solidworks_mcp\\automation\\base.py",
+        "line": 277,
+        "readback_markers": [
+          "os.path.exists"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "name": "get_solidworks_info",
+    "registry_mutating": false,
+    "implementations": [],
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "name": "get_environment_status",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "_get_environment_status",
+        "file": "solidworks_mcp\\server.py",
+        "line": 2833,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "name": "create_new_part",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "create_new_part",
+        "file": "solidworks_mcp\\automation\\documents.py",
+        "line": 90,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "create_new_assembly",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "create_new_assembly",
+        "file": "solidworks_mcp\\automation\\documents.py",
+        "line": 125,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "open_document",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "open_document",
+        "file": "solidworks_mcp\\automation\\documents.py",
+        "line": 190,
+        "readback_markers": [
+          "os.path.exists"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "filepath": {
+          "type": "string",
+          "description": "Path to file"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "filepath"
+      ]
+    }
+  },
+  {
+    "name": "save_document",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "save_document",
+        "file": "solidworks_mcp\\automation\\documents.py",
+        "line": 239,
+        "readback_markers": [
+          "os.path.exists"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "filepath": {
+          "type": "string",
+          "description": "Path to save (optional for Save As)"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "close_document",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "close_document",
+        "file": "solidworks_mcp\\automation\\documents.py",
+        "line": 372,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "save": {
+          "type": "boolean",
+          "default": false,
+          "description": "Save before closing"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "get_document_info",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "get_document_info",
+        "file": "solidworks_mcp\\automation\\documents.py",
+        "line": 403,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "name": "list_open_documents",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "list_open_documents",
+        "file": "solidworks_mcp\\automation\\documents.py",
+        "line": 461,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "name": "create_sketch",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "create_sketch",
+        "file": "scripts\\runtime_compat.py",
+        "line": 61,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "plane": {
+          "type": "string",
+          "enum": [
+            "Front",
+            "Top",
+            "Right"
+          ],
+          "default": "Front",
+          "description": "Plane to sketch on"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "create_sketch_on_face",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "create_sketch_on_face",
+        "file": "solidworks_mcp\\automation\\sketches.py",
+        "line": 115,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "z": {
+          "type": "number",
+          "default": 0
+        },
+        "unit": {
+          "type": "string",
+          "description": "Unit (mm, inch, m)"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "draw_line",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "draw_line",
+        "file": "solidworks_mcp\\automation\\sketches.py",
+        "line": 199,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "x1": {
+          "type": "number",
+          "default": 0
+        },
+        "y1": {
+          "type": "number",
+          "default": 0
+        },
+        "x2": {
+          "type": "number",
+          "default": 100
+        },
+        "y2": {
+          "type": "number",
+          "default": 0
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "draw_circle",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "draw_circle",
+        "file": "solidworks_mcp\\automation\\sketches.py",
+        "line": 249,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "x": {
+          "type": "number",
+          "default": 0
+        },
+        "y": {
+          "type": "number",
+          "default": 0
+        },
+        "radius": {
+          "type": "number",
+          "default": 25
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "draw_rectangle",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "draw_rectangle",
+        "file": "solidworks_mcp\\automation\\sketches.py",
+        "line": 298,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "x1": {
+          "type": "number",
+          "default": -50
+        },
+        "y1": {
+          "type": "number",
+          "default": -25
+        },
+        "x2": {
+          "type": "number",
+          "default": 50
+        },
+        "y2": {
+          "type": "number",
+          "default": 25
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "draw_arc",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "draw_arc_center",
+        "file": "solidworks_mcp\\automation\\sketches.py",
+        "line": 350,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "cx": {
+          "type": "number",
+          "default": 0
+        },
+        "cy": {
+          "type": "number",
+          "default": 0
+        },
+        "radius": {
+          "type": "number",
+          "default": 25
+        },
+        "start_angle": {
+          "type": "number",
+          "default": 0
+        },
+        "end_angle": {
+          "type": "number",
+          "default": 90
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "draw_polygon",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "draw_polygon",
+        "file": "solidworks_mcp\\automation\\sketches.py",
+        "line": 416,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "cx": {
+          "type": "number",
+          "default": 0
+        },
+        "cy": {
+          "type": "number",
+          "default": 0
+        },
+        "radius": {
+          "type": "number",
+          "default": 25
+        },
+        "sides": {
+          "type": "integer",
+          "default": 6
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "sketch_contour",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "sketch_contour",
+        "file": "solidworks_mcp\\automation\\geometry_probe.py",
+        "line": 467,
+        "readback_markers": [
+          "EditRebuild3"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "plane": {
+          "type": "string",
+          "enum": [
+            "Front",
+            "Top",
+            "Right"
+          ],
+          "description": "Plane to create sketch on (if no active sketch)"
+        },
+        "face_ray": {
+          "type": "object",
+          "description": "{'origin':[x,y,z],'direction':[dx,dy,dz]} to sketch on a face",
+          "properties": {
+            "origin": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "direction": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "segments": {
+          "type": "array",
+          "description": "Segments in MODEL coords. line: {type,start[x,y,z],end}. arc: {type,center,start,end,direction}. centerline: {type,start,end} (construction/revolve axis)",
+          "items": {
+            "type": "object"
+          }
+        },
+        "add_to_db": {
+          "type": "boolean",
+          "default": true
+        },
+        "close": {
+          "type": "boolean",
+          "default": true,
+          "description": "Expect a closed contour and error if it is not (false = partial chain, skip strict check)"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "segments"
+      ]
+    }
+  },
+  {
+    "name": "extrude_sketch",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "extrude_sketch",
+        "file": "solidworks_mcp\\automation\\features.py",
+        "line": 160,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "depth": {
+          "type": "number",
+          "default": 10
+        },
+        "both_directions": {
+          "type": "boolean",
+          "default": false
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "cut_extrude",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "cut_extrude",
+        "file": "solidworks_mcp\\automation\\features.py",
+        "line": 294,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "depth": {
+          "type": "number",
+          "default": 10
+        },
+        "through_all": {
+          "type": "boolean",
+          "default": false
+        },
+        "both_directions": {
+          "type": "boolean",
+          "default": false
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "advanced_extrude",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "advanced_extrude",
+        "file": "solidworks_mcp\\automation\\advanced_features.py",
+        "line": 1006,
+        "readback_markers": [
+          "_verify"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "sketch_name": {
+          "type": "string",
+          "description": "Profile sketch (last sketch if omitted)"
+        },
+        "end_condition": {
+          "type": "string",
+          "default": "blind"
+        },
+        "depth": {
+          "type": "number",
+          "default": 10,
+          "description": "Depth (or offset distance for offset_from_surface)"
+        },
+        "direction_flip": {
+          "type": "boolean",
+          "default": false
+        },
+        "offset_reverse": {
+          "type": "boolean",
+          "default": false
+        },
+        "translate_surface": {
+          "type": "boolean",
+          "default": false
+        },
+        "merge": {
+          "type": "boolean",
+          "default": true,
+          "description": "Merge result (False = new body)"
+        },
+        "start_condition": {
+          "type": "string",
+          "default": "sketch_plane"
+        },
+        "start_offset": {
+          "type": "number",
+          "default": 0
+        },
+        "flip_start_offset": {
+          "type": "boolean",
+          "default": false
+        },
+        "ref_face_ray": {
+          "type": "object",
+          "description": "Ray to pick end-condition reference face (Mark=1)"
+        },
+        "start_face_ray": {
+          "type": "object",
+          "description": "Ray to pick start-condition reference face (Mark=32)"
+        },
+        "feature_name": {
+          "type": "string",
+          "description": "Rename the created feature. ACTUAL name is returned (auto-suffix _2 on collision + warning)"
+        },
+        "auto_verify": {
+          "type": "boolean",
+          "default": true
+        },
+        "auto_flags": {
+          "type": "boolean",
+          "default": false,
+          "description": "Try flag combinations (direction_flip/offset_reverse/flip_start) and pick the one that yields a live feature"
+        },
+        "expected_bbox": {
+          "type": "object",
+          "description": "Guard zone {'min':[x,y,z],'max':[x,y,z],'tolerance':0.5} in user units: if the created feature's bbox falls outside, it is rolled back with an error. Combine with auto_flags to search for the combo landing in the right zone"
+        },
+        "expected_merge_bodies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Bodies ALLOWED to be swallowed by the merge; if any other body merges, the feature is rolled back with an error"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "advanced_cut",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "advanced_cut",
+        "file": "solidworks_mcp\\automation\\advanced_features.py",
+        "line": 1064,
+        "readback_markers": [
+          "_verify"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "sketch_name": {
+          "type": "string"
+        },
+        "end_condition": {
+          "type": "string",
+          "default": "blind"
+        },
+        "depth": {
+          "type": "number",
+          "default": 10
+        },
+        "direction_flip": {
+          "type": "boolean",
+          "default": false
+        },
+        "offset_reverse": {
+          "type": "boolean",
+          "default": false
+        },
+        "translate_surface": {
+          "type": "boolean",
+          "default": false
+        },
+        "start_condition": {
+          "type": "string",
+          "default": "sketch_plane"
+        },
+        "start_offset": {
+          "type": "number",
+          "default": 0
+        },
+        "flip_start_offset": {
+          "type": "boolean",
+          "default": false
+        },
+        "ref_face_ray": {
+          "type": "object"
+        },
+        "start_face_ray": {
+          "type": "object"
+        },
+        "scope_bodies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Body names to limit the cut to (Mark=8)"
+        },
+        "normal_cut": {
+          "type": "boolean",
+          "default": false
+        },
+        "optimize_geometry": {
+          "type": "boolean",
+          "default": false
+        },
+        "feature_name": {
+          "type": "string",
+          "description": "Rename the created feature. ACTUAL name is returned (auto-suffix _2 on collision + warning)"
+        },
+        "auto_verify": {
+          "type": "boolean",
+          "default": true
+        },
+        "auto_flags": {
+          "type": "boolean",
+          "default": false,
+          "description": "Try flag combinations and pick the one that yields a live feature"
+        },
+        "expected_bbox": {
+          "type": "object",
+          "description": "Guard zone {'min':[x,y,z],'max':[x,y,z],'tolerance':0.5} in user units: feature outside the zone is rolled back with an error. Combine with auto_flags to find the combo landing in the right zone"
+        },
+        "expected_merge_bodies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Bodies ALLOWED to be merged/swallowed; any other merged body rolls the feature back with an error"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "fillet_edges",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "fillet_edges",
+        "file": "solidworks_mcp\\automation\\more_features.py",
+        "line": 446,
+        "readback_markers": [
+          "_verify"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "radius": {
+          "type": "number",
+          "default": 2
+        },
+        "edge_rays": {
+          "type": "array",
+          "description": "Rays selecting edges: [{'origin':[x,y,z],'direction':[dx,dy,dz]}]",
+          "items": {
+            "type": "object"
+          }
+        },
+        "feature_name": {
+          "type": "string"
+        },
+        "auto_verify": {
+          "type": "boolean",
+          "default": true
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "chamfer_edges",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "chamfer_edges",
+        "file": "solidworks_mcp\\automation\\more_features.py",
+        "line": 499,
+        "readback_markers": [
+          "_verify"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "distance": {
+          "type": "number",
+          "default": 2
+        },
+        "angle": {
+          "type": "number",
+          "default": 45
+        },
+        "edge_rays": {
+          "type": "array",
+          "description": "Rays selecting edges",
+          "items": {
+            "type": "object"
+          }
+        },
+        "feature_name": {
+          "type": "string"
+        },
+        "auto_verify": {
+          "type": "boolean",
+          "default": true
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "revolve_boss",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "revolve_boss",
+        "file": "solidworks_mcp\\automation\\more_features.py",
+        "line": 145,
+        "readback_markers": [
+          "_verify"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "sketch_name": {
+          "type": "string"
+        },
+        "angle": {
+          "type": "number",
+          "default": 360
+        },
+        "axis_name": {
+          "type": "string",
+          "description": "Axis entity name (else sketch centerline)"
+        },
+        "reverse": {
+          "type": "boolean",
+          "default": false
+        },
+        "merge": {
+          "type": "boolean",
+          "default": true
+        },
+        "thin": {
+          "type": "boolean",
+          "default": false
+        },
+        "thin_thickness": {
+          "type": "number",
+          "default": 1
+        },
+        "feature_name": {
+          "type": "string"
+        },
+        "auto_verify": {
+          "type": "boolean",
+          "default": true
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "shell",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "shell",
+        "file": "solidworks_mcp\\automation\\more_features.py",
+        "line": 240,
+        "readback_markers": [
+          "_verify"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "thickness": {
+          "type": "number",
+          "default": 2
+        },
+        "face_rays": {
+          "type": "array",
+          "description": "Rays selecting faces to remove",
+          "items": {
+            "type": "object"
+          }
+        },
+        "outward": {
+          "type": "boolean",
+          "default": false
+        },
+        "feature_name": {
+          "type": "string"
+        },
+        "auto_verify": {
+          "type": "boolean",
+          "default": true
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "reference_plane",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "reference_plane",
+        "file": "solidworks_mcp\\automation\\more_features.py",
+        "line": 303,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string",
+          "description": "Source plane/face name, e.g. 'Front Plane'"
+        },
+        "source_ray": {
+          "type": "object",
+          "description": "Ray to pick a planar face"
+        },
+        "offset": {
+          "type": "number",
+          "default": 10
+        },
+        "reverse": {
+          "type": "boolean",
+          "default": false
+        },
+        "feature_name": {
+          "type": "string"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "reference_axis",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "reference_axis",
+        "file": "solidworks_mcp\\automation\\more_features.py",
+        "line": 374,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "entity_names": {
+          "type": "array",
+          "description": "Entities 'name:type' (type PLANE/FACE/EDGE/VERTEX), e.g. ['Front Plane:PLANE','Right Plane:PLANE']",
+          "items": {
+            "type": "string"
+          }
+        },
+        "feature_name": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "entity_names"
+      ]
+    }
+  },
+  {
+    "name": "linear_pattern",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "linear_pattern",
+        "file": "solidworks_mcp\\automation\\more_features.py",
+        "line": 557,
+        "readback_markers": [
+          "_verify"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "seed_features": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "direction_edge_ray": {
+          "type": "object"
+        },
+        "direction_entity": {
+          "type": "string",
+          "description": "Edge/axis/plane name for direction 1"
+        },
+        "count": {
+          "type": "integer",
+          "default": 3
+        },
+        "spacing": {
+          "type": "number",
+          "default": 20
+        },
+        "reverse": {
+          "type": "boolean",
+          "default": false
+        },
+        "count2": {
+          "type": "integer",
+          "default": 1
+        },
+        "spacing2": {
+          "type": "number",
+          "default": 20
+        },
+        "direction2_edge_ray": {
+          "type": "object"
+        },
+        "direction2_entity": {
+          "type": "string"
+        },
+        "reverse2": {
+          "type": "boolean",
+          "default": false
+        },
+        "feature_name": {
+          "type": "string"
+        },
+        "auto_verify": {
+          "type": "boolean",
+          "default": true
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "seed_features"
+      ]
+    }
+  },
+  {
+    "name": "circular_pattern",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "circular_pattern",
+        "file": "solidworks_mcp\\automation\\more_features.py",
+        "line": 638,
+        "readback_markers": [
+          "_verify"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "seed_features": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "axis_entity": {
+          "type": "string",
+          "description": "Reference axis / circular edge name"
+        },
+        "axis_edge_ray": {
+          "type": "object"
+        },
+        "count": {
+          "type": "integer",
+          "default": 4
+        },
+        "angle": {
+          "type": "number",
+          "default": 360
+        },
+        "equal_spacing": {
+          "type": "boolean",
+          "default": true
+        },
+        "reverse": {
+          "type": "boolean",
+          "default": false
+        },
+        "feature_name": {
+          "type": "string"
+        },
+        "auto_verify": {
+          "type": "boolean",
+          "default": true
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "seed_features"
+      ]
+    }
+  },
+  {
+    "name": "mirror_feature",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "mirror_feature",
+        "file": "solidworks_mcp\\automation\\more_features.py",
+        "line": 704,
+        "readback_markers": [
+          "_verify"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "mirror_plane": {
+          "type": "string",
+          "description": "Mirror plane/face name, e.g. 'Right Plane'"
+        },
+        "mirror_face_ray": {
+          "type": "object"
+        },
+        "seed_features": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "mirror_bodies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "merge": {
+          "type": "boolean",
+          "default": true
+        },
+        "feature_name": {
+          "type": "string"
+        },
+        "auto_verify": {
+          "type": "boolean",
+          "default": true
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "export_file",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "export_file",
+        "file": "solidworks_mcp\\automation\\more_features.py",
+        "line": 835,
+        "readback_markers": [
+          "os.path.exists"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "filepath": {
+          "type": "string",
+          "description": "Output path; extension selects format"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "filepath"
+      ]
+    }
+  },
+  {
+    "name": "list_features",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "_list_features_fixed",
+        "file": "solidworks_mcp\\server.py",
+        "line": 2689,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "name": "delete_feature",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "delete_feature",
+        "file": "solidworks_mcp\\automation\\advanced_features.py",
+        "line": 252,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "delete_absorbed": {
+          "type": "boolean",
+          "default": false,
+          "description": "Also delete absorbed sketches/features"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "name"
+      ]
+    }
+  },
+  {
+    "name": "rename_feature",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "rename_feature",
+        "file": "solidworks_mcp\\automation\\advanced_features.py",
+        "line": 286,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "old_name": {
+          "type": "string"
+        },
+        "new_name": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "old_name",
+        "new_name"
+      ]
+    }
+  },
+  {
+    "name": "get_feature_status",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "get_feature_status",
+        "file": "solidworks_mcp\\automation\\advanced_features.py",
+        "line": 324,
+        "readback_markers": [
+          "GetFaces"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ]
+    }
+  },
+  {
+    "name": "list_bodies",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "list_bodies",
+        "file": "solidworks_mcp\\automation\\bodies.py",
+        "line": 109,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "include_hidden": {
+          "type": "boolean",
+          "default": true
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "show_body",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "set_body_visibility",
+        "file": "solidworks_mcp\\automation\\bodies.py",
+        "line": 135,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "name"
+      ]
+    }
+  },
+  {
+    "name": "hide_body",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "set_body_visibility",
+        "file": "solidworks_mcp\\automation\\bodies.py",
+        "line": 135,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "name"
+      ]
+    }
+  },
+  {
+    "name": "rename_body",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "rename_body",
+        "file": "solidworks_mcp\\automation\\bodies.py",
+        "line": 171,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "old_name": {
+          "type": "string"
+        },
+        "new_name": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "old_name",
+        "new_name"
+      ]
+    }
+  },
+  {
+    "name": "set_body_transparency",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "set_body_transparency",
+        "file": "solidworks_mcp\\automation\\bodies.py",
+        "line": 244,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "transparency": {
+          "type": "number",
+          "default": 0.5
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "name"
+      ]
+    }
+  },
+  {
+    "name": "set_body_color",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "set_body_color",
+        "file": "solidworks_mcp\\automation\\bodies.py",
+        "line": 294,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "rgb": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "description": "[r,g,b] 0-255 (or 0-1)"
+        },
+        "transparency": {
+          "type": "number",
+          "description": "Optional 0.0-1.0 (unchanged if omitted)"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "name",
+        "rgb"
+      ]
+    }
+  },
+  {
+    "name": "body_volume",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "body_volume",
+        "file": "solidworks_mcp\\automation\\bodies.py",
+        "line": 389,
+        "readback_markers": [
+          "GetMassProperties"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Body name (all bodies if omitted)"
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "check_clearance",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "check_clearance",
+        "file": "solidworks_mcp\\automation\\bodies.py",
+        "line": 438,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "body_a": {
+          "type": "string"
+        },
+        "body_b": {
+          "type": "string"
+        },
+        "min_clearance": {
+          "type": "number",
+          "description": "Required clearance in user units; below it -> success=false"
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "body_a",
+        "body_b"
+      ]
+    }
+  },
+  {
+    "name": "probe_ray",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "probe_ray",
+        "file": "solidworks_mcp\\automation\\geometry_probe.py",
+        "line": 109,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "origin": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "description": "[x,y,z] ray origin"
+        },
+        "direction": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "description": "[dx,dy,dz] ray direction"
+        },
+        "sel_type": {
+          "type": "string",
+          "enum": [
+            "face",
+            "edge",
+            "vertex",
+            "body"
+          ],
+          "default": "face"
+        },
+        "radius": {
+          "type": "number",
+          "default": 0.01,
+          "description": "Ray radius / tolerance (user units)"
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "origin",
+        "direction"
+      ]
+    }
+  },
+  {
+    "name": "probe_rays",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "probe_rays",
+        "file": "solidworks_mcp\\automation\\geometry_probe.py",
+        "line": 154,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "rays": {
+          "type": "array",
+          "description": "List of {'origin':[x,y,z],'direction':[dx,dy,dz]}",
+          "items": {
+            "type": "object"
+          }
+        },
+        "sel_type": {
+          "type": "string",
+          "enum": [
+            "face",
+            "edge",
+            "vertex",
+            "body"
+          ],
+          "default": "face"
+        },
+        "radius": {
+          "type": "number",
+          "default": 0.01
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "rays"
+      ]
+    }
+  },
+  {
+    "name": "select_face_by_ray",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "select_face_by_ray",
+        "file": "solidworks_mcp\\automation\\geometry_probe.py",
+        "line": 318,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "origin": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "direction": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "mark": {
+          "type": "integer",
+          "default": 0
+        },
+        "append": {
+          "type": "boolean",
+          "default": false
+        },
+        "radius": {
+          "type": "number",
+          "default": 0.01
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "origin",
+        "direction"
+      ]
+    }
+  },
+  {
+    "name": "probe_section",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "probe_section",
+        "file": "solidworks_mcp\\automation\\geometry_probe.py",
+        "line": 208,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "axis": {
+          "type": "string",
+          "enum": [
+            "x",
+            "y",
+            "z"
+          ],
+          "default": "z",
+          "description": "Section plane normal"
+        },
+        "value": {
+          "type": "number",
+          "default": 0,
+          "description": "Plane coordinate along axis (user units)"
+        },
+        "origin": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "description": "Fan centre [x,y,z] (axis component overridden by value). Default [0,0,0]"
+        },
+        "n_rays": {
+          "type": "integer",
+          "default": 36
+        },
+        "angle_start": {
+          "type": "number",
+          "default": 0
+        },
+        "angle_end": {
+          "type": "number",
+          "default": 360
+        },
+        "sel_type": {
+          "type": "string",
+          "enum": [
+            "face",
+            "edge",
+            "vertex",
+            "body"
+          ],
+          "default": "face"
+        },
+        "radius": {
+          "type": "number",
+          "default": 0.01
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "take_screenshot",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "take_screenshot",
+        "file": "solidworks_mcp\\automation\\view.py",
+        "line": 1192,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "description": "Output image path (.jpg/.png)"
+        },
+        "orientation": {
+          "type": "string",
+          "description": "isometric, front, back, left, right, top, bottom, trimetric, dimetric"
+        },
+        "view_direction": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "description": "Custom look direction [dx,dy,dz]"
+        },
+        "up_direction": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "zoom_to_fit": {
+          "type": "boolean",
+          "default": true,
+          "description": "Fit part to window before capture (default on)"
+        },
+        "zoom_to_bodies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Frame the view on these bodies (overrides zoom_to_fit)"
+        },
+        "zoom_bbox": {
+          "type": "object",
+          "description": "Frame on {'min':[x,y,z],'max':[x,y,z]} in user units (overrides zoom_to_fit)"
+        },
+        "width": {
+          "type": "integer"
+        },
+        "height": {
+          "type": "integer"
+        },
+        "compress": {
+          "type": "boolean",
+          "default": true
+        },
+        "full_window": {
+          "type": "boolean",
+          "default": false,
+          "description": "Capture the WHOLE SolidWorks window (ribbon, tree, status bar) for debugging, not just the model. Overlapping windows will appear."
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ]
+    }
+  },
+  {
+    "name": "section_screenshot",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "section_screenshot",
+        "file": "solidworks_mcp\\automation\\view.py",
+        "line": 1305,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "description": "Output image path (.jpg/.png)"
+        },
+        "plane": {
+          "type": "string",
+          "default": "Front",
+          "description": "Front | Top | Right or exact plane feature name"
+        },
+        "offset": {
+          "type": "number",
+          "default": 0,
+          "description": "Section plane offset (user units)"
+        },
+        "flip": {
+          "type": "boolean",
+          "default": false,
+          "description": "Flip which side is cut away"
+        },
+        "orientation": {
+          "type": "string",
+          "description": "Optional named view before capture"
+        },
+        "view_direction": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "up_direction": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "zoom_to_bodies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "zoom_bbox": {
+          "type": "object"
+        },
+        "zoom_to_fit": {
+          "type": "boolean",
+          "default": true
+        },
+        "keep_section": {
+          "type": "boolean",
+          "default": false,
+          "description": "Leave the section view ON after capture"
+        },
+        "width": {
+          "type": "integer"
+        },
+        "height": {
+          "type": "integer"
+        },
+        "compress": {
+          "type": "boolean",
+          "default": true
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ]
+    }
+  },
+  {
+    "name": "zoom_to",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "zoom_to",
+        "file": "solidworks_mcp\\automation\\view.py",
+        "line": 766,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "bodies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Body names to frame"
+        },
+        "feature": {
+          "type": "string",
+          "description": "Feature name to frame"
+        },
+        "bbox": {
+          "type": "object",
+          "description": "{'min':[x,y,z],'max':[x,y,z]} in user units"
+        },
+        "margin": {
+          "type": "number",
+          "default": 0.15,
+          "description": "Margin fraction of the largest span"
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "normal_to_sketch",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "orient_normal_to_active_sketch",
+        "file": "solidworks_mcp\\automation\\view.py",
+        "line": 510,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "zoom_to_fit": {
+          "type": "boolean",
+          "default": true
+        },
+        "angular_tolerance_deg": {
+          "type": "number",
+          "default": 0.1,
+          "minimum": 0.001,
+          "maximum": 5.0
+        },
+        "prefer_native": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "set_view_orientation",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "set_view_orientation",
+        "file": "solidworks_mcp\\automation\\view.py",
+        "line": 440,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "orientation": {
+          "type": "string",
+          "default": "isometric"
+        },
+        "view_direction": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "up_direction": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "zoom_to_fit": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "close_sketch",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "_close_sketch_handler",
+        "file": "solidworks_mcp\\server.py",
+        "line": 2732,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "get_sketch_status",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "_get_sketch_status_handler",
+        "file": "solidworks_mcp\\server.py",
+        "line": 2766,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "name": "fix_freeze_bar",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "_fix_freeze_bar_handler",
+        "file": "solidworks_mcp\\server.py",
+        "line": 2816,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "set_units",
+    "registry_mutating": true,
+    "implementations": [],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "unit": {
+          "type": "string",
+          "enum": [
+            "mm",
+            "inch",
+            "m",
+            "cm"
+          ]
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "unit"
+      ]
+    }
+  },
+  {
+    "name": "execute_python",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "_execute_python_fixed",
+        "file": "solidworks_mcp\\server.py",
+        "line": 2566,
+        "readback_markers": []
+      },
+      {
+        "method": "_result",
+        "file": "solidworks_mcp\\automation\\base.py",
+        "line": 83,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "code"
+      ]
+    }
+  },
+  {
+    "name": "execute_python_async",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "_execute_python_async",
+        "file": "solidworks_mcp\\server.py",
+        "line": 2626,
+        "readback_markers": []
+      },
+      {
+        "method": "_result",
+        "file": "solidworks_mcp\\automation\\base.py",
+        "line": 83,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "code"
+      ]
+    }
+  },
+  {
+    "name": "get_job_result",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "_get_job_result",
+        "file": "solidworks_mcp\\server.py",
+        "line": 2651,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "job_id": {
+          "type": "string"
+        },
+        "timeout": {
+          "type": "number",
+          "default": 0,
+          "description": "Seconds to block waiting (0 = return immediately)"
+        }
+      },
+      "required": [
+        "job_id"
+      ]
+    }
+  },
+  {
+    "name": "list_jobs",
+    "registry_mutating": false,
+    "implementations": [],
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "name": "run_transaction",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "run_transaction",
+        "file": "solidworks_mcp\\automation\\transactions.py",
+        "line": 383,
+        "readback_markers": [
+          "rollback"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Transactional CAD operation",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "operations": {
+          "type": "array",
+          "description": "Ordered {op,args,when} operations",
+          "items": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "checkpoint": {
+          "type": "object",
+          "description": "Checkpoint policy/path",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "invariants": {
+          "type": "object",
+          "description": "Post-commit invariants",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "on_failure": {
+          "type": "string",
+          "enum": [
+            "rollback",
+            "leave_partial"
+          ]
+        },
+        "idempotency_key": {
+          "type": "string"
+        },
+        "save_policy": {
+          "type": "object",
+          "description": "save_before/save_after_success policy",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "budget": {
+          "type": "object",
+          "description": "Elapsed/rebuild/solver/rollback limits",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "save_path": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "name",
+        "operations"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "execute_cad_plan",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "execute_cad_plan",
+        "file": "solidworks_mcp\\automation\\transactions.py",
+        "line": 563,
+        "readback_markers": [
+          "rollback"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "CAD plan",
+      "properties": {
+        "plan_id": {
+          "type": "string"
+        },
+        "operations": {
+          "type": "array",
+          "description": "Plan steps",
+          "items": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "transaction": {
+          "type": "object",
+          "description": "Checkpoint/rollback policy",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "invariants": {
+          "type": "object",
+          "description": "Plan invariants",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "unit": {
+          "type": "string"
+        },
+        "budget": {
+          "type": "object",
+          "description": "Plan budget",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "save_path": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "plan_id",
+        "operations"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "create_parametric_sketch",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "create_parametric_sketch",
+        "file": "scripts\\runtime_compat.py",
+        "line": 971,
+        "readback_markers": [
+          "EditRebuild3",
+          "rollback"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Parametric sketch",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "plane": {
+          "type": "string",
+          "enum": [
+            "Front",
+            "Top",
+            "Right"
+          ]
+        },
+        "unit": {
+          "type": "string"
+        },
+        "entities": {
+          "type": "array",
+          "description": "Entities with stable id and type",
+          "items": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "constraints": {
+          "type": "array",
+          "description": "Topological/geometric relations",
+          "items": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "dimensions": {
+          "type": "array",
+          "description": "Batch dimensions",
+          "items": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "equations": {
+          "type": "array",
+          "description": "Dimension equations",
+          "items": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "solve": {
+          "type": "object",
+          "description": "Definition target and guard policy",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "validation": {
+          "type": "object",
+          "description": "Contour/entity limits",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "transaction": {
+          "type": "object",
+          "description": "Rollback/checkpoint policy",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "idempotency_key": {
+          "type": "string"
+        },
+        "output_mode": {
+          "type": "string",
+          "enum": [
+            "locked_trace",
+            "minimal_parametric",
+            "reference_spline",
+            "construction_reference"
+          ]
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "name",
+        "entities"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "add_dimensions_batch",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "add_dimensions_batch",
+        "file": "solidworks_mcp\\automation\\parametric.py",
+        "line": 691,
+        "readback_markers": [
+          "EditRebuild3",
+          "rollback"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Dimension batch",
+      "properties": {
+        "sketch_name": {
+          "type": "string"
+        },
+        "dimensions": {
+          "type": "array",
+          "description": "Dimension requests",
+          "items": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "suppress_modify_dialog": {
+          "type": "boolean",
+          "default": true
+        },
+        "rebuild": {
+          "type": "string",
+          "enum": [
+            "once",
+            "none"
+          ]
+        },
+        "rollback_on_failure": {
+          "type": "boolean",
+          "default": true
+        },
+        "guard_policy": {
+          "type": "string",
+          "enum": [
+            "operation_scoped",
+            "session_scoped",
+            "leave_disabled"
+          ]
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "sketch_name",
+        "dimensions"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "analyze_sketch_dof",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "analyze_sketch_dof",
+        "file": "solidworks_mcp\\automation\\parametric.py",
+        "line": 1413,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "DOF analysis",
+      "properties": {
+        "sketch_name": {
+          "type": "string"
+        },
+        "include_recommendations": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "required": [
+        "sketch_name"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "get_session_metrics",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "get_session_metrics",
+        "file": "solidworks_mcp\\automation\\transactions.py",
+        "line": 584,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Metrics",
+      "properties": {},
+      "required": [],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "get_capabilities",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "get_capabilities",
+        "file": "solidworks_mcp\\automation\\transactions.py",
+        "line": 588,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Capabilities",
+      "properties": {},
+      "required": [],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "recover_environment",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "recover_environment",
+        "file": "solidworks_mcp\\automation\\transactions.py",
+        "line": 654,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Recovery request",
+      "properties": {
+        "retry_operation": {
+          "type": "object",
+          "description": "Optional {op,args} retry",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "max_retries": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "image_to_sketch",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "image_to_sketch",
+        "file": "solidworks_mcp\\automation\\vectorization.py",
+        "line": 2568,
+        "readback_markers": [
+          "rollback"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Image vectorization",
+      "properties": {
+        "image_path": {
+          "type": "string"
+        },
+        "sketch_name": {
+          "type": "string"
+        },
+        "plane": {
+          "type": "string",
+          "enum": [
+            "Front",
+            "Top",
+            "Right"
+          ]
+        },
+        "unit": {
+          "type": "string"
+        },
+        "image_mode": {
+          "type": "string",
+          "enum": [
+            "filled_silhouette",
+            "technical_drawing",
+            "line_drawing",
+            "trace_as_is"
+          ]
+        },
+        "contour_selection": {
+          "type": "object",
+          "description": "ROI/topology selection",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "trace": {
+          "type": "object",
+          "description": "Explicit boundary selection policy",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "enum": [
+                "deep_matting",
+                "sam2_vitmatte",
+                "line_art",
+                "deep_line_art",
+                "dexined_teed",
+                "classical"
+              ]
+            },
+            "mode": {
+              "type": "string",
+              "enum": [
+                "outer_silhouette",
+                "silhouette_with_holes",
+                "all_region_boundaries",
+                "guided_components",
+                "stroke_centerlines",
+                "stroke_edges",
+                "all_visible_edges"
+              ]
+            },
+            "edge_semantics": {
+              "type": "string",
+              "enum": [
+                "physical_outer_ink_edge",
+                "matte_alpha"
+              ]
+            },
+            "component_policy": {
+              "type": "string",
+              "enum": [
+                "largest_prompted",
+                "largest",
+                "all_above_min_area",
+                "prompted_only"
+              ]
+            },
+            "alpha_threshold": {
+              "type": "number",
+              "minimum": 0.05,
+              "maximum": 0.95
+            },
+            "background_threshold": {},
+            "min_area_px": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "max_components": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 64
+            },
+            "roi_px": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "number"
+              }
+            },
+            "box_px": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "number"
+              }
+            },
+            "positive_points_px": {
+              "type": "array",
+              "description": "Positive [x,y] prompt points",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            },
+            "negative_points_px": {
+              "type": "array",
+              "description": "Negative [x,y] prompt points",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            },
+            "line_probability_threshold": {
+              "type": "number",
+              "minimum": 0.05,
+              "maximum": 0.95
+            },
+            "dexined_threshold": {
+              "type": "number",
+              "minimum": 0.05,
+              "maximum": 0.95
+            },
+            "teed_threshold": {
+              "type": "number",
+              "minimum": 0.05,
+              "maximum": 0.95
+            },
+            "consensus_radius_px": {
+              "type": "number",
+              "minimum": 0.5,
+              "maximum": 8
+            },
+            "path_consensus_radius_px": {
+              "type": "number",
+              "minimum": 0.5,
+              "maximum": 16
+            },
+            "min_branch_length_px": {
+              "type": "number",
+              "minimum": 1
+            },
+            "max_paths": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4096
+            },
+            "stroke_threshold": {},
+            "stroke_edge_side": {
+              "type": "string",
+              "enum": [
+                "outer_edge",
+                "inner_edge",
+                "both"
+              ]
+            },
+            "edge_topology_source": {
+              "type": "string",
+              "enum": [
+                "ink_centerline",
+                "ensemble_ridge"
+              ]
+            },
+            "trimap_radius_px": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        "calibration": {
+          "type": "object",
+          "description": "bbox/two-point/mm-per-pixel calibration",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "placement": {
+          "type": "object",
+          "description": "Named image anchor and model placement",
+          "properties": {
+            "image_anchor": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "enum": [
+                    "silhouette_bottom_center",
+                    "silhouette_bbox_center",
+                    "image_center",
+                    "centroid",
+                    "pixel_point"
+                  ]
+                },
+                {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              ]
+            },
+            "pixel_point": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "number"
+              }
+            },
+            "model_anchor": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 3,
+              "items": {
+                "type": "number"
+              }
+            },
+            "rotation_deg": {
+              "type": "number"
+            },
+            "mirror_x": {
+              "type": "boolean"
+            },
+            "mirror_y": {
+              "type": "boolean"
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        "geometry": {
+          "type": "object",
+          "description": "Legacy alias for approximation controls",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "approximation": {
+          "type": "object",
+          "description": "Primitive fitting controls",
+          "properties": {
+            "preset": {
+              "type": "string",
+              "enum": [
+                "coarse",
+                "balanced",
+                "fine",
+                "ultra"
+              ]
+            },
+            "prefer": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "line",
+                  "arc",
+                  "circle",
+                  "spline"
+                ]
+              }
+            },
+            "max_error_mm": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "max_entities": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "min_feature_mm": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "min_segment_length_mm": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "target_segment_length_mm": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "max_segment_length_mm": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "corner_angle_deg": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 180
+            },
+            "max_spline_fit_points": {
+              "type": "integer",
+              "minimum": 4,
+              "maximum": 256
+            },
+            "spline_fit_tolerance_ratio": {
+              "type": "number",
+              "minimum": 0.05,
+              "maximum": 1
+            },
+            "simplification_tolerance_mm": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "max_total_fit_points": {
+              "type": "integer",
+              "minimum": 4,
+              "maximum": 10000
+            },
+            "max_total_control_points": {
+              "type": "integer",
+              "minimum": 4,
+              "maximum": 10000
+            },
+            "max_control_points_per_spline": {
+              "type": "integer",
+              "minimum": 4,
+              "maximum": 512,
+              "description": "Hard per-B-spline COM safety cap; default 64"
+            },
+            "explicit_spline_tolerance_mm": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Maximum symmetric error when materializing free-form curves as deterministic explicit NURBS; default is 0.8 * max_error_mm and never exceeds max_error_mm"
+            },
+            "curve_strategy": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "periodic_bspline",
+                "hybrid_primitives"
+              ]
+            },
+            "entity_complexity_weight": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "smoothing": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "output_mode": {
+              "type": "string",
+              "enum": [
+                "locked_trace",
+                "minimal_parametric",
+                "reference_spline",
+                "construction_reference"
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        "validation": {
+          "type": "object",
+          "description": "IoU/Hausdorff/topology gates",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "commit": {
+          "type": "object",
+          "description": "Confidence/checkpoint/rollback policy",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "debug": {
+          "type": "object",
+          "description": "Overlay/vector artifact policy",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "models": {
+          "type": "object",
+          "description": "Optional local SAM/ViTMatte model IDs",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "require_orthographic": {
+          "type": "boolean",
+          "default": false,
+          "description": "Reject implicit perspective tracing unless projection.mode is orthographic or homography"
+        },
+        "projection": {
+          "type": "object",
+          "description": "Explicit orthographic/perspective policy",
+          "properties": {
+            "mode": {
+              "type": "string",
+              "enum": [
+                "orthographic",
+                "homography",
+                "trace_as_is"
+              ]
+            },
+            "source_quad_px": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": {
+                  "type": "number"
+                }
+              }
+            },
+            "output_size_px": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "integer",
+                "minimum": 64,
+                "maximum": 16384
+              }
+            },
+            "confidence_cap": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        "idempotency_key": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "image_path",
+        "sketch_name",
+        "calibration"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "export_sketch_geometry",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "export_sketch_geometry",
+        "file": "solidworks_mcp\\automation\\parametric.py",
+        "line": 2218,
+        "readback_markers": [
+          "SystemValue"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Sketch geometry export",
+      "properties": {
+        "sketch_name": {
+          "type": "string"
+        },
+        "coordinate_system": {
+          "type": "string"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "include": {
+          "type": "object",
+          "description": "construction/relations/dimensions/topology",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "output": {
+          "type": "object",
+          "description": "summary_and_file/compact/inline output",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "sketch_name"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "render_sketch_svg",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "render_sketch_svg",
+        "file": "solidworks_mcp\\automation\\parametric.py",
+        "line": 2435,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "SVG render",
+      "properties": {
+        "sketch_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "path": {
+          "type": "string"
+        },
+        "view": {
+          "type": "object",
+          "description": "viewBox/unit/padding",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "style": {
+          "type": "object",
+          "description": "Layer/entity colors",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "sketch_names",
+        "path"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "compare_sketches",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "compare_sketches",
+        "file": "solidworks_mcp\\automation\\parametric.py",
+        "line": 2714,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Sketch comparison",
+      "properties": {
+        "reference_sketch": {
+          "type": "string"
+        },
+        "candidate_sketch": {
+          "type": "string"
+        },
+        "tolerance": {
+          "type": "object",
+          "description": "mean/p95/max/sample tolerances",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "unit": {
+          "type": "string"
+        },
+        "report_path": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "reference_sketch",
+        "candidate_sketch"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "compare_sketch_to_reference",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "compare_sketch_to_reference",
+        "file": "solidworks_mcp\\automation\\vectorization.py",
+        "line": 3506,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Sketch/reference comparison",
+      "properties": {
+        "sketch_name": {
+          "type": "string"
+        },
+        "reference_image": {
+          "type": "string"
+        },
+        "transform": {
+          "type": "object",
+          "description": "saved calibration or explicit pixel-to-sketch matrix",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "tolerance": {
+          "type": "object",
+          "description": "draft/balanced/strict profile, explicit mean_mm, p95_mm, max_mm, min_iou/min_line_support, sampling",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "outputs": {
+          "type": "object",
+          "description": "overlay/png_preview, svg_overlay and report paths",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "contour_selection": {
+          "type": "object",
+          "description": "Reference segmentation",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "image_mode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "sketch_name",
+        "reference_image"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "compare_sketch_to_image",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "compare_sketch_to_image",
+        "file": "solidworks_mcp\\automation\\vectorization.py",
+        "line": 3647,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Sketch/image comparison",
+      "properties": {
+        "sketch_name": {
+          "type": "string"
+        },
+        "image_path": {
+          "type": "string"
+        },
+        "transform": {
+          "type": "object",
+          "description": "Calibration transform",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "tolerance": {
+          "type": "object",
+          "description": "Quality profile and explicit metric thresholds",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "outputs": {
+          "type": "object",
+          "description": "PNG/SVG/report artifacts",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "sketch_name",
+        "image_path"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "create_revolved_body",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "create_revolved_body",
+        "file": "solidworks_mcp\\automation\\high_level.py",
+        "line": 96,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Revolved body",
+      "properties": {
+        "sketch": {
+          "type": "object",
+          "description": "create_parametric_sketch args",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "revolve": {
+          "type": "object",
+          "description": "revolve_boss args",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "body_name": {
+          "type": "string"
+        },
+        "feature_name": {
+          "type": "string"
+        },
+        "checkpoint": {
+          "type": "boolean"
+        },
+        "save_path": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean"
+        },
+        "idempotency_key": {
+          "type": "string"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "sketch",
+        "revolve",
+        "body_name"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "create_swept_member",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "create_swept_member",
+        "file": "solidworks_mcp\\automation\\high_level.py",
+        "line": 726,
+        "readback_markers": [
+          "_verify"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Swept member",
+      "properties": {
+        "path_sketch": {
+          "type": "string"
+        },
+        "path": {
+          "type": "object",
+          "description": "Optional create_parametric_sketch path args",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "profile": {
+          "type": "object",
+          "description": "circle/ellipse/custom profile",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "circle",
+                "ellipse",
+                "custom",
+                "sketch"
+              ]
+            },
+            "diameter": {
+              "type": "number"
+            },
+            "radius": {
+              "type": "number"
+            },
+            "major_radius": {
+              "type": "number"
+            },
+            "minor_radius": {
+              "type": "number"
+            },
+            "plane": {
+              "type": "string"
+            },
+            "center": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "rotation_deg": {
+              "type": "number"
+            },
+            "sketch_name": {
+              "type": "string"
+            },
+            "sketch": {
+              "type": "object",
+              "description": "Explicit create_parametric_sketch profile",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "max_radius": {
+              "type": "number"
+            },
+            "bend_radius_factor": {
+              "type": "number"
+            },
+            "contact_tolerance": {
+              "type": "number"
+            },
+            "advanced_smoothing": {
+              "type": "boolean"
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        "body_name": {
+          "type": "string"
+        },
+        "feature_name": {
+          "type": "string"
+        },
+        "merge": {
+          "type": "boolean"
+        },
+        "min_bend_radius": {
+          "type": "number"
+        },
+        "allow_sharp_corners": {
+          "type": "boolean"
+        },
+        "checkpoint": {
+          "type": "boolean"
+        },
+        "save_path": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean"
+        },
+        "idempotency_key": {
+          "type": "string"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "auto_verify": {
+          "type": "boolean"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "profile",
+        "body_name"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "create_multibody_insert",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "create_multibody_insert",
+        "file": "solidworks_mcp\\automation\\high_level.py",
+        "line": 1041,
+        "readback_markers": [
+          "_verify",
+          "rollback"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Multibody insert",
+      "properties": {
+        "insert_sketch": {
+          "type": "object",
+          "description": "Insert profile",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "insert_extrude": {
+          "type": "object",
+          "description": "Insert boss",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "host_body": {
+          "type": "string"
+        },
+        "insert_body": {
+          "type": "string"
+        },
+        "clearance": {
+          "type": "number"
+        },
+        "clearance_tolerance": {
+          "type": "number"
+        },
+        "pocket_sketch": {
+          "type": "object",
+          "description": "Optional explicit pocket profile",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "pocket_cut": {
+          "type": "object",
+          "description": "Scoped cut args",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "checkpoint": {
+          "type": "boolean"
+        },
+        "save_path": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean"
+        },
+        "idempotency_key": {
+          "type": "string"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "insert_sketch",
+        "insert_extrude",
+        "host_body",
+        "insert_body",
+        "clearance"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "create_semantic_primitive",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "create_semantic_primitive",
+        "file": "solidworks_mcp\\automation\\high_level.py",
+        "line": 1209,
+        "readback_markers": [
+          "rollback"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Semantic primitive",
+      "properties": {
+        "kind": {
+          "type": "string"
+        },
+        "parameters": {
+          "type": "object",
+          "description": "Pattern parameters",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "kind",
+        "parameters"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "export_bundle",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "export_bundle",
+        "file": "solidworks_mcp\\automation\\high_level.py",
+        "line": 1711,
+        "readback_markers": [
+          "EditRebuild3",
+          "_verify",
+          "os.path.exists"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Export bundle",
+      "properties": {
+        "sldprt_path": {
+          "type": "string"
+        },
+        "step_path": {
+          "type": "string"
+        },
+        "stl_directory": {
+          "type": "string"
+        },
+        "bodies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "naming": {
+          "type": "object",
+          "description": "Body-to-filename mapping",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "stl": {
+          "type": "object",
+          "description": "STL quality, deviation_mm, angle_tolerance_deg, binary, and preserve_origin settings",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "report": {
+          "type": "boolean"
+        },
+        "overwrite": {
+          "type": "boolean"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean",
+          "default": false,
+          "description": "Explicitly allow first geometry in an unsaved document"
+        },
+        "save_path": {
+          "type": "string",
+          "description": "Save unsaved document before first geometry"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "sldprt_path",
+        "step_path",
+        "stl_directory"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "compare_body_silhouette_to_image",
+    "registry_mutating": false,
+    "implementations": [
+      {
+        "method": "compare_body_silhouette_to_image",
+        "file": "solidworks_mcp\\automation\\high_level.py",
+        "line": 2109,
+        "readback_markers": []
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Body silhouette comparison",
+      "properties": {
+        "reference_image": {
+          "type": "string"
+        },
+        "screenshot_path": {
+          "type": "string"
+        },
+        "orientation": {
+          "type": "string",
+          "enum": [
+            "front",
+            "back",
+            "right",
+            "left",
+            "top",
+            "bottom"
+          ]
+        },
+        "bodies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "candidate_source": {
+          "type": "string",
+          "default": "native_mesh",
+          "enum": [
+            "native_mesh",
+            "screenshot_segmentation"
+          ]
+        },
+        "mesh": {
+          "type": "object",
+          "description": "Native mesh quality, deviation_mm, angle_tolerance_deg and max_triangles settings",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "reference_mode": {
+          "type": "string",
+          "default": "filled_silhouette",
+          "enum": [
+            "filled_silhouette",
+            "technical_drawing",
+            "line_drawing",
+            "trace_as_is"
+          ]
+        },
+        "contour_selection": {
+          "type": "object",
+          "description": "Reference ROI/topology selection",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "transform": {
+          "type": "object",
+          "description": "native_mesh model-mm-to-reference-pixel 3x3 affine matrix and required reference mm_per_pixel; allow_bbox_fit is diagnostic",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "tolerance": {
+          "type": "object",
+          "description": "draft/balanced/strict IoU, Hausdorff and segmentation-confidence thresholds",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "outputs": {
+          "type": "object",
+          "description": "Overlay/report paths",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "reference_image",
+        "screenshot_path"
+      ],
+      "additionalProperties": true
+    }
+  },
+  {
+    "name": "sync_model_graph",
+    "registry_mutating": true,
+    "implementations": [
+      {
+        "method": "sync_model_graph",
+        "file": "solidworks_mcp\\automation\\transactions.py",
+        "line": 689,
+        "readback_markers": [
+          "rollback"
+        ]
+      }
+    ],
+    "schema": {
+      "type": "object",
+      "description": "Declarative model graph",
+      "properties": {
+        "graph_id": {
+          "type": "string"
+        },
+        "nodes": {
+          "type": "array",
+          "description": "DAG nodes",
+          "items": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "plan",
+            "apply"
+          ]
+        },
+        "invariants": {
+          "type": "object",
+          "description": "Graph invariants",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "save_path": {
+          "type": "string"
+        },
+        "allow_unsaved_document": {
+          "type": "boolean"
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Stop-loss limits"
+        },
+        "ui_guard": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Watchdog and known-dialog policy"
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Finite recovery policy; auto retry is capped at one"
+        }
+      },
+      "required": [
+        "graph_id",
+        "nodes"
+      ],
+      "additionalProperties": true
+    }
+  }
+]

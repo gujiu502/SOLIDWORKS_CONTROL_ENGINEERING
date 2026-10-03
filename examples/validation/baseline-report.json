@@ -1,0 +1,4906 @@
+{
+  "timestamp": "2026-10-03T06:56:13.603292+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "settings": {
+    "exe_path": "D:\\solid\\SOLIDWORKS\\SLDWORKS.exe",
+    "launch_shortcut": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\SOLIDWORKS 2026\\SOLIDWORKS Design 2026.lnk",
+    "default_unit": "mm",
+    "dimension_guard_policy": "operation_scoped",
+    "max_retries": 2
+  },
+  "tests_run": 155,
+  "failures": 0,
+  "errors": 0,
+  "unit_passed": true,
+  "live_requested": true,
+  "mcp": {
+    "initialize": {
+      "meta": null,
+      "protocolVersion": "2025-11-25",
+      "capabilities": {
+        "experimental": {},
+        "logging": null,
+        "prompts": null,
+        "resources": null,
+        "tools": {
+          "listChanged": false
+        },
+        "completions": null,
+        "tasks": null
+      },
+      "serverInfo": {
+        "name": "SolidworksMCP",
+        "title": null,
+        "version": "1.30.0",
+        "websiteUrl": null,
+        "icons": null
+      },
+      "instructions": null
+    },
+    "tools": [
+      {
+        "name": "connect_solidworks",
+        "title": null,
+        "description": "Connect to SolidWorks (launches it if needed). Disables the Freeze Bar and reports any modal dialog. Most other tools auto-connect, so calling this is optional.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "get_solidworks_info",
+        "title": null,
+        "description": "Get SolidWorks installation information.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "get_environment_status",
+        "title": null,
+        "description": "Diagnostics: connection, active doc, typed makepy module availability, freeze-bar state, modal dialog.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "create_new_part",
+        "title": null,
+        "description": "Create a new part document.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "create_new_assembly",
+        "title": null,
+        "description": "Create a new assembly document.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "open_document",
+        "title": null,
+        "description": "Open an existing SolidWorks document.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "filepath": {
+              "type": "string",
+              "description": "Path to file"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "filepath"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "save_document",
+        "title": null,
+        "description": "Save the active document. Save3 handled with proper out-parameters (no Type mismatch on SW2026).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "filepath": {
+              "type": "string",
+              "description": "Path to save (optional for Save As)"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "close_document",
+        "title": null,
+        "description": "Close the active document. RECOVERY: close_document(save=false) then open_document reverts the model to the untouched on-disk copy (use after Freeze Bar / in-memory corruption).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "save": {
+              "type": "boolean",
+              "default": false,
+              "description": "Save before closing"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "get_document_info",
+        "title": null,
+        "description": "Get info about the active document (title, type, path, feature/body counts). FIXED for SW2026.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "list_open_documents",
+        "title": null,
+        "description": "List all open documents.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "create_sketch",
+        "title": null,
+        "description": "Create a new sketch on a standard plane (Front/Top/Right) with geometrically verified Normal To and Fit to Screen.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "plane": {
+              "type": "string",
+              "enum": [
+                "Front",
+                "Top",
+                "Right"
+              ],
+              "default": "Front",
+              "description": "Plane to sketch on"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "create_sketch_on_face",
+        "title": null,
+        "description": "Create a sketch on an existing body face, picked by a 3D point that must lie ON that face (user units, mm default). Applies verified Normal To and Fit to Screen.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "x": {
+              "type": "number",
+              "default": 0
+            },
+            "y": {
+              "type": "number",
+              "default": 0
+            },
+            "z": {
+              "type": "number",
+              "default": 0
+            },
+            "unit": {
+              "type": "string",
+              "description": "Unit (mm, inch, m)"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "draw_line",
+        "title": null,
+        "description": "Draw a line in the ACTIVE sketch (sketch-local 2D coords, user units). For reference-accurate outlines in model coordinates use sketch_contour. Normal To and pixel-verified Fit to Screen are enforced before/after mutation.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "x1": {
+              "type": "number",
+              "default": 0
+            },
+            "y1": {
+              "type": "number",
+              "default": 0
+            },
+            "x2": {
+              "type": "number",
+              "default": 100
+            },
+            "y2": {
+              "type": "number",
+              "default": 0
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "draw_circle",
+        "title": null,
+        "description": "Draw a circle in the active sketch (sketch-local 2D coords, user units) with verified Normal To / Fit.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "x": {
+              "type": "number",
+              "default": 0
+            },
+            "y": {
+              "type": "number",
+              "default": 0
+            },
+            "radius": {
+              "type": "number",
+              "default": 25
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "draw_rectangle",
+        "title": null,
+        "description": "Draw a rectangle in the active sketch (sketch-local 2D coords, user units) with verified Normal To / Fit.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "x1": {
+              "type": "number",
+              "default": -50
+            },
+            "y1": {
+              "type": "number",
+              "default": -25
+            },
+            "x2": {
+              "type": "number",
+              "default": 50
+            },
+            "y2": {
+              "type": "number",
+              "default": 25
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "draw_arc",
+        "title": null,
+        "description": "Draw an arc by center and angles in the active sketch (sketch-local 2D coords) with verified Normal To / Fit.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "cx": {
+              "type": "number",
+              "default": 0
+            },
+            "cy": {
+              "type": "number",
+              "default": 0
+            },
+            "radius": {
+              "type": "number",
+              "default": 25
+            },
+            "start_angle": {
+              "type": "number",
+              "default": 0
+            },
+            "end_angle": {
+              "type": "number",
+              "default": 90
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "draw_polygon",
+        "title": null,
+        "description": "Draw a regular polygon in the active sketch (sketch-local 2D coords) with verified Normal To / Fit.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "cx": {
+              "type": "number",
+              "default": 0
+            },
+            "cy": {
+              "type": "number",
+              "default": 0
+            },
+            "radius": {
+              "type": "number",
+              "default": 25
+            },
+            "sides": {
+              "type": "integer",
+              "default": 6
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "sketch_contour",
+        "title": null,
+        "description": "Draw a CLOSED contour from exact MODEL coordinates (user units, mm default), transformed into the sketch CS via ModelToSketchTransform; AddToDB avoids inference snapping. Segment types: line, arc, centerline (revolve axis). Provide 'plane' or 'face_ray' to auto-create the sketch, or draw into the active one. Enforces geometrically verified Normal To and pixel-verified Fit to Screen. VALIDATES closure: returns closed_contours, open_endpoints, contour_bbox; errors immediately on an open or self-intersecting contour (wrong arc direction +-1) instead of failing later at the extrude. Pass close=false when intentionally drawing a partial chain.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "plane": {
+              "type": "string",
+              "enum": [
+                "Front",
+                "Top",
+                "Right"
+              ],
+              "description": "Plane to create sketch on (if no active sketch)"
+            },
+            "face_ray": {
+              "type": "object",
+              "description": "{'origin':[x,y,z],'direction':[dx,dy,dz]} to sketch on a face",
+              "properties": {
+                "origin": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "direction": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              }
+            },
+            "segments": {
+              "type": "array",
+              "description": "Segments in MODEL coords. line: {type,start[x,y,z],end}. arc: {type,center,start,end,direction}. centerline: {type,start,end} (construction/revolve axis)",
+              "items": {
+                "type": "object"
+              }
+            },
+            "add_to_db": {
+              "type": "boolean",
+              "default": true
+            },
+            "close": {
+              "type": "boolean",
+              "default": true,
+              "description": "Expect a closed contour and error if it is not (false = partial chain, skip strict check)"
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "segments"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "extrude_sketch",
+        "title": null,
+        "description": "DEPRECATED - use advanced_extrude. Legacy Boss-Extrude (Blind/MidPlane only), NO Freeze Bar guard and NO result verification (can silently leave a dead/frozen feature). Depth in user units (mm default).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "depth": {
+              "type": "number",
+              "default": 10
+            },
+            "both_directions": {
+              "type": "boolean",
+              "default": false
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "cut_extrude",
+        "title": null,
+        "description": "DEPRECATED - use advanced_cut. Legacy Cut-Extrude (Blind/ThroughAll only), NO feature scope (damages other bodies in multibody parts), NO Freeze Bar guard, NO verification. Depth in user units (mm default).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "depth": {
+              "type": "number",
+              "default": 10
+            },
+            "through_all": {
+              "type": "boolean",
+              "default": false
+            },
+            "both_directions": {
+              "type": "boolean",
+              "default": false
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "advanced_extrude",
+        "title": null,
+        "description": "Full Boss-Extrude via typed IFeatureManager (auto-verifies via GetFaces and deletes dead 0-face features; Freeze Bar guard runs first). end_condition: blind, through_all, through_all_both, through_next, up_to_vertex, up_to_surface, mid_plane, offset_from_surface. start_condition: sketch_plane, surface, vertex, offset. depth = offset distance for offset_from_surface. merge=false makes a NEW body. Reference faces are picked by ray (ref_face_ray/start_face_ray) and must be on a VISIBLE body. Distances in user units (mm default). If the feature comes out dead/wrong-side, set auto_flags=true. Returns feature_bbox (WHERE the geometry landed - CHECK IT) and merged body names; guards: expected_bbox and expected_merge_bodies auto-rollback on violation.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "sketch_name": {
+              "type": "string",
+              "description": "Profile sketch (last sketch if omitted)"
+            },
+            "end_condition": {
+              "type": "string",
+              "default": "blind"
+            },
+            "depth": {
+              "type": "number",
+              "default": 10,
+              "description": "Depth (or offset distance for offset_from_surface)"
+            },
+            "direction_flip": {
+              "type": "boolean",
+              "default": false
+            },
+            "offset_reverse": {
+              "type": "boolean",
+              "default": false
+            },
+            "translate_surface": {
+              "type": "boolean",
+              "default": false
+            },
+            "merge": {
+              "type": "boolean",
+              "default": true,
+              "description": "Merge result (False = new body)"
+            },
+            "start_condition": {
+              "type": "string",
+              "default": "sketch_plane"
+            },
+            "start_offset": {
+              "type": "number",
+              "default": 0
+            },
+            "flip_start_offset": {
+              "type": "boolean",
+              "default": false
+            },
+            "ref_face_ray": {
+              "type": "object",
+              "description": "Ray to pick end-condition reference face (Mark=1)"
+            },
+            "start_face_ray": {
+              "type": "object",
+              "description": "Ray to pick start-condition reference face (Mark=32)"
+            },
+            "feature_name": {
+              "type": "string",
+              "description": "Rename the created feature. ACTUAL name is returned (auto-suffix _2 on collision + warning)"
+            },
+            "auto_verify": {
+              "type": "boolean",
+              "default": true
+            },
+            "auto_flags": {
+              "type": "boolean",
+              "default": false,
+              "description": "Try flag combinations (direction_flip/offset_reverse/flip_start) and pick the one that yields a live feature"
+            },
+            "expected_bbox": {
+              "type": "object",
+              "description": "Guard zone {'min':[x,y,z],'max':[x,y,z],'tolerance':0.5} in user units: if the created feature's bbox falls outside, it is rolled back with an error. Combine with auto_flags to search for the combo landing in the right zone"
+            },
+            "expected_merge_bodies": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Bodies ALLOWED to be swallowed by the merge; if any other body merges, the feature is rolled back with an error"
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "advanced_cut",
+        "title": null,
+        "description": "Full Cut-Extrude via typed IFeatureManager (same conditions as advanced_extrude; auto-verifies & deletes dead features). scope_bodies limits the cut to named bodies (Mark=8) - ESSENTIAL in multibody parts (an unscoped cut damages other bodies). NOTE: Cut flag semantics differ from Boss (Cut offset-from-surface usually needs direction_flip=True); set auto_flags=true if unsure. Distances in user units; ref faces must be VISIBLE. Returns feature_bbox (CHECK it - auto_flags can pick a live-but-wrong-side cut) and merged body names; guards: expected_bbox / expected_merge_bodies auto-rollback.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "sketch_name": {
+              "type": "string"
+            },
+            "end_condition": {
+              "type": "string",
+              "default": "blind"
+            },
+            "depth": {
+              "type": "number",
+              "default": 10
+            },
+            "direction_flip": {
+              "type": "boolean",
+              "default": false
+            },
+            "offset_reverse": {
+              "type": "boolean",
+              "default": false
+            },
+            "translate_surface": {
+              "type": "boolean",
+              "default": false
+            },
+            "start_condition": {
+              "type": "string",
+              "default": "sketch_plane"
+            },
+            "start_offset": {
+              "type": "number",
+              "default": 0
+            },
+            "flip_start_offset": {
+              "type": "boolean",
+              "default": false
+            },
+            "ref_face_ray": {
+              "type": "object"
+            },
+            "start_face_ray": {
+              "type": "object"
+            },
+            "scope_bodies": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Body names to limit the cut to (Mark=8)"
+            },
+            "normal_cut": {
+              "type": "boolean",
+              "default": false
+            },
+            "optimize_geometry": {
+              "type": "boolean",
+              "default": false
+            },
+            "feature_name": {
+              "type": "string",
+              "description": "Rename the created feature. ACTUAL name is returned (auto-suffix _2 on collision + warning)"
+            },
+            "auto_verify": {
+              "type": "boolean",
+              "default": true
+            },
+            "auto_flags": {
+              "type": "boolean",
+              "default": false,
+              "description": "Try flag combinations and pick the one that yields a live feature"
+            },
+            "expected_bbox": {
+              "type": "object",
+              "description": "Guard zone {'min':[x,y,z],'max':[x,y,z],'tolerance':0.5} in user units: feature outside the zone is rolled back with an error. Combine with auto_flags to find the combo landing in the right zone"
+            },
+            "expected_merge_bodies": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Bodies ALLOWED to be merged/swallowed; any other merged body rolls the feature back with an error"
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "fillet_edges",
+        "title": null,
+        "description": "Constant-radius fillet. Edges are picked by rays (edge_rays, hit only VISIBLE bodies) or must be pre-selected. Radius in user units (mm default). Auto-verifies (GetFaces) and deletes dead features.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "radius": {
+              "type": "number",
+              "default": 2
+            },
+            "edge_rays": {
+              "type": "array",
+              "description": "Rays selecting edges: [{'origin':[x,y,z],'direction':[dx,dy,dz]}]",
+              "items": {
+                "type": "object"
+              }
+            },
+            "feature_name": {
+              "type": "string"
+            },
+            "auto_verify": {
+              "type": "boolean",
+              "default": true
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "chamfer_edges",
+        "title": null,
+        "description": "Distance-angle chamfer. Edges picked by rays (edge_rays, hit only VISIBLE bodies) or pre-selected. distance in user units, angle in degrees. Auto-verifies the result.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "distance": {
+              "type": "number",
+              "default": 2
+            },
+            "angle": {
+              "type": "number",
+              "default": 45
+            },
+            "edge_rays": {
+              "type": "array",
+              "description": "Rays selecting edges",
+              "items": {
+                "type": "object"
+              }
+            },
+            "feature_name": {
+              "type": "string"
+            },
+            "auto_verify": {
+              "type": "boolean",
+              "default": true
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "revolve_boss",
+        "title": null,
+        "description": "Revolve a profile sketch into a solid (FeatureRevolve2). The sketch must contain a centerline (sketch_contour type 'centerline') or provide axis_name. angle in degrees (360=full); thin_thickness in user units. Auto-verifies.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "sketch_name": {
+              "type": "string"
+            },
+            "angle": {
+              "type": "number",
+              "default": 360
+            },
+            "axis_name": {
+              "type": "string",
+              "description": "Axis entity name (else sketch centerline)"
+            },
+            "reverse": {
+              "type": "boolean",
+              "default": false
+            },
+            "merge": {
+              "type": "boolean",
+              "default": true
+            },
+            "thin": {
+              "type": "boolean",
+              "default": false
+            },
+            "thin_thickness": {
+              "type": "number",
+              "default": 1
+            },
+            "feature_name": {
+              "type": "string"
+            },
+            "auto_verify": {
+              "type": "boolean",
+              "default": true
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "shell",
+        "title": null,
+        "description": "Hollow the body to a wall thickness, removing the faces hit by face_rays (which hit only VISIBLE bodies). No face_rays = closed hollow. thickness in user units. Auto-verifies.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "thickness": {
+              "type": "number",
+              "default": 2
+            },
+            "face_rays": {
+              "type": "array",
+              "description": "Rays selecting faces to remove",
+              "items": {
+                "type": "object"
+              }
+            },
+            "outward": {
+              "type": "boolean",
+              "default": false
+            },
+            "feature_name": {
+              "type": "string"
+            },
+            "auto_verify": {
+              "type": "boolean",
+              "default": true
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "reference_plane",
+        "title": null,
+        "description": "Create a reference plane offset from a plane or planar face (source by name, or source_ray to pick a face). offset in user units (mm default).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "source": {
+              "type": "string",
+              "description": "Source plane/face name, e.g. 'Front Plane'"
+            },
+            "source_ray": {
+              "type": "object",
+              "description": "Ray to pick a planar face"
+            },
+            "offset": {
+              "type": "number",
+              "default": 10
+            },
+            "reverse": {
+              "type": "boolean",
+              "default": false
+            },
+            "feature_name": {
+              "type": "string"
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "reference_axis",
+        "title": null,
+        "description": "Create a reference axis (InsertAxis2) from defining entities, e.g. two planes.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "entity_names": {
+              "type": "array",
+              "description": "Entities 'name:type' (type PLANE/FACE/EDGE/VERTEX), e.g. ['Front Plane:PLANE','Right Plane:PLANE']",
+              "items": {
+                "type": "string"
+              }
+            },
+            "feature_name": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "entity_names"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "linear_pattern",
+        "title": null,
+        "description": "Linear pattern of feature(s) along a direction (edge/axis by ray or name). spacing in user units. NOTE: patterning a lone base body (no cuts/bosses) does not materialize on SW2026 - pattern the cut/boss feature instead. Auto-verifies.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "seed_features": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "direction_edge_ray": {
+              "type": "object"
+            },
+            "direction_entity": {
+              "type": "string",
+              "description": "Edge/axis/plane name for direction 1"
+            },
+            "count": {
+              "type": "integer",
+              "default": 3
+            },
+            "spacing": {
+              "type": "number",
+              "default": 20
+            },
+            "reverse": {
+              "type": "boolean",
+              "default": false
+            },
+            "count2": {
+              "type": "integer",
+              "default": 1
+            },
+            "spacing2": {
+              "type": "number",
+              "default": 20
+            },
+            "direction2_edge_ray": {
+              "type": "object"
+            },
+            "direction2_entity": {
+              "type": "string"
+            },
+            "reverse2": {
+              "type": "boolean",
+              "default": false
+            },
+            "feature_name": {
+              "type": "string"
+            },
+            "auto_verify": {
+              "type": "boolean",
+              "default": true
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "seed_features"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "circular_pattern",
+        "title": null,
+        "description": "Circular pattern of feature(s) about an axis (axis_entity name or axis_edge_ray). angle in degrees. Auto-verifies.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "seed_features": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "axis_entity": {
+              "type": "string",
+              "description": "Reference axis / circular edge name"
+            },
+            "axis_edge_ray": {
+              "type": "object"
+            },
+            "count": {
+              "type": "integer",
+              "default": 4
+            },
+            "angle": {
+              "type": "number",
+              "default": 360
+            },
+            "equal_spacing": {
+              "type": "boolean",
+              "default": true
+            },
+            "reverse": {
+              "type": "boolean",
+              "default": false
+            },
+            "feature_name": {
+              "type": "string"
+            },
+            "auto_verify": {
+              "type": "boolean",
+              "default": true
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "seed_features"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "mirror_feature",
+        "title": null,
+        "description": "Mirror feature(s) or bodies about a plane/planar face (mirror_plane name or mirror_face_ray). Provide seed_features OR mirror_bodies.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "mirror_plane": {
+              "type": "string",
+              "description": "Mirror plane/face name, e.g. 'Right Plane'"
+            },
+            "mirror_face_ray": {
+              "type": "object"
+            },
+            "seed_features": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "mirror_bodies": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "merge": {
+              "type": "boolean",
+              "default": true
+            },
+            "feature_name": {
+              "type": "string"
+            },
+            "auto_verify": {
+              "type": "boolean",
+              "default": true
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "export_file",
+        "title": null,
+        "description": "Export the active document by extension: STEP, STL, IGES, Parasolid (.x_t/.x_b), 3MF, SAT, WRL, PLY, etc.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "filepath": {
+              "type": "string",
+              "description": "Output path; extension selects format"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "filepath"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "list_features",
+        "title": null,
+        "description": "List all features in the model.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "delete_feature",
+        "title": null,
+        "description": "Delete a feature by name. Set delete_absorbed=true to also remove the absorbed sketch (else it orphans on SW2026).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "delete_absorbed": {
+              "type": "boolean",
+              "default": false,
+              "description": "Also delete absorbed sketches/features"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "name"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "rename_feature",
+        "title": null,
+        "description": "Rename a feature. Reads back the ACTUAL resulting name (SolidWorks silently keeps the old name on collision); on collision an auto-suffixed name (_2) is applied and reported with a warning.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "old_name": {
+              "type": "string"
+            },
+            "new_name": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "old_name",
+            "new_name"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "get_feature_status",
+        "title": null,
+        "description": "Feature health: GetFaces count (0 = dead feature that SolidWorks created silently), suppressed state, type. Critical after feature operations.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "list_bodies",
+        "title": null,
+        "description": "List solid bodies: name, visibility, bbox, face count.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "include_hidden": {
+              "type": "boolean",
+              "default": true
+            },
+            "unit": {
+              "type": "string"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "show_body",
+        "title": null,
+        "description": "Show a hidden body by name.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "name"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "hide_body",
+        "title": null,
+        "description": "Hide a body by name.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "name"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "rename_body",
+        "title": null,
+        "description": "Rename a solid body.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "old_name": {
+              "type": "string"
+            },
+            "new_name": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "old_name",
+            "new_name"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "set_body_transparency",
+        "title": null,
+        "description": "Set ONLY body transparency (0.0 opaque .. 1.0 invisible), preserving colour. Write goes through a proper VARIANT array and is verified by read-back (raw writes corrupt appearance on SW2026 - black body). Useful for overlaying a result over a reference body.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "transparency": {
+              "type": "number",
+              "default": 0.5
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "name"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "set_body_color",
+        "title": null,
+        "description": "Set body colour (and optionally transparency) preserving other material properties. rgb=[r,g,b] as 0-255 (or 0-1 if all <=1). Verified VARIANT write. Use to repair a black body left by the old transparency bug.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "rgb": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "description": "[r,g,b] 0-255 (or 0-1)"
+            },
+            "transparency": {
+              "type": "number",
+              "description": "Optional 0.0-1.0 (unchanged if omitted)"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "name",
+            "rgb"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "body_volume",
+        "title": null,
+        "description": "Volume, surface area and centre of mass of one body (or all bodies if name omitted) via GetMassProperties. Instant sanity check that a part is not a sliver and that a feature did not unexpectedly change a body.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Body name (all bodies if omitted)"
+            },
+            "unit": {
+              "type": "string"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "check_clearance",
+        "title": null,
+        "description": "Clearance / interference between two bodies: minimum distance (IMeasure) + intersection volume & bbox (temp copies + Operations2 SWBODYINTERSECT). ESSENTIAL for print-in-place multibody: SolidWorks allows separate bodies to overlap SILENTLY. Set min_clearance (e.g. 0.4 nozzle width) to make the tool fail when the gap is too small or bodies intersect.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "body_a": {
+              "type": "string"
+            },
+            "body_b": {
+              "type": "string"
+            },
+            "min_clearance": {
+              "type": "number",
+              "description": "Required clearance in user units; below it -> success=false"
+            },
+            "unit": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "body_a",
+            "body_b"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "probe_ray",
+        "title": null,
+        "description": "Cast a ray, return the hit point (x,y,z) + body/entity name. The workhorse for reverse-engineering reference geometry. Coords/radius in user units (mm default). Hits only VISIBLE bodies - show_body the target, hide occluders.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "origin": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "description": "[x,y,z] ray origin"
+            },
+            "direction": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "description": "[dx,dy,dz] ray direction"
+            },
+            "sel_type": {
+              "type": "string",
+              "enum": [
+                "face",
+                "edge",
+                "vertex",
+                "body"
+              ],
+              "default": "face"
+            },
+            "radius": {
+              "type": "number",
+              "default": 0.01,
+              "description": "Ray radius / tolerance (user units)"
+            },
+            "unit": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "origin",
+            "direction"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "probe_rays",
+        "title": null,
+        "description": "Batch ray probing (many rays in one call) - for efficient reverse-engineering of edges/thicknesses/radii. Coords in user units; hits only VISIBLE bodies.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "rays": {
+              "type": "array",
+              "description": "List of {'origin':[x,y,z],'direction':[dx,dy,dz]}",
+              "items": {
+                "type": "object"
+              }
+            },
+            "sel_type": {
+              "type": "string",
+              "enum": [
+                "face",
+                "edge",
+                "vertex",
+                "body"
+              ],
+              "default": "face"
+            },
+            "radius": {
+              "type": "number",
+              "default": 0.01
+            },
+            "unit": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "rays"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "select_face_by_ray",
+        "title": null,
+        "description": "Select a face by ray with a given Mark, for reference end/start-conditions (more reliable than SelectByID2 at rounded coordinates). Coords in user units; hits only VISIBLE bodies.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "origin": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "direction": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "mark": {
+              "type": "integer",
+              "default": 0
+            },
+            "append": {
+              "type": "boolean",
+              "default": false
+            },
+            "radius": {
+              "type": "number",
+              "default": 0.01
+            },
+            "unit": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "origin",
+            "direction"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "probe_section",
+        "title": null,
+        "description": "Section 'radar': cast a fan of rays inside the plane axis=value (axis x|y|z) from origin and get the r(theta) profile per body in ONE call - replaces dozens of manual probe_rays for 'who is where' section analysis. theta=0 along first in-plane axis (z->+X, x->+Y, y->+Z). Rays hit only VISIBLE bodies (first hit per ray).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "axis": {
+              "type": "string",
+              "enum": [
+                "x",
+                "y",
+                "z"
+              ],
+              "default": "z",
+              "description": "Section plane normal"
+            },
+            "value": {
+              "type": "number",
+              "default": 0,
+              "description": "Plane coordinate along axis (user units)"
+            },
+            "origin": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "description": "Fan centre [x,y,z] (axis component overridden by value). Default [0,0,0]"
+            },
+            "n_rays": {
+              "type": "integer",
+              "default": 36
+            },
+            "angle_start": {
+              "type": "number",
+              "default": 0
+            },
+            "angle_end": {
+              "type": "number",
+              "default": 360
+            },
+            "sel_type": {
+              "type": "string",
+              "enum": [
+                "face",
+                "edge",
+                "vertex",
+                "body"
+              ],
+              "default": "face"
+            },
+            "radius": {
+              "type": "number",
+              "default": 0.01
+            },
+            "unit": {
+              "type": "string"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "take_screenshot",
+        "title": null,
+        "description": "Save a screenshot of the active document. Optional camera orientation (named or custom view_direction), zoom-to-fit or framing on bodies/bbox (zoom_to_bodies/zoom_bbox). Detects black, solid-fill, and background-gradient-only frames from central model-edge content; a blank SaveAs3 export is replaced by a DPI-correct on-screen viewport capture. If frame_unreadable=true, do NOT use the frame as visual verification.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "Output image path (.jpg/.png)"
+            },
+            "orientation": {
+              "type": "string",
+              "description": "isometric, front, back, left, right, top, bottom, trimetric, dimetric"
+            },
+            "view_direction": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "description": "Custom look direction [dx,dy,dz]"
+            },
+            "up_direction": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "zoom_to_fit": {
+              "type": "boolean",
+              "default": true,
+              "description": "Fit part to window before capture (default on)"
+            },
+            "zoom_to_bodies": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Frame the view on these bodies (overrides zoom_to_fit)"
+            },
+            "zoom_bbox": {
+              "type": "object",
+              "description": "Frame on {'min':[x,y,z],'max':[x,y,z]} in user units (overrides zoom_to_fit)"
+            },
+            "width": {
+              "type": "integer"
+            },
+            "height": {
+              "type": "integer"
+            },
+            "compress": {
+              "type": "boolean",
+              "default": true
+            },
+            "full_window": {
+              "type": "boolean",
+              "default": false,
+              "description": "Capture the WHOLE SolidWorks window (ribbon, tree, status bar) for debugging, not just the model. Overlapping windows will appear."
+            },
+            "unit": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "path"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "section_screenshot",
+        "title": null,
+        "description": "Section-view screenshot in ONE call: enables Section View on a plane (Front/Top/Right or any plane feature name) with offset/flip, frames (zoom_to_bodies/zoom_bbox/fit), captures, then switches the section OFF. The cheapest 'X-ray' for inspecting internals (hinges in pockets etc.) - transparency overlays are unreadable for nested parts. Includes unreadable-frame detection and verifies section cleanup with active-view data.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "description": "Output image path (.jpg/.png)"
+            },
+            "plane": {
+              "type": "string",
+              "default": "Front",
+              "description": "Front | Top | Right or exact plane feature name"
+            },
+            "offset": {
+              "type": "number",
+              "default": 0,
+              "description": "Section plane offset (user units)"
+            },
+            "flip": {
+              "type": "boolean",
+              "default": false,
+              "description": "Flip which side is cut away"
+            },
+            "orientation": {
+              "type": "string",
+              "description": "Optional named view before capture"
+            },
+            "view_direction": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "up_direction": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "zoom_to_bodies": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "zoom_bbox": {
+              "type": "object"
+            },
+            "zoom_to_fit": {
+              "type": "boolean",
+              "default": true
+            },
+            "keep_section": {
+              "type": "boolean",
+              "default": false,
+              "description": "Leave the section view ON after capture"
+            },
+            "width": {
+              "type": "integer"
+            },
+            "height": {
+              "type": "integer"
+            },
+            "compress": {
+              "type": "boolean",
+              "default": true
+            },
+            "unit": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "path"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "zoom_to",
+        "title": null,
+        "description": "Frame the view on bodies / a feature / an explicit bbox (union bbox + margin -> ViewZoomTo2). Use instead of guessing ViewZoomTo2 coordinates (which produced unreadable close-ups).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "bodies": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Body names to frame"
+            },
+            "feature": {
+              "type": "string",
+              "description": "Feature name to frame"
+            },
+            "bbox": {
+              "type": "object",
+              "description": "{'min':[x,y,z],'max':[x,y,z]} in user units"
+            },
+            "margin": {
+              "type": "number",
+              "default": 0.15,
+              "description": "Margin fraction of the largest span"
+            },
+            "unit": {
+              "type": "string"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "normal_to_sketch",
+        "title": null,
+        "description": "Reliably orient the active sketch face-on without Ctrl+8's already-aligned side toggle. Reads the current view, chooses the nearest side/up, tries native Normal To, falls back to Orientation3, and verifies angular read-back. By default always invokes Fit on the active geometry and verifies its pixel occupancy/centering.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "zoom_to_fit": {
+              "type": "boolean",
+              "default": true
+            },
+            "angular_tolerance_deg": {
+              "type": "number",
+              "default": 0.1,
+              "minimum": 0.001,
+              "maximum": 5.0
+            },
+            "prefer_native": {
+              "type": "boolean",
+              "default": true
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "set_view_orientation",
+        "title": null,
+        "description": "Set the camera orientation (named view or custom view_direction/up_direction) and optionally zoom to fit.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "orientation": {
+              "type": "string",
+              "default": "isometric"
+            },
+            "view_direction": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "up_direction": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "zoom_to_fit": {
+              "type": "boolean",
+              "default": true
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "close_sketch",
+        "title": null,
+        "description": "Close/exit the active sketch.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "get_sketch_status",
+        "title": null,
+        "description": "Diagnostic: active sketch state, sketch count, sketch names.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "fix_freeze_bar",
+        "title": null,
+        "description": "Disable the Freeze Bar and move it to the top of the tree. Freeze Bar silently freezes new API features (0 faces, no error). Runs automatically on connect and before feature ops; call manually if features come out dead.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "set_units",
+        "title": null,
+        "description": "Set default unit for dimensions.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "unit": {
+              "type": "string",
+              "enum": [
+                "mm",
+                "inch",
+                "m",
+                "cm"
+              ]
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "unit"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "execute_python",
+        "title": null,
+        "description": "Execute custom Python synchronously. Context: 'sw' (app), 'doc' (active doc), 'automation', and helpers com_get/typed/select_by_id2/select_by_ray/get_modeler/detect_modal_dialog. The SW API is in METERS - convert user units yourself (mm*0.001 or automation._units.to_meters). Use print() for output. For scripts > ~30s use execute_python_async.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "code": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "code"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "execute_python_async",
+        "title": null,
+        "description": "Submit Python for BACKGROUND execution (own COM apartment + own SW connection). Returns a job_id; poll with get_job_result. For long scripts that would exceed the MCP request timeout.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "code": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "code"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "get_job_result",
+        "title": null,
+        "description": "Get the status/result of an async job by job_id. Optionally block up to 'timeout' seconds.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "job_id": {
+              "type": "string"
+            },
+            "timeout": {
+              "type": "number",
+              "default": 0,
+              "description": "Seconds to block waiting (0 = return immediately)"
+            }
+          },
+          "required": [
+            "job_id"
+          ]
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "list_jobs",
+        "title": null,
+        "description": "List all async execution jobs and their statuses.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "run_transaction",
+        "title": null,
+        "description": "Run a whitelisted sequence in one COM session with a save-copy checkpoint, invariants, idempotency, and full rollback.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Transactional CAD operation",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "operations": {
+              "type": "array",
+              "description": "Ordered {op,args,when} operations",
+              "items": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            },
+            "checkpoint": {
+              "type": "object",
+              "description": "Checkpoint policy/path",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "invariants": {
+              "type": "object",
+              "description": "Post-commit invariants",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "on_failure": {
+              "type": "string",
+              "enum": [
+                "rollback",
+                "leave_partial"
+              ]
+            },
+            "idempotency_key": {
+              "type": "string"
+            },
+            "save_policy": {
+              "type": "object",
+              "description": "save_before/save_after_success policy",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "budget": {
+              "type": "object",
+              "description": "Elapsed/rebuild/solver/rollback limits",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "save_path": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "name",
+            "operations"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "execute_cad_plan",
+        "title": null,
+        "description": "Execute a bounded declarative CAD plan. Supports $steps.N result references and only predefined safe conditions.",
+        "inputSchema": {
+          "type": "object",
+          "description": "CAD plan",
+          "properties": {
+            "plan_id": {
+              "type": "string"
+            },
+            "operations": {
+              "type": "array",
+              "description": "Plan steps",
+              "items": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            },
+            "transaction": {
+              "type": "object",
+              "description": "Checkpoint/rollback policy",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "invariants": {
+              "type": "object",
+              "description": "Plan invariants",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "unit": {
+              "type": "string"
+            },
+            "budget": {
+              "type": "object",
+              "description": "Plan budget",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "save_path": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "plan_id",
+            "operations"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "create_parametric_sketch",
+        "title": null,
+        "description": "Atomically create named line/arc/circle/spline geometry, relations, batched dimensions, equations, one rebuild, topology validation, persistent IDs, rollback, and verified Normal To / pixel-measured Fit to Screen.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Parametric sketch",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "plane": {
+              "type": "string",
+              "enum": [
+                "Front",
+                "Top",
+                "Right"
+              ]
+            },
+            "unit": {
+              "type": "string"
+            },
+            "entities": {
+              "type": "array",
+              "description": "Entities with stable id and type",
+              "items": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            },
+            "constraints": {
+              "type": "array",
+              "description": "Topological/geometric relations",
+              "items": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            },
+            "dimensions": {
+              "type": "array",
+              "description": "Batch dimensions",
+              "items": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            },
+            "equations": {
+              "type": "array",
+              "description": "Dimension equations",
+              "items": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            },
+            "solve": {
+              "type": "object",
+              "description": "Definition target and guard policy",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "validation": {
+              "type": "object",
+              "description": "Contour/entity limits",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "transaction": {
+              "type": "object",
+              "description": "Rollback/checkpoint policy",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "idempotency_key": {
+              "type": "string"
+            },
+            "output_mode": {
+              "type": "string",
+              "enum": [
+                "locked_trace",
+                "minimal_parametric",
+                "reference_spline",
+                "construction_reference"
+              ]
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "name",
+            "entities"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "add_dimensions_batch",
+        "title": null,
+        "description": "Create driving dimensions with swInputDimValOnCreate suppressed and restored, one rebuild, verified values, request-id/name mapping, atomic rollback, and verified Normal To / Fit when the sketch is activated.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Dimension batch",
+          "properties": {
+            "sketch_name": {
+              "type": "string"
+            },
+            "dimensions": {
+              "type": "array",
+              "description": "Dimension requests",
+              "items": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            },
+            "suppress_modify_dialog": {
+              "type": "boolean",
+              "default": true
+            },
+            "rebuild": {
+              "type": "string",
+              "enum": [
+                "once",
+                "none"
+              ]
+            },
+            "rollback_on_failure": {
+              "type": "boolean",
+              "default": true
+            },
+            "guard_policy": {
+              "type": "string",
+              "enum": [
+                "operation_scoped",
+                "session_scoped",
+                "leave_disabled"
+              ]
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "sketch_name",
+            "dimensions"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "analyze_sketch_dof",
+        "title": null,
+        "description": "Explain under/over-definition per entity: coordinates, free motions, connectivity, minimal recommendations, conflict candidates, and Fix-quality warnings.",
+        "inputSchema": {
+          "type": "object",
+          "description": "DOF analysis",
+          "properties": {
+            "sketch_name": {
+              "type": "string"
+            },
+            "include_recommendations": {
+              "type": "boolean",
+              "default": true
+            }
+          },
+          "required": [
+            "sketch_name"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "get_session_metrics",
+        "title": null,
+        "description": "Return MCP/COM call counts, rebuild/solver/rollback metrics, saved-result progress, artifact ratio, and per-tool timing.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Metrics",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "get_capabilities",
+        "title": null,
+        "description": "Discover SolidWorks/MCP versions, typed interfaces, native operations, image/geometry backends, export formats, limits, and version-specific known limitations.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Capabilities",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "recover_environment",
+        "title": null,
+        "description": "Finite recovery policy: UI check, clear selection, exit sketch edit, repair Freeze Bar, and at most one explicit retry.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Recovery request",
+          "properties": {
+            "retry_operation": {
+              "type": "object",
+              "description": "Optional {op,args} retry",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "max_retries": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "image_to_sketch",
+        "title": null,
+        "description": "GPU raster-to-CAD pipeline using SAM 2.1/ViTMatte for regions and a verified DexiNed+TEED ensemble for line art, with explicit trace/output modes, verified four-point homography rectification, and complexity-bounded B-spline/primitive optimization, independent perturbation checks, reverse-raster validation, an isolated timeout-controlled analysis worker, and transactional vector-only SolidWorks commit.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Image vectorization",
+          "properties": {
+            "image_path": {
+              "type": "string"
+            },
+            "sketch_name": {
+              "type": "string"
+            },
+            "plane": {
+              "type": "string",
+              "enum": [
+                "Front",
+                "Top",
+                "Right"
+              ]
+            },
+            "unit": {
+              "type": "string"
+            },
+            "image_mode": {
+              "type": "string",
+              "enum": [
+                "filled_silhouette",
+                "technical_drawing",
+                "line_drawing",
+                "trace_as_is"
+              ]
+            },
+            "contour_selection": {
+              "type": "object",
+              "description": "ROI/topology selection",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "trace": {
+              "type": "object",
+              "description": "Explicit boundary selection policy",
+              "properties": {
+                "backend": {
+                  "type": "string",
+                  "enum": [
+                    "deep_matting",
+                    "sam2_vitmatte",
+                    "line_art",
+                    "deep_line_art",
+                    "dexined_teed",
+                    "classical"
+                  ]
+                },
+                "mode": {
+                  "type": "string",
+                  "enum": [
+                    "outer_silhouette",
+                    "silhouette_with_holes",
+                    "all_region_boundaries",
+                    "guided_components",
+                    "stroke_centerlines",
+                    "stroke_edges",
+                    "all_visible_edges"
+                  ]
+                },
+                "edge_semantics": {
+                  "type": "string",
+                  "enum": [
+                    "physical_outer_ink_edge",
+                    "matte_alpha"
+                  ]
+                },
+                "component_policy": {
+                  "type": "string",
+                  "enum": [
+                    "largest_prompted",
+                    "largest",
+                    "all_above_min_area",
+                    "prompted_only"
+                  ]
+                },
+                "alpha_threshold": {
+                  "type": "number",
+                  "minimum": 0.05,
+                  "maximum": 0.95
+                },
+                "background_threshold": {},
+                "min_area_px": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "max_components": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 64
+                },
+                "roi_px": {
+                  "type": "array",
+                  "minItems": 4,
+                  "maxItems": 4,
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "box_px": {
+                  "type": "array",
+                  "minItems": 4,
+                  "maxItems": 4,
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "positive_points_px": {
+                  "type": "array",
+                  "description": "Positive [x,y] prompt points",
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "negative_points_px": {
+                  "type": "array",
+                  "description": "Negative [x,y] prompt points",
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "line_probability_threshold": {
+                  "type": "number",
+                  "minimum": 0.05,
+                  "maximum": 0.95
+                },
+                "dexined_threshold": {
+                  "type": "number",
+                  "minimum": 0.05,
+                  "maximum": 0.95
+                },
+                "teed_threshold": {
+                  "type": "number",
+                  "minimum": 0.05,
+                  "maximum": 0.95
+                },
+                "consensus_radius_px": {
+                  "type": "number",
+                  "minimum": 0.5,
+                  "maximum": 8
+                },
+                "path_consensus_radius_px": {
+                  "type": "number",
+                  "minimum": 0.5,
+                  "maximum": 16
+                },
+                "min_branch_length_px": {
+                  "type": "number",
+                  "minimum": 1
+                },
+                "max_paths": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 4096
+                },
+                "stroke_threshold": {},
+                "stroke_edge_side": {
+                  "type": "string",
+                  "enum": [
+                    "outer_edge",
+                    "inner_edge",
+                    "both"
+                  ]
+                },
+                "edge_topology_source": {
+                  "type": "string",
+                  "enum": [
+                    "ink_centerline",
+                    "ensemble_ridge"
+                  ]
+                },
+                "trimap_radius_px": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              },
+              "required": [],
+              "additionalProperties": true
+            },
+            "calibration": {
+              "type": "object",
+              "description": "bbox/two-point/mm-per-pixel calibration",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "placement": {
+              "type": "object",
+              "description": "Named image anchor and model placement",
+              "properties": {
+                "image_anchor": {
+                  "oneOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "silhouette_bottom_center",
+                        "silhouette_bbox_center",
+                        "image_center",
+                        "centroid",
+                        "pixel_point"
+                      ]
+                    },
+                    {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 2,
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  ]
+                },
+                "pixel_point": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "model_anchor": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 3,
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "rotation_deg": {
+                  "type": "number"
+                },
+                "mirror_x": {
+                  "type": "boolean"
+                },
+                "mirror_y": {
+                  "type": "boolean"
+                }
+              },
+              "required": [],
+              "additionalProperties": true
+            },
+            "geometry": {
+              "type": "object",
+              "description": "Legacy alias for approximation controls",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "approximation": {
+              "type": "object",
+              "description": "Primitive fitting controls",
+              "properties": {
+                "preset": {
+                  "type": "string",
+                  "enum": [
+                    "coarse",
+                    "balanced",
+                    "fine",
+                    "ultra"
+                  ]
+                },
+                "prefer": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "line",
+                      "arc",
+                      "circle",
+                      "spline"
+                    ]
+                  }
+                },
+                "max_error_mm": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "max_entities": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "min_feature_mm": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "min_segment_length_mm": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "target_segment_length_mm": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "max_segment_length_mm": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "corner_angle_deg": {
+                  "type": "number",
+                  "exclusiveMinimum": 0,
+                  "maximum": 180
+                },
+                "max_spline_fit_points": {
+                  "type": "integer",
+                  "minimum": 4,
+                  "maximum": 256
+                },
+                "spline_fit_tolerance_ratio": {
+                  "type": "number",
+                  "minimum": 0.05,
+                  "maximum": 1
+                },
+                "simplification_tolerance_mm": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "max_total_fit_points": {
+                  "type": "integer",
+                  "minimum": 4,
+                  "maximum": 10000
+                },
+                "max_total_control_points": {
+                  "type": "integer",
+                  "minimum": 4,
+                  "maximum": 10000
+                },
+                "max_control_points_per_spline": {
+                  "type": "integer",
+                  "minimum": 4,
+                  "maximum": 512,
+                  "description": "Hard per-B-spline COM safety cap; default 64"
+                },
+                "explicit_spline_tolerance_mm": {
+                  "type": "number",
+                  "exclusiveMinimum": 0,
+                  "description": "Maximum symmetric error when materializing free-form curves as deterministic explicit NURBS; default is 0.8 * max_error_mm and never exceeds max_error_mm"
+                },
+                "curve_strategy": {
+                  "type": "string",
+                  "enum": [
+                    "auto",
+                    "periodic_bspline",
+                    "hybrid_primitives"
+                  ]
+                },
+                "entity_complexity_weight": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "smoothing": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "output_mode": {
+                  "type": "string",
+                  "enum": [
+                    "locked_trace",
+                    "minimal_parametric",
+                    "reference_spline",
+                    "construction_reference"
+                  ]
+                }
+              },
+              "required": [],
+              "additionalProperties": true
+            },
+            "validation": {
+              "type": "object",
+              "description": "IoU/Hausdorff/topology gates",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "commit": {
+              "type": "object",
+              "description": "Confidence/checkpoint/rollback policy",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "debug": {
+              "type": "object",
+              "description": "Overlay/vector artifact policy",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "models": {
+              "type": "object",
+              "description": "Optional local SAM/ViTMatte model IDs",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "require_orthographic": {
+              "type": "boolean",
+              "default": false,
+              "description": "Reject implicit perspective tracing unless projection.mode is orthographic or homography"
+            },
+            "projection": {
+              "type": "object",
+              "description": "Explicit orthographic/perspective policy",
+              "properties": {
+                "mode": {
+                  "type": "string",
+                  "enum": [
+                    "orthographic",
+                    "homography",
+                    "trace_as_is"
+                  ]
+                },
+                "source_quad_px": {
+                  "type": "array",
+                  "minItems": 4,
+                  "maxItems": 4,
+                  "items": {
+                    "type": "array",
+                    "minItems": 2,
+                    "maxItems": 2,
+                    "items": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "output_size_px": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": {
+                    "type": "integer",
+                    "minimum": 64,
+                    "maximum": 16384
+                  }
+                },
+                "confidence_cap": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              },
+              "required": [],
+              "additionalProperties": true
+            },
+            "idempotency_key": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "image_path",
+            "sketch_name",
+            "calibration"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "export_sketch_geometry",
+        "title": null,
+        "description": "Export true CAD primitives, stable IDs, transforms, topology, relations and compact summary; full geometry goes to a file unless inline mode is explicitly requested.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Sketch geometry export",
+          "properties": {
+            "sketch_name": {
+              "type": "string"
+            },
+            "coordinate_system": {
+              "type": "string"
+            },
+            "unit": {
+              "type": "string"
+            },
+            "include": {
+              "type": "object",
+              "description": "construction/relations/dimensions/topology",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "output": {
+              "type": "object",
+              "description": "summary_and_file/compact/inline output",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            }
+          },
+          "required": [
+            "sketch_name"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "render_sketch_svg",
+        "title": null,
+        "description": "Render one or more exported sketches to layered, parse-verified SVG while preserving line/circle/arc/spline entity identities.",
+        "inputSchema": {
+          "type": "object",
+          "description": "SVG render",
+          "properties": {
+            "sketch_names": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "path": {
+              "type": "string"
+            },
+            "view": {
+              "type": "object",
+              "description": "viewBox/unit/padding",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "style": {
+              "type": "object",
+              "description": "Layer/entity colors",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            }
+          },
+          "required": [
+            "sketch_names",
+            "path"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "compare_sketches",
+        "title": null,
+        "description": "Compare two sketches directly as vector geometry with symmetric distances and entity-linked error ranking.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Sketch comparison",
+          "properties": {
+            "reference_sketch": {
+              "type": "string"
+            },
+            "candidate_sketch": {
+              "type": "string"
+            },
+            "tolerance": {
+              "type": "object",
+              "description": "mean/p95/max/sample tolerances",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "unit": {
+              "type": "string"
+            },
+            "report_path": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "reference_sketch",
+            "candidate_sketch"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "compare_sketch_to_reference",
+        "title": null,
+        "description": "Reverse-rasterize topology-preserving CAD primitives against a calibrated image/mask without automatic best-fit. Handles nested contours and holes, returns symmetric metrics, maximum-deviation zones, true per-entity attribution, PNG/SVG overlays and a report. Native CAD export stays in COM; all image/scientific libraries run in a timeout-controlled isolated worker.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Sketch/reference comparison",
+          "properties": {
+            "sketch_name": {
+              "type": "string"
+            },
+            "reference_image": {
+              "type": "string"
+            },
+            "transform": {
+              "type": "object",
+              "description": "saved calibration or explicit pixel-to-sketch matrix",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "tolerance": {
+              "type": "object",
+              "description": "draft/balanced/strict profile, explicit mean_mm, p95_mm, max_mm, min_iou/min_line_support, sampling",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "outputs": {
+              "type": "object",
+              "description": "overlay/png_preview, svg_overlay and report paths",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "contour_selection": {
+              "type": "object",
+              "description": "Reference segmentation",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "image_mode": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "sketch_name",
+            "reference_image"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "compare_sketch_to_image",
+        "title": null,
+        "description": "Alias of compare_sketch_to_reference for image-focused workflows.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Sketch/image comparison",
+          "properties": {
+            "sketch_name": {
+              "type": "string"
+            },
+            "image_path": {
+              "type": "string"
+            },
+            "transform": {
+              "type": "object",
+              "description": "Calibration transform",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "tolerance": {
+              "type": "object",
+              "description": "Quality profile and explicit metric thresholds",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "outputs": {
+              "type": "object",
+              "description": "PNG/SVG/report artifacts",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            }
+          },
+          "required": [
+            "sketch_name",
+            "image_path"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "create_revolved_body",
+        "title": null,
+        "description": "Create a named parametric profile and axis, revolve it, verify faces/body/bbox/volume, atomically rename the real feature/body, checkpoint and save. Always creates a distinct body (merge=false).",
+        "inputSchema": {
+          "type": "object",
+          "description": "Revolved body",
+          "properties": {
+            "sketch": {
+              "type": "object",
+              "description": "create_parametric_sketch args",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "revolve": {
+              "type": "object",
+              "description": "revolve_boss args",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "body_name": {
+              "type": "string"
+            },
+            "feature_name": {
+              "type": "string"
+            },
+            "checkpoint": {
+              "type": "boolean"
+            },
+            "save_path": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean"
+            },
+            "idempotency_key": {
+              "type": "string"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "sketch",
+            "revolve",
+            "body_name"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "create_swept_member",
+        "title": null,
+        "description": "Atomically create/use a path and create a circular, elliptical or custom-profile sweep. Checks line/spline self-intersection, branches, sharp corners, numeric spline/arc bend radius, exact SOLIDWORKS selection marks, profile-plane contact, faces, bbox, body name and volume. On SW2026 circles are materialized as a native profile sketch; the blocking special circular mode is never called.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Swept member",
+          "properties": {
+            "path_sketch": {
+              "type": "string"
+            },
+            "path": {
+              "type": "object",
+              "description": "Optional create_parametric_sketch path args",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "profile": {
+              "type": "object",
+              "description": "circle/ellipse/custom profile",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "circle",
+                    "ellipse",
+                    "custom",
+                    "sketch"
+                  ]
+                },
+                "diameter": {
+                  "type": "number"
+                },
+                "radius": {
+                  "type": "number"
+                },
+                "major_radius": {
+                  "type": "number"
+                },
+                "minor_radius": {
+                  "type": "number"
+                },
+                "plane": {
+                  "type": "string"
+                },
+                "center": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "rotation_deg": {
+                  "type": "number"
+                },
+                "sketch_name": {
+                  "type": "string"
+                },
+                "sketch": {
+                  "type": "object",
+                  "description": "Explicit create_parametric_sketch profile",
+                  "properties": {},
+                  "required": [],
+                  "additionalProperties": true
+                },
+                "max_radius": {
+                  "type": "number"
+                },
+                "bend_radius_factor": {
+                  "type": "number"
+                },
+                "contact_tolerance": {
+                  "type": "number"
+                },
+                "advanced_smoothing": {
+                  "type": "boolean"
+                }
+              },
+              "required": [],
+              "additionalProperties": true
+            },
+            "body_name": {
+              "type": "string"
+            },
+            "feature_name": {
+              "type": "string"
+            },
+            "merge": {
+              "type": "boolean"
+            },
+            "min_bend_radius": {
+              "type": "number"
+            },
+            "allow_sharp_corners": {
+              "type": "boolean"
+            },
+            "checkpoint": {
+              "type": "boolean"
+            },
+            "save_path": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean"
+            },
+            "idempotency_key": {
+              "type": "string"
+            },
+            "unit": {
+              "type": "string"
+            },
+            "auto_verify": {
+              "type": "boolean"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "profile",
+            "body_name"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "create_multibody_insert",
+        "title": null,
+        "description": "Create a separate insert body and scoped host pocket with explicit clearance, then verify both bodies and interference in one rollback-safe call.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Multibody insert",
+          "properties": {
+            "insert_sketch": {
+              "type": "object",
+              "description": "Insert profile",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "insert_extrude": {
+              "type": "object",
+              "description": "Insert boss",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "host_body": {
+              "type": "string"
+            },
+            "insert_body": {
+              "type": "string"
+            },
+            "clearance": {
+              "type": "number"
+            },
+            "clearance_tolerance": {
+              "type": "number"
+            },
+            "pocket_sketch": {
+              "type": "object",
+              "description": "Optional explicit pocket profile",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "pocket_cut": {
+              "type": "object",
+              "description": "Scoped cut args",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "checkpoint": {
+              "type": "boolean"
+            },
+            "save_path": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean"
+            },
+            "idempotency_key": {
+              "type": "string"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "insert_sketch",
+            "insert_extrude",
+            "host_body",
+            "insert_body",
+            "clearance"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "create_semantic_primitive",
+        "title": null,
+        "description": "Create a reusable named CAD pattern (revolved_shell, tubular_member, capsule_profile, clearance_insert, uniform_shell, symmetric_pair, linear_feature_array, circular_feature_array).",
+        "inputSchema": {
+          "type": "object",
+          "description": "Semantic primitive",
+          "properties": {
+            "kind": {
+              "type": "string"
+            },
+            "parameters": {
+              "type": "object",
+              "description": "Pattern parameters",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "kind",
+            "parameters"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "export_bundle",
+        "title": null,
+        "description": "Rebuild and verify named solid bodies, stage SLDPRT, STEP and selected-body STLs beside their targets, structurally inspect every format, then atomically replace all files with hash verification and full rollback before writing a SHA-256 manifest.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Export bundle",
+          "properties": {
+            "sldprt_path": {
+              "type": "string"
+            },
+            "step_path": {
+              "type": "string"
+            },
+            "stl_directory": {
+              "type": "string"
+            },
+            "bodies": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "naming": {
+              "type": "object",
+              "description": "Body-to-filename mapping",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "stl": {
+              "type": "object",
+              "description": "STL quality, deviation_mm, angle_tolerance_deg, binary, and preserve_origin settings",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "report": {
+              "type": "boolean"
+            },
+            "overwrite": {
+              "type": "boolean"
+            },
+            "unit": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean",
+              "default": false,
+              "description": "Explicitly allow first geometry in an unsaved document"
+            },
+            "save_path": {
+              "type": "string",
+              "description": "Save unsaved document before first geometry"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "sldprt_path",
+            "step_path",
+            "stl_directory"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "compare_body_silhouette_to_image",
+        "title": null,
+        "description": "Export selected bodies as deterministic native meshes, project the triangle union orthographically, and compare it to a reference with an explicit model-mm-to-pixel transform. A framed screenshot remains independent visual evidence; legacy screenshot segmentation is diagnostic and opt-in. Reports symmetric metric deviations and maximum-deviation zones; bbox best-fit remains diagnostic and opt-in.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Body silhouette comparison",
+          "properties": {
+            "reference_image": {
+              "type": "string"
+            },
+            "screenshot_path": {
+              "type": "string"
+            },
+            "orientation": {
+              "type": "string",
+              "enum": [
+                "front",
+                "back",
+                "right",
+                "left",
+                "top",
+                "bottom"
+              ]
+            },
+            "bodies": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "candidate_source": {
+              "type": "string",
+              "default": "native_mesh",
+              "enum": [
+                "native_mesh",
+                "screenshot_segmentation"
+              ]
+            },
+            "mesh": {
+              "type": "object",
+              "description": "Native mesh quality, deviation_mm, angle_tolerance_deg and max_triangles settings",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "reference_mode": {
+              "type": "string",
+              "default": "filled_silhouette",
+              "enum": [
+                "filled_silhouette",
+                "technical_drawing",
+                "line_drawing",
+                "trace_as_is"
+              ]
+            },
+            "contour_selection": {
+              "type": "object",
+              "description": "Reference ROI/topology selection",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "transform": {
+              "type": "object",
+              "description": "native_mesh model-mm-to-reference-pixel 3x3 affine matrix and required reference mm_per_pixel; allow_bbox_fit is diagnostic",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "tolerance": {
+              "type": "object",
+              "description": "draft/balanced/strict IoU, Hausdorff and segmentation-confidence thresholds",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "outputs": {
+              "type": "object",
+              "description": "Overlay/report paths",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            }
+          },
+          "required": [
+            "reference_image",
+            "screenshot_path"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      },
+      {
+        "name": "sync_model_graph",
+        "title": null,
+        "description": "Topologically sort and diff a declarative CAD DAG, preview changes, or apply only changed whitelisted nodes transactionally.",
+        "inputSchema": {
+          "type": "object",
+          "description": "Declarative model graph",
+          "properties": {
+            "graph_id": {
+              "type": "string"
+            },
+            "nodes": {
+              "type": "array",
+              "description": "DAG nodes",
+              "items": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            },
+            "mode": {
+              "type": "string",
+              "enum": [
+                "plan",
+                "apply"
+              ]
+            },
+            "invariants": {
+              "type": "object",
+              "description": "Graph invariants",
+              "properties": {},
+              "required": [],
+              "additionalProperties": true
+            },
+            "save_path": {
+              "type": "string"
+            },
+            "allow_unsaved_document": {
+              "type": "boolean"
+            },
+            "budget": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Stop-loss limits"
+            },
+            "ui_guard": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Watchdog and known-dialog policy"
+            },
+            "recovery": {
+              "type": "object",
+              "additionalProperties": true,
+              "description": "Finite recovery policy; auto retry is capped at one"
+            }
+          },
+          "required": [
+            "graph_id",
+            "nodes"
+          ],
+          "additionalProperties": true
+        },
+        "outputSchema": null,
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+      }
+    ],
+    "connect_solidworks": {
+      "meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "[SUCCESS] Connected to SolidWorks 34.0.0\nDetails: {\n  \"version\": \"34.0.0\",\n  \"launched\": false,\n  \"freeze_bar\": {\n    \"option_disabled\": true,\n    \"bar_moved_to_top\": false\n  },\n  \"modal_dialog\": {\n    \"modal\": false,\n    \"dialogs\": [],\n    \"window_details\": [],\n    \"main_window\": \"SOLIDWORKS Design Premium 2026 SP0.0 - [GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT]\",\n    \"main_window_hwnd\": 332448,\n    \"main_window_enabled\": true,\n    \"state\": \"UI_READY\",\n    \"checked_at\": 1791010574.368473,\n    \"inspection_level\": \"full\",\n    \"scan_elapsed_ms\": 5.581\n  },\n  \"server_elapsed_ms\": 163.391\n}",
+          "annotations": null,
+          "meta": null
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "get_environment_status": {
+      "meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "[SUCCESS] Environment status\nDetails: {\n  \"connected\": true,\n  \"active_document\": \"GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT\",\n  \"typed_module_available\": true,\n  \"modeler_available\": true,\n  \"freeze_bar\": {\n    \"option_disabled\": true,\n    \"bar_moved_to_top\": false\n  },\n  \"modal_dialog\": {\n    \"modal\": false,\n    \"dialogs\": [],\n    \"window_details\": [],\n    \"main_window\": \"SOLIDWORKS Design Premium 2026 SP0.0 - [GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT]\",\n    \"main_window_hwnd\": 332448,\n    \"main_window_enabled\": true,\n    \"state\": \"UI_READY\",\n    \"checked_at\": 1791010574.5630918,\n    \"inspection_level\": \"full\",\n    \"scan_elapsed_ms\": 0.825\n  },\n  \"ui_state\": \"UI_READY\",\n  \"session_metrics\": {\n    \"mcp_calls\": 2,\n    \"com_operations\": 10,\n    \"rebuilds\": 0,\n    \"solver_time_sec\": 0.0,\n    \"rollbacks\": 0,\n    \"features_created\": 23,\n    \"features_deleted\": 0,\n    \"files_saved\": 0,\n    \"checkpoints_created\": 0,\n    \"ui_blocks\": 0,\n    \"budget_exceeded\": 0,\n    \"verification_artifacts\": 0,\n    \"cad_result_files\": 0,\n    \"session_id\": \"5d1b09271c2349d38bb2b3f68fd5a3e5\",\n    \"session_elapsed_sec\": 0.346,\n    \"seconds_since_last_progress\": 0.116,\n    \"seconds_since_last_new_solid_body\": 0.116,\n    \"seconds_since_last_checkpoint\": null,\n    \"verification_to_cad_result_ratio\": 0.0,\n    \"last_safe_operation\": {\n      \"tool\": \"connect_solidworks\",\n      \"finished_at\": 1791010574.4477956,\n      \"arguments_hash\": \"44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a\"\n    },\n    \"active_operation\": {\n      \"name\": \"get_environment_status\",\n      \"started_at\": 57365.3466795,\n      \"wall_started_at\": 1791010574.5246441,\n      \"snapshot\": {\n        \"document\": \"GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT\",\n        \"path\": \"D:\\\\下载\\\\codex项目\\\\SOLIDWORKS_CONTROL_ENGINEERING\\\\artifacts\\\\golden-plate\\\\dac57a795fb049a39cb0ff5fbca80463\\\\GoldenPlate_dac57a795fb049a39cb0ff5fbca80463.SLDPRT\",\n        \"feature_count\": 23,\n        \"solid_body_count\": 1,\n        \"active_sketch\": null\n      },\n      \"arguments_hash\": \"44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a\"\n    },\n    \"active_transaction_id\": null,\n    \"per_tool\": {\n      \"connect_solidworks\": {\n        \"calls\": 1,\n        \"successes\": 1,\n        \"failures\": 0,\n        \"elapsed_sec\": 0.16339130000415025\n      },\n      \"get_environment_status\": {\n        \"calls\": 1,\n        \"successes\": 0,\n        \"failures\": 0,\n        \"elapsed_sec\": 0.0\n      }\n    }\n  },\n  \"server_elapsed_ms\": 143.538\n}",
+          "annotations": null,
+          "meta": null
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "get_capabilities": {
+      "meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "[SUCCESS] Capabilities\nDetails: {\n  \"solidworks_version\": \"34.0.0\",\n  \"mcp_version\": \"6.5.31\",\n  \"typed_interfaces\": true,\n  \"operations\": [\n    \"add_dimensions_batch\",\n    \"advanced_cut\",\n    \"advanced_extrude\",\n    \"analyze_sketch_dof\",\n    \"body_volume\",\n    \"chamfer_edges\",\n    \"check_clearance\",\n    \"circular_pattern\",\n    \"compare_body_silhouette_to_image\",\n    \"compare_sketch_to_reference\",\n    \"compare_sketches\",\n    \"create_multibody_insert\",\n    \"create_parametric_sketch\",\n    \"create_revolved_body\",\n    \"create_semantic_primitive\",\n    \"create_sweep_feature\",\n    \"create_swept_member\",\n    \"delete_feature\",\n    \"execute_cad_plan\",\n    \"export_bundle\",\n    \"export_file\",\n    \"export_sketch_geometry\",\n    \"fillet_edges\",\n    \"get_capabilities\",\n    \"get_session_metrics\",\n    \"hide_body\",\n    \"image_to_sketch\",\n    \"linear_pattern\",\n    \"mirror_feature\",\n    \"probe_rays\",\n    \"probe_section\",\n    \"reference_axis\",\n    \"reference_plane\",\n    \"rename_body\",\n    \"rename_feature\",\n    \"rename_new_body\",\n    \"render_sketch_svg\",\n    \"revolve_boss\",\n    \"run_transaction\",\n    \"save_document\",\n    \"set_body_color\",\n    \"set_body_transparency\",\n    \"shell\",\n    \"show_body\",\n    \"sync_model_graph\",\n    \"validate_sweep_path\",\n    \"validate_sweep_profile\",\n    \"verify_named_body\"\n  ],\n  \"geometry_backend\": {\n    \"shapely\": true,\n    \"scipy\": true\n  },\n  \"image_backend\": {\n    \"cv2\": true,\n    \"numpy\": true,\n    \"scipy\": true,\n    \"skimage\": true,\n    \"PIL\": true,\n    \"shapely\": true\n  },\n  \"deep_vectorization\": {\n    \"available\": false,\n    \"packages\": {\n      \"torch\": true,\n      \"transformers\": true\n    },\n    \"cuda\": false,\n    \"device\": null,\n    \"torch_cuda_build\": null,\n    \"readiness_probe\": \"torch-package-metadata+nvidia-smi\",\n    \"models_cached\": {\n      \"facebook/sam2.1-hiera-large\": false,\n      \"hustvl/vitmatte-base-composition-1k\": false\n    },\n    \"supported_modes\": [\n      \"all_region_boundaries\",\n      \"guided_components\",\n      \"outer_silhouette\",\n      \"silhouette_with_holes\"\n    ],\n    \"line_art_modes\": [\n      \"all_visible_edges\",\n      \"stroke_centerlines\",\n      \"stroke_edges\"\n    ],\n    \"line_art_backend_ready\": false,\n    \"line_art\": {\n      \"available\": false,\n      \"torch\": true,\n      \"cuda\": false,\n      \"device\": null,\n      \"torch_cuda_build\": null,\n      \"readiness_probe\": \"torch-package-metadata+nvidia-smi\",\n      \"models\": {\n        \"dexined\": {\n          \"path\": \"D:\\\\下载\\\\codex项目\\\\SOLIDWORKS_CONTROL_ENGINEERING\\\\upstream\\\\SolidworksMCP\\\\solidworks_mcp\\\\models\\\\lineart\\\\dexined_biped_v2.pt\",\n          \"exists\": true,\n          \"sha256_verified\": true,\n          \"source\": \"xavysp/DexiNed official BIPED v2 checkpoint\"\n        },\n        \"teed\": {\n          \"path\": \"D:\\\\下载\\\\codex项目\\\\SOLIDWORKS_CONTROL_ENGINEERING\\\\upstream\\\\SolidworksMCP\\\\solidworks_mcp\\\\models\\\\lineart\\\\teed_biped_5.pt\",\n          \"exists\": true,\n          \"sha256_verified\": true,\n          \"source\": \"xavysp/TEED official BIPED checkpoint 5\"\n        }\n      },\n      \"supported_modes\": [\n        \"all_visible_edges\",\n        \"stroke_centerlines\",\n        \"stroke_edges\"\n      ],\n      \"backends\": [\n        \"dexined_biped_v2\",\n        \"teed_biped_5\"\n      ]\n    }\n  },\n  \"vectorization_controls\": {\n    \"projection_modes\": [\n      \"orthographic\",\n      \"homography\",\n      \"trace_as_is\"\n    ],\n    \"output_modes\": [\n      \"locked_trace\",\n      \"minimal_parametric\",\n      \"reference_spline\",\n      \"construction_reference\"\n    ],\n    \"homography_requires_ordered_source_quad\": true,\n    \"post_com_reverse_raster_required\": true,\n    \"default_max_control_points_per_spline\": 64,\n    \"cad_cost_model\": \"batched_composite_nurbs_with_bounded_readback\"\n  },\n  \"body_silhouette_comparison\": {\n    \"default_candidate_source\": \"native_mesh\",\n    \"candidate_sources\": [\n      \"native_mesh\",\n      \"screenshot_segmentation\"\n    ],\n    \"native_mesh_projection\": \"selected_body_stl_triangle_union\",\n    \"viewport_role\": \"independent_visual_evidence\",\n    \"requires_explicit_metric_transform\": true\n  },\n  \"max_plan_operations\": 100,\n  \"export_formats\": [\n    \"sldprt\",\n    \"step\",\n    \"stp\",\n    \"stl\",\n    \"iges\",\n    \"x_t\",\n    \"x_b\",\n    \"3mf\",\n    \"sat\",\n    \"wrl\",\n    \"ply\"\n  ],\n  \"known_limitations\": [\n    \"Perspective images require explicit homography or trace_as_is.\",\n    \"Region matting supports silhouette modes; stroke_centerlines, stroke_edges, and all_visible_edges require the separate line-art backend.\",\n    \"Existing sweep paths/profiles must be named sketches and require SOLIDWORKS read-back. Newly declared paths are validated before COM. On SW2026 circular members use a materialized circle sketch; the special circular-profile API is disabled because it can block COM.\",\n    \"Persistent IDs can become invalid after topology-changing rebuilds.\",\n    \"Unknown modal dialogs are never auto-confirmed.\",\n    \"Autotrace and Picture to Sketch are interactive PropertyManager features and expose no public API entry point.\",\n    \"Equation B-splines above the per-entity control-point cap are rejected before COM because SW2026 import cost grows nonlinearly.\",\n    \"SW2026 curve-parameter and tessellation read-back can block for minutes on dense fit-splines; construction-reference image commits therefore batch explicit NURBS per loop and use bounded metadata/endpoint read-back.\"\n  ],\n  \"server_elapsed_ms\": 213.576\n}",
+          "annotations": null,
+          "meta": null
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    },
+    "passed": true
+  }
+}
